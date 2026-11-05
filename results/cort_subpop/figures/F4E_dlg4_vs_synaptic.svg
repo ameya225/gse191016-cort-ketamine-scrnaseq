@@ -1,0 +1,262 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='864.00pt' height='324.00pt' viewBox='0 0 864.00 324.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA='>
+    <rect x='0.00' y='0.00' width='864.00' height='324.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+<rect x='-0.000000000000064' y='0.00' width='864.00' height='324.00' style='stroke-width: 0.78; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMjkuMDN8Mjg1Ljk2fDMwLjA5fDMwMC41NA=='>
+    <rect x='29.03' y='30.09' width='256.93' height='270.45' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjkuMDN8Mjg1Ljk2fDMwLjA5fDMwMC41NA==)'>
+<rect x='29.03' y='30.09' width='256.93' height='270.45' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<line x1='29.03' y1='162.18' x2='285.96' y2='162.18' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<line x1='186.62' y1='300.54' x2='186.62' y2='30.09' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<circle cx='137.00' cy='135.69' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='78.06' cy='223.68' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='145.99' cy='115.86' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='176.92' cy='42.39' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='274.28' cy='147.26' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='121.02' cy='128.43' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='153.07' cy='196.90' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='141.96' cy='145.60' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='191.07' cy='89.08' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='40.71' cy='85.18' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='104.28' cy='236.71' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='184.05' cy='204.37' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<text x='163.17' y='130.99' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='48.62px' lengthAdjust='spacingAndGlyphs'>Excitatory_neurons</text>
+<text x='84.52' y='218.86' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='28.11px' lengthAdjust='spacingAndGlyphs'>Endothelial</text>
+<text x='152.50' y='111.06' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='46.72px' lengthAdjust='spacingAndGlyphs'>Inhibitory_neurons</text>
+<text x='170.58' y='51.16' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='44.20px' lengthAdjust='spacingAndGlyphs'>Oligodendrocytes</text>
+<text x='248.02' y='149.32' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='43.27px' lengthAdjust='spacingAndGlyphs'>Exc_Cpne7_Miat</text>
+<text x='114.63' y='123.71' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.11px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D2</text>
+<text x='146.62' y='192.18' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='44.84px' lengthAdjust='spacingAndGlyphs'>Exc_Frzb_Hs3st1</text>
+<text x='148.38' y='154.38' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='29.69px' lengthAdjust='spacingAndGlyphs'>Exc_L6_CT</text>
+<text x='197.53' y='84.34' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='49.91px' lengthAdjust='spacingAndGlyphs'>Exc_Rspo2_Hs3st2</text>
+<text x='61.24' y='84.84' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>Exc_L2/3_IT</text>
+<text x='110.65' y='232.00' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='46.11px' lengthAdjust='spacingAndGlyphs'>Exc_Abi3bp_Igfn1</text>
+<text x='190.52' y='213.25' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='39.17px' lengthAdjust='spacingAndGlyphs'>Exc_CLA_Car3</text>
+<text x='33.89' y='36.97' style='font-size: 7.40px; font-family: "Arial";' textLength='97.33px' lengthAdjust='spacingAndGlyphs'>Spearman rho = 0.12 (n = 12)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpMjg5Ljk0fDU0Ni44OHwzMC4wOXwzMDAuNTQ='>
+    <rect x='289.94' y='30.09' width='256.93' height='270.45' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjg5Ljk0fDU0Ni44OHwzMC4wOXwzMDAuNTQ=)'>
+<rect x='289.94' y='30.09' width='256.93' height='270.45' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<line x1='289.94' y1='162.18' x2='546.88' y2='162.18' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<line x1='447.54' y1='300.54' x2='447.54' y2='30.09' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<circle cx='465.75' cy='162.44' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='473.15' cy='145.02' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='511.46' cy='155.69' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='414.32' cy='173.27' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='478.06' cy='118.54' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='483.49' cy='118.49' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='406.78' cy='172.68' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='492.26' cy='205.33' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='412.71' cy='144.22' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='489.48' cy='173.86' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='387.64' cy='166.09' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='423.87' cy='196.74' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='492.01' cy='145.79' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='427.36' cy='158.31' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='463.05' cy='169.17' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='423.38' cy='179.98' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='475.03' cy='174.88' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='455.88' cy='288.25' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='534.07' cy='231.22' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='453.86' cy='105.15' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='471.12' cy='174.25' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<line x1='488.01' y1='180.38' x2='476.01' y2='175.29' style='stroke-width: 1.07; stroke: #EB1700;' />
+<line x1='468.12' y1='183.37' x2='470.78' y2='175.26' style='stroke-width: 1.07; stroke: #EB1700;' />
+<text x='472.22' y='157.64' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='48.62px' lengthAdjust='spacingAndGlyphs'>Excitatory_neurons</text>
+<text x='454.43' y='140.75' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='28.11px' lengthAdjust='spacingAndGlyphs'>Endothelial</text>
+<text x='528.91' y='151.15' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='26.53px' lengthAdjust='spacingAndGlyphs'>Astrocytes</text>
+<text x='415.77' y='167.10' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='22.73px' lengthAdjust='spacingAndGlyphs'>Microglia</text>
+<text x='471.61' y='127.42' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='46.72px' lengthAdjust='spacingAndGlyphs'>Inhibitory_neurons</text>
+<text x='489.90' y='113.77' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='44.20px' lengthAdjust='spacingAndGlyphs'>Oligodendrocytes</text>
+<text x='389.21' y='178.36' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='23.38px' lengthAdjust='spacingAndGlyphs'>Pericytes</text>
+<text x='485.88' y='214.09' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='15.17px' lengthAdjust='spacingAndGlyphs'>OPCs</text>
+<text x='406.28' y='139.49' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='43.27px' lengthAdjust='spacingAndGlyphs'>Exc_Cpne7_Miat</text>
+<text x='495.92' y='169.12' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.11px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D2</text>
+<text x='374.85' y='161.35' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='44.84px' lengthAdjust='spacingAndGlyphs'>Exc_Frzb_Hs3st1</text>
+<text x='417.40' y='205.60' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='29.69px' lengthAdjust='spacingAndGlyphs'>Exc_L6_CT</text>
+<text x='500.60' y='139.89' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='49.91px' lengthAdjust='spacingAndGlyphs'>Exc_Rspo2_Hs3st2</text>
+<text x='420.91' y='153.59' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>Exc_L4/5_IT</text>
+<text x='450.35' y='177.95' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>Exc_L2/3_IT</text>
+<text x='425.15' y='189.28' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.11px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D1</text>
+<text x='499.44' y='182.68' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='19.27px' lengthAdjust='spacingAndGlyphs'>Inh_Sst</text>
+<text x='462.36' y='283.52' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='46.11px' lengthAdjust='spacingAndGlyphs'>Exc_Abi3bp_Igfn1</text>
+<text x='509.90' y='232.77' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='39.17px' lengthAdjust='spacingAndGlyphs'>Exc_CLA_Car3</text>
+<text x='460.32' y='100.42' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.42px' lengthAdjust='spacingAndGlyphs'>Inh_ITC_CeA</text>
+<text x='467.92' y='189.24' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='29.38px' lengthAdjust='spacingAndGlyphs'>Exc_L5_PT</text>
+<text x='294.93' y='36.97' style='font-size: 7.40px; font-family: "Arial";' textLength='99.80px' lengthAdjust='spacingAndGlyphs'>Spearman rho = -0.03 (n = 21)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpNTUwLjg2fDgwNy43OXwzMC4wOXwzMDAuNTQ='>
+    <rect x='550.86' y='30.09' width='256.93' height='270.45' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNTUwLjg2fDgwNy43OXwzMC4wOXwzMDAuNTQ=)'>
+<rect x='550.86' y='30.09' width='256.93' height='270.45' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<line x1='550.86' y1='162.18' x2='807.79' y2='162.18' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<line x1='708.46' y1='300.54' x2='708.46' y2='30.09' style='stroke-width: 0.78; stroke-dasharray: 1.03,3.10; stroke-linecap: butt;' />
+<circle cx='710.39' cy='164.91' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='685.52' cy='173.76' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='699.55' cy='171.55' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='634.67' cy='167.98' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='709.02' cy='135.64' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='717.69' cy='95.05' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='647.70' cy='178.75' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='743.81' cy='157.93' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<circle cx='720.16' cy='146.74' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='713.92' cy='173.60' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='664.26' cy='180.64' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='675.69' cy='185.13' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='741.68' cy='135.99' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='721.40' cy='147.69' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='675.17' cy='147.87' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='669.73' cy='132.08' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='755.12' cy='174.60' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='696.42' cy='282.77' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='768.70' cy='213.53' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='732.91' cy='102.73' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<circle cx='748.04' cy='177.06' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<line x1='706.54' y1='157.01' x2='709.93' y2='163.95' style='stroke-width: 1.07; stroke: #004585;' />
+<line x1='661.84' y1='170.86' x2='664.01' y2='179.61' style='stroke-width: 1.07; stroke: #EB1700;' />
+<line x1='755.20' y1='187.79' x2='748.63' y2='177.95' style='stroke-width: 1.07; stroke: #EB1700;' />
+<text x='680.42' y='157.78' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='48.62px' lengthAdjust='spacingAndGlyphs'>Excitatory_neurons</text>
+<text x='680.86' y='181.62' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='28.11px' lengthAdjust='spacingAndGlyphs'>Endothelial</text>
+<text x='706.07' y='182.63' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='26.53px' lengthAdjust='spacingAndGlyphs'>Astrocytes</text>
+<text x='620.78' y='163.26' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='22.73px' lengthAdjust='spacingAndGlyphs'>Microglia</text>
+<text x='706.20' y='130.93' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='46.72px' lengthAdjust='spacingAndGlyphs'>Inhibitory_neurons</text>
+<text x='711.23' y='90.27' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='44.20px' lengthAdjust='spacingAndGlyphs'>Oligodendrocytes</text>
+<text x='641.22' y='187.62' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='23.38px' lengthAdjust='spacingAndGlyphs'>Pericytes</text>
+<text x='752.27' y='167.74' text-anchor='middle' style='font-size: 5.69px;fill: #004585; font-family: "Arial";' textLength='15.17px' lengthAdjust='spacingAndGlyphs'>OPCs</text>
+<text x='714.58' y='142.96' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='43.27px' lengthAdjust='spacingAndGlyphs'>Exc_Cpne7_Miat</text>
+<text x='730.12' y='182.44' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.11px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D2</text>
+<text x='661.75' y='169.06' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='44.84px' lengthAdjust='spacingAndGlyphs'>Exc_Frzb_Hs3st1</text>
+<text x='682.02' y='193.89' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='29.69px' lengthAdjust='spacingAndGlyphs'>Exc_L6_CT</text>
+<text x='761.66' y='131.27' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='49.91px' lengthAdjust='spacingAndGlyphs'>Exc_Rspo2_Hs3st2</text>
+<text x='727.84' y='156.47' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>Exc_L4/5_IT</text>
+<text x='668.75' y='143.15' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='31.89px' lengthAdjust='spacingAndGlyphs'>Exc_L2/3_IT</text>
+<text x='658.61' y='127.37' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.11px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D1</text>
+<text x='769.41' y='182.28' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='19.27px' lengthAdjust='spacingAndGlyphs'>Inh_Sst</text>
+<text x='702.90' y='278.04' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='46.11px' lengthAdjust='spacingAndGlyphs'>Exc_Abi3bp_Igfn1</text>
+<text x='775.17' y='208.79' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='39.17px' lengthAdjust='spacingAndGlyphs'>Exc_CLA_Car3</text>
+<text x='739.29' y='111.52' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='34.42px' lengthAdjust='spacingAndGlyphs'>Inh_ITC_CeA</text>
+<text x='758.10' y='193.67' text-anchor='middle' style='font-size: 5.69px;fill: #EB1700; font-family: "Arial";' textLength='29.38px' lengthAdjust='spacingAndGlyphs'>Exc_L5_PT</text>
+<text x='555.73' y='36.97' style='font-size: 7.40px; font-family: "Arial";' textLength='97.33px' lengthAdjust='spacingAndGlyphs'>Spearman rho = 0.12 (n = 21)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpMjkuMDN8Mjg1Ljk2fDE2LjMwfDMwLjA5'>
+    <rect x='29.03' y='16.30' width='256.93' height='13.79' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjkuMDN8Mjg1Ljk2fDE2LjMwfDMwLjA5)'>
+<text x='157.49' y='26.06' text-anchor='middle' style='font-size: 8.00px; font-weight: bold;fill: #1A1A1A; font-family: "Arial";' textLength='112.52px' lengthAdjust='spacingAndGlyphs'>CORT vs Control (saline, 2v2)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpMjg5Ljk0fDU0Ni44OHwxNi4zMHwzMC4wOQ=='>
+    <rect x='289.94' y='16.30' width='256.93' height='13.79' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjg5Ljk0fDU0Ni44OHwxNi4zMHwzMC4wOQ==)'>
+<text x='418.41' y='26.06' text-anchor='middle' style='font-size: 8.00px; font-weight: bold;fill: #1A1A1A; font-family: "Arial";' textLength='126.56px' lengthAdjust='spacingAndGlyphs'>CORT+Ket vs Ket (ketamine, 3v3)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+</g>
+<defs>
+  <clipPath id='cpNTUwLjg2fDgwNy43OXwxNi4zMHwzMC4wOQ=='>
+    <rect x='550.86' y='16.30' width='256.93' height='13.79' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNTUwLjg2fDgwNy43OXwxNi4zMHwzMC4wOQ==)'>
+<text x='679.33' y='26.06' text-anchor='middle' style='font-size: 8.00px; font-weight: bold;fill: #1A1A1A; font-family: "Arial";' textLength='121.44px' lengthAdjust='spacingAndGlyphs'>CORT main effect (2x2 factorial)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw4NjQuMDB8MC4wMHwzMjQuMDA=)'>
+<polyline points='29.03,300.54 285.96,300.54 ' style='stroke-width: 0.78; stroke-linecap: square;' />
+<polyline points='53.91,302.53 53.91,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='120.27,302.53 120.27,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='186.62,302.53 186.62,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='252.98,302.53 252.98,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<text x='53.91' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.2</text>
+<text x='120.27' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.1</text>
+<text x='186.62' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='252.98' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.1</text>
+<polyline points='289.94,300.54 546.88,300.54 ' style='stroke-width: 0.78; stroke-linecap: square;' />
+<polyline points='314.83,302.53 314.83,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='381.18,302.53 381.18,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='447.54,302.53 447.54,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='513.90,302.53 513.90,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<text x='314.83' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.2</text>
+<text x='381.18' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.1</text>
+<text x='447.54' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='513.90' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.1</text>
+<polyline points='550.86,300.54 807.79,300.54 ' style='stroke-width: 0.78; stroke-linecap: square;' />
+<polyline points='575.74,302.53 575.74,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='642.10,302.53 642.10,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='708.46,302.53 708.46,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='774.81,302.53 774.81,300.54 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<text x='575.74' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.2</text>
+<text x='642.10' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.1</text>
+<text x='708.46' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='774.81' y='309.14' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.1</text>
+<polyline points='29.03,300.54 29.03,30.09 ' style='stroke-width: 0.78; stroke-linecap: square;' />
+<text x='25.44' y='277.21' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-1.0</text>
+<text x='25.44' y='220.95' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='12.05px' lengthAdjust='spacingAndGlyphs'>-0.5</text>
+<text x='25.44' y='164.69' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='25.44' y='108.43' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='25.44' y='52.17' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='9.72px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<polyline points='27.03,274.70 29.03,274.70 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='27.03,218.44 29.03,218.44 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='27.03,162.18 29.03,162.18 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='27.03,105.93 29.03,105.93 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<polyline points='27.03,49.67 29.03,49.67 ' style='stroke-width: 0.78; stroke-linecap: butt;' />
+<text x='418.41' y='318.33' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='144.59px' lengthAdjust='spacingAndGlyphs'>Mean logFC across 10 synaptic modules</text>
+<text transform='translate(9.72,165.32) rotate(-90)' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='40.05px' lengthAdjust='spacingAndGlyphs'>Dlg4 logFC</text>
+<rect x='815.76' y='151.41' width='44.25' height='27.81' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<rect x='819.75' y='155.39' width='9.92' height='9.92' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<circle cx='824.71' cy='160.36' r='2.39' style='stroke-width: 0.52; stroke: #004585; fill: #004585;' />
+<rect x='819.75' y='165.32' width='9.92' height='9.92' style='stroke-width: 0.78; stroke: none; fill: #FFFFFF;' />
+<circle cx='824.71' cy='170.28' r='2.39' style='stroke-width: 0.52; stroke: #EB1700; fill: #EB1700;' />
+<text x='833.65' y='162.65' style='font-size: 6.40px; font-family: "Arial";' textLength='14.58px' lengthAdjust='spacingAndGlyphs'>class</text>
+<text x='833.65' y='172.57' style='font-size: 6.40px; font-family: "Arial";' textLength='22.38px' lengthAdjust='spacingAndGlyphs'>subtype</text>
+<text x='29.03' y='10.43' style='font-size: 9.00px; font-weight: bold; font-family: "Arial";' textLength='260.50px' lengthAdjust='spacingAndGlyphs'>Does PSD-95 change track the synaptic programme change?</text>
+</g>
+</g>
+</svg>

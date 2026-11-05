@@ -1,0 +1,4 @@
+# Versioned manual annotation overrides (applied after the automatic marker call).
+# Each entry: cluster id -> label, with the evidence recorded in the comment.
+atlas:
+  C18: Immune_other   # S100a8/S100a9/Retnlg/Il1b (neutrophils) mixed with H2-Aa/Cd209a BAMs; myeloid infiltrate, not pure BAM

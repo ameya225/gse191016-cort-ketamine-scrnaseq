@@ -1,0 +1,360 @@
+---
+title: "GSE191016 re-analysis: neuronal vulnerability to chronic corticosterone and ketamine rescue"
+subtitle: "Freitas et al. 2024 (PMID 38858386) - mouse PFC and BLA scRNA-seq"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    toc_float: true
+    number_sections: true
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_knit$set(root.dir = normalizePath(".."))
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.align = "center", out.width = "92%")
+```
+
+```{r load}
+source("R/utils.R")
+library(knitr)
+f   <- function(x, d = 2) formatC(x, format = "f", digits = d)
+fig <- function(n) knitr::include_graphics(normalizePath(file.path("results/figures", paste0(n, ".png"))))
+tab <- function(n) fread(file.path("results/tables", paste0(n, ".tsv")))
+t1 <- tab("Table1_sample_summary"); t2 <- tab("Table2_cluster_annotations"); t2b <- tab("Table2b_neuron_subcluster_annotations")
+t4 <- tab("Table4_cort_vulnerability"); t5 <- tab("Table5_synaptic_dysfunction"); t6 <- tab("Table6_ketamine_rescue")
+t7 <- tab("Table7_pcp_results"); t7g <- tab("PCP_gene_ranking"); t8 <- tab("Table8_integrated_prioritization")
+sens <- tab("Sensitivity_CORT_DE"); libq <- tab("Library_quality_diagnostics"); knee <- tab("QC_mt_knee")
+t9a <- tab("Table9a_top_genes"); t9b <- tab("Table9b_top_pathways"); t9c <- tab("Table9c_biomarker_candidates")
+perm <- tab("Rescue_permutations"); t7b <- tab("Table7b_pcp_gene_level")
+neu_counts <- tab("Neuron_counts_by_sample")
+n_bar <- sum(t1$barcodes_cellranger); n_keep <- sum(t1$cells_retained)
+excl <- t2[celltype == "Sample_specific_excluded"]
+n_neu <- sum(neu_counts$n)
+top3 <- t8$subtype[1:3]
+pr2 <- t7g[gene == "Prickle2"]; ce2 <- t7g[gene == "Celsr2"]; ce3 <- t7g[gene == "Celsr3"]
+nFDR <- sum(t4$n_DEG_pb_FDR10); ncam <- sum(t4$n_GO_camera_FDR10)
+```
+
+# Executive summary (for neuroscience leadership)
+
+**Question.** Which neuronal populations in mouse prefrontal cortex (PFC) and basolateral amygdala (BLA) are most affected by 6 weeks of corticosterone (CORT) and most normalised by a single dose of ketamine, and are they suitable cellular anchors for depression (MDD) models?
+
+**Data.** GEO GSE191016: 20 single-cell libraries (10 mice x PFC + BLA; 2 Vehicle+saline, 2 CORT+saline, 3 CORT+ketamine, 3 Vehicle+ketamine). After quality control, `r format(n_keep, big.mark=",")` of `r format(n_bar, big.mark=",")` cell barcodes were retained and `r format(n_neu, big.mark=",")` neurons were annotated into `r length(unique(neu_counts$subtype))` subtypes.
+
+**Bottom line.**
+
+1. **The dataset cannot support a confident cell-type ranking.** With 2 animals per arm, no gene reached FDR < 0.1 in any neuronal subtype (`r nFDR` genes in total), no GO pathway reached FDR < 0.1 with a correlation-aware test (`r ncam` in total), and estimated fraction of genes affected by CORT was approximately zero in every subtype. The BLA CORT arm is not analysable: one of the two BLA CORT libraries contributes essentially no neurons after QC. All rankings below are therefore **hypothesis-generating**.
+2. **The most consistent signal is a broad, modest reduction of synaptic gene programmes under CORT.** In all `r nrow(t5)` assessable PFC subtypes the 10 synaptic modules (glutamatergic synapse, PSD, spines, LTP, AMPA/NMDA, BDNF, etc.) were lower in CORT animals (7-10 of 10 modules down per subtype), in line with the synapse-loss phenotype reported in the paper. Strongest: **`r t5$subtype[1]`** and **`r t5$subtype[2]`**.
+3. **Ketamine rescue is mostly indistinguishable from regression to the mean.** A naive count suggests ketamine normalises 89-100% of CORT-altered genes in every subtype, but label permutations give 86-95% by chance alone. The excess over chance was largest in **`r t6$subtype[1]`** (+`r f(t6$Rescue_Score[1])`; permutation p = `r f(t6$rescue_perm_p[1])`, the smallest value attainable with 10 labellings).
+4. **Integrated priority (vulnerability + synaptic dysfunction + PCP dysregulation + rescue):** `r paste(top3, collapse = " > ")`. These positions are not stable: when any single score is dropped, the rank of `r top3[1]` ranges from `r t8$rank_LOO_min[1]` to `r t8$rank_LOO_max[1]` and that of `r top3[2]` from `r t8$rank_LOO_min[2]` to `r t8$rank_LOO_max[2]`.
+5. **PCP genes.** Among core PCP genes, ***Prickle2*** is the best-supported: lower under CORT in `r pr2$n_down`/`r pr2$n_subtypes` testable subtypes, reversed by ketamine in `r pr2$n_rescued`/`r pr2$n_subtypes`, and its CORT decrease tracks synaptic dysfunction across subtypes (Spearman rho = `r f(pr2$rho_logFC_vs_SDS)`). *Celsr2* is reversed by ketamine in `r ce2$n_rescued`/`r ce2$n_subtypes` subtypes without a consistent CORT decrease; *Celsr3* shows no consistent CORT decrease (lower in `r ce3$n_down`/`r ce3$n_subtypes` subtypes, none significant; mean t = `r f(ce3$mean_t_cort)`). This supports the paper's RNAscope finding for *Prickle2* only weakly, and does not independently support *Celsr3*.
+
+**Recommendation.** Prioritise **upper-layer intratelencephalic (L2/3 IT) PFC excitatory neurons** for MDD model development, with L6 corticothalamic neurons as a co-candidate. L2/3 IT has the highest PCP dysregulation score, the second-highest synaptic dysfunction score (after the small claustrum population), and the only nominally significant core-PCP decrease among the top subtypes (*Celsr2*, raised by ketamine). It is also the class that contains the BLA-projecting infralimbic neurons the paper validated functionally. The highest-value next experiment is a powered (>= 6 animals/arm) single-nucleus or MERFISH study of retrogradely labelled BLA-projecting IL-PFC neurons, quantifying *Prickle2*/*Celsr2* together with synaptic genes and dendritic spines across all four arms.
+
+# Data and design
+
+```{r t1}
+kable(t1[, .(GSM = gsm, sample_id, mouse = mouse_id, region, treatment, group, barcodes = barcodes_cellranger,
+             retained = cells_retained, `% kept` = pct_retained, `median genes` = median_genes, `median UMIs` = median_umis)],
+      caption = "Table 1. Sample summary (all 20 GEO libraries).")
+```
+
+Each animal contributed one PFC and one BLA library. GEO deposits CellRanger filtered matrices aligned to mm9. Samples were renamed `<region>_<treatment>_<mouse>`; group labels were parsed from the GEO SOFT record by `scripts/00_download_geo.R`.
+
+# Quality control
+
+Thresholds (config/config.yaml): >= `r CFG$qc$min_features` genes, >= `r CFG$qc$min_counts` UMIs, upper bounds at median + `r CFG$qc$max_mads` MAD of log10 genes/UMIs per sample (and at most `r CFG$qc$max_features_hard` genes), mitochondrial fraction <= `r CFG$qc$max_percent_mt`%, ribosomal fraction <= `r CFG$qc$max_percent_ribo`%, and scDblFinder doublets removed per library.
+
+**Mitochondrial threshold rationale.** The mitochondrial fraction is bimodal: half of all barcodes have >= 46% mitochondrial reads and low complexity, i.e. damaged cells from enzymatic dissociation. Median genes per cell stays flat up to 15% mt and falls once mt exceeds 20%, so 20% was used:
+
+```{r knee}
+kable(knee, caption = "Library complexity by mitochondrial-fraction bin (all barcodes).")
+```
+
+```{r f1a}
+fig("Fig1A_qc_before")
+```
+```{r f1b}
+fig("Fig1B_qc_after")
+```
+```{r f1c}
+fig("Fig1C_cell_retention")
+```
+
+Retention is low (median `r f(median(t1$pct_retained), 1)`%), as expected for dissociated adult brain. Two libraries need attention: **PFC_BCD-Sal_9947** (`r t1[sample_id == "PFC_BCD-Sal_9947", pct_retained]`% retained) and **BLA_CORT-Sal_9970** (`r t1[sample_id == "BLA_CORT-Sal_9970", pct_retained]`% retained; see below).
+
+# Cell-type atlas
+
+Log-normalisation, `r CFG$atlas$n_hvg` HVGs (mitochondrial, ribosomal and dissociation-IEG genes removed), PCA, Harmony by library, kNN graph (k = `r CFG$atlas$k_param`, `r CFG$atlas$n_pcs` PCs), Louvain clustering (resolution `r CFG$atlas$resolution`) and UMAP. Clusters were annotated by z-scored canonical marker expression (config/markers_major.yaml).
+
+**Library-specific cluster.** Cluster `r excl$cluster` (`r format(excl$n_cells, big.mark=",")` cells) draws `r f(100*excl$top_sample_frac, 0)`% of its cells from one library (`r excl$top_sample`). Its markers (`r excl$top_markers`) are dendritically localised transcripts. It was flagged automatically (> `r 100*CFG$atlas$max_single_sample_frac`% of cells from one library) and removed. As a result, this BLA CORT library contributes almost no neurons.
+
+```{r f2, fig.show="hold", out.width="49%"}
+fig("Fig2A_umap_cluster"); fig("Fig2B_umap_celltype"); fig("Fig2C_umap_treatment"); fig("Fig2D_umap_region")
+```
+
+```{r t2}
+kable(t2[, .(cluster, celltype, n_cells, PFC, BLA, top_sample_frac, score_best, margin, top_markers = substr(top_markers, 1, 70))],
+      caption = "Table 2. Cluster annotations (full marker list: Table3_marker_genes.tsv; top 10 per cluster: Table3b).")
+```
+
+# Neuronal subclustering
+
+Excitatory and inhibitory neurons were re-embedded and re-clustered (Harmony by library). Subclusters were assigned to cortical (L2/3 IT, L4/5 IT, L5 IT, L5 PT, L5/6 NP, L6 CT, L6 IT, L6b, claustrum/L6 IT *Car3*), amygdala/olfactory (BLA, piriform/CoA, ITC/CeA) and striatal (D1/D2 MSN) marker sets. Three rules were applied:
+
+1. If the best marker-set score beat the second best by less than `r CFG$neurons$min_label_margin`, the subcluster was named after its two strongest markers (e.g. *Exc_Cpne7_Miat*).
+2. Subclusters with glial marker robust z > `r CFG$neurons$max_glia_robust_z` were excluded as neuron-glia doublets or ambient contamination (`r sum(t2b$subtype == "Glia_contaminated_excluded")` subclusters).
+3. Subtypes with fewer than `r CFG$neurons$min_cells_per_subtype` cells were not analysed.
+
+Striatal MSNs in the PFC libraries most likely reflect dissection boundaries (olfactory tubercle and ventral striatum), not PFC neurons.
+
+```{r f3a, fig.show="hold", out.width="49%"}
+fig("Fig3A_neuron_umap"); fig("FigS3_neuron_marker_dotplot")
+```
+```{r f3b}
+fig("Fig3B_neuron_subtypes")
+```
+```{r f3c}
+fig("Fig3C_neuron_counts")
+```
+
+```{r t2b}
+kable(t2b[, .(subcluster, class, subtype, n_cells, frac_PFC = round(frac_PFC, 2), margin, glia_max_robust_z = round(glia_max_robust_z, 1), top_markers = substr(top_markers, 1, 60))],
+      caption = "Table 2b. Neuronal subcluster annotations.")
+```
+
+# Statistical design (read before the results)
+
+* **Unit of replication = animal.** Counts were summed per animal x subtype (pseudobulk) and analysed with limma-voom with sample quality weights. All four arms were fitted jointly so the residual variance uses all 10 animals. Contrasts: CORT vs Control, CORT+Ket vs CORT, CORT+Ket vs Control, Ket vs Control, and the CORT main effect of the 2x2 factorial design.
+* **Primary scope = PFC.** BLA CORT vs Control cannot be estimated: after QC, BLA #9970 retains about 0 neurons and BLA #9969 very few. Pooling regions per animal mixes PFC and BLA cells in animal-specific proportions. Adjusting for that proportion with 10 animals produced implausible fold changes (|logFC| > 4 on *Gapdh*, *Aldoa*, *Calm2*), so pooling was kept as a sensitivity analysis only.
+* A subtype is assessable when >= 2 Control and >= 2 CORT animals each have >= `r CFG$de$min_cells_pseudobulk` PFC cells of that subtype: **`r nrow(t4)` subtypes**.
+* Library-quality weights (below) down-weight noisy libraries. Both Control animals receive weights < 0.6, so the control baseline itself is the noisiest arm.
+
+```{r libq}
+kable(libq[, .(mouse = mouse_id, group, n_neurons, median_genes, median_umis, median_pct_mt = round(median_pct_mt, 1), voom_quality_weight)],
+      caption = "Animal-level quality of PFC neurons (voom sample weights; 1 = average).")
+```
+
+# Corticosterone vulnerability
+
+For each subtype the following were computed:
+
+1. **Single-cell DE:** Wilcoxon test with region-matched, equal numbers of CORT and Control cells (up to `r CFG$de$sc_downsample_cells` per arm), padj < 0.05 and |log2FC| >= `r CFG$de$sc_logfc_threshold`.
+2. **Pseudobulk DE:** limma-voom.
+3. **Pathway enrichment:** fgsea on moderated t (reported), plus limma *camera* (used for the score because it accounts for inter-gene correlation).
+4. **Transcriptional distance:** the animal-level ratio of between-arm to within-arm distance on the top 1000 variable genes, plus a cell-level bootstrap.
+
+The **Corticosterone Vulnerability Score (CVS)** is the mean of five min-max-scaled components: log(1 + single-cell DEGs), median |logFC| of the 500 most expressed genes, pseudobulk pi1 (1 - pi0; the estimated fraction of genes affected), the excess fraction of GO:BP sets with camera p < 0.05, and the animal-level distance ratio.
+
+```{r f4, fig.show="hold", out.width="49%"}
+fig("Fig4A_vulnerability_heatmap"); fig("Fig4B_vulnerability_ranked")
+```
+```{r f4c}
+fig("Fig4C_DEG_counts")
+```
+
+```{r t4}
+kable(t4[, .(rank = CVS_rank, subtype, CVS = round(CVS, 2), cells = n_cells_ctrl + n_cells_cort, `sc DEGs` = n_DEG_sc,
+             `pb FDR<0.1` = n_DEG_pb_FDR10, `pb p<0.05` = n_DEG_pb_nominal, `median|lfc|` = round(median_abs_logFC, 2),
+             pi1 = round(pb_effect_pi1, 3), `camera excess` = round(pathway_perturbation, 3), `GO FDR<0.1 (camera)` = n_GO_camera_FDR10,
+             `distance ratio` = round(dist_sample_ratio, 2))], caption = "Table 4. Corticosterone vulnerability ranking (PFC).")
+```
+
+**Interpretation.**
+
+* No subtype has any FDR-significant gene.
+* pi1 is about 0 everywhere.
+* The camera excess is negative everywhere: fewer GO sets reach nominal significance than expected by chance.
+* The between/within animal distance ratio is < 1 for every subtype, so CORT animals are no further from Control animals than two animals in the same arm are from each other.
+
+The number of pseudobulk genes at nominal p < 0.05 (`r min(t4$n_DEG_pb_nominal)`-`r max(t4$n_DEG_pb_nominal)` per subtype) is in the range expected by chance for the number of genes tested. The CVS ranking therefore orders small, non-significant differences. The top CVS population, `r t4$subtype[1]`, is a striatal D2 MSN population, which is not a PFC cell type.
+
+```{r sens}
+kable(sens, caption = "Sensitivity: regions pooled per animal, and CORT main effect from the 2x2 factorial (5 vs 5 animals).")
+```
+
+The factorial CORT main effect (5 vs 5 animals) also finds almost no FDR-significant genes. Its fold changes correlate with the primary CORT vs Control fold changes (Spearman ~0.8), so the direction of effect is stable but its size is small relative to the noise between animals.
+
+```{r fs4, out.width="45%"}
+fig("FigS4_cvs_vs_cellnumber")
+```
+
+# Synaptic dysfunction
+
+Module scores (Seurat AddModuleScore; expression-matched control genes, seed fixed) were computed per cell for 7 GO-derived modules and 4 curated modules (Module_gene_sets.tsv). Scores were averaged per animal x subtype and tested with limma (animal = replicate). Effects are expressed in units of the cell-level SD in Control cells. **Synaptic Dysfunction Score (SDS) = -mean standardised CORT effect over the 10 synaptic modules**, so a positive SDS means CORT lowers synaptic programmes. The immediate-early-gene module is shown but excluded from the SDS, because dissociation induces IEGs ex vivo.
+
+```{r f5a}
+fig("Fig5A_synaptic_heatmap")
+```
+```{r f5b}
+fig("Fig5B_module_comparison")
+```
+```{r f5c, out.width="60%"}
+fig("Fig5C_sds_ranking")
+```
+
+```{r t5}
+kable(t5[, .(rank = SDS_rank, subtype, SDS = round(SDS, 2), `modules down /10` = n_modules_down, `down p<0.05` = n_modules_down_p05,
+             `sign test p` = signif(sign_binom_p, 2), `IEG d` = round(IEG_delta_std, 2), `ketamine d (CK-CORT)` = round(ket_mean_delta_std, 2))],
+      caption = "Table 5. Synaptic dysfunction ranking. 'ketamine d' > 0 = synaptic modules higher in CORT+Ket than CORT.")
+```
+
+**Interpretation.**
+
+* Every assessable subtype has a positive SDS, with `r min(t5$n_modules_down)`-`r max(t5$n_modules_down)` of 10 modules lower in CORT, and ketamine raises the modules again in all subtypes (positive 'ketamine d').
+* The consistency across subtypes is the strongest pattern in this re-analysis and agrees with the paper's synapse-loss and restoration model.
+* Two caveats apply. Modules share genes, so the sign test is descriptive. A global shift that affects all neurons similarly (for example, systematic library-quality differences between arms) cannot be separated from biology with 2 animals per arm. AddModuleScore subtracts expression-matched random genes, which partly controls for global depth effects.
+
+# Ketamine rescue
+
+CORT-associated genes were defined per subtype as pseudobulk p < `r CFG$rescue$cort_gene_p` and |logFC| >= `r CFG$rescue$cort_gene_min_lfc`. A gene counts as normalised when |CORT+Ket - Control| < |CORT - Control|. Genes selected on a noisy CORT vs Control difference will look normalised in an independent arm by regression to the mean alone. The null was therefore built by permuting CORT/CORT+Ket labels among the 5 CORT-exposed animals (9 alternative labellings) and repeating gene selection and scoring. **Rescue Score = observed rescue fraction - mean permuted rescue fraction.**
+
+```{r f6a}
+fig("Fig6A_rescue_score")
+```
+```{r f6b}
+fig("Fig6B_rescue_heatmap")
+```
+```{r f6c, out.width="60%"}
+fig("Fig6C_rescue_vs_vulnerability")
+```
+
+```{r t6}
+kable(t6[, .(rank = Rescue_rank, subtype, `CORT genes` = n_cort_genes, `observed` = round(rescue_fraction, 3), `null mean` = round(null_mean, 3),
+             `null range` = paste0(round(null_min, 2), "-", round(null_max, 2)), `perm p` = rescue_perm_p, `Rescue Score` = round(Rescue_Score, 3),
+             `median recovery` = round(median_recovery, 2), `synaptic modules reversed` = module_rescue_frac)],
+      caption = "Table 6. Ketamine rescue ranking.")
+```
+
+**Most rescued:** `r t6$subtype[1]` (Rescue Score `r f(t6$Rescue_Score[1], 3)`, p = `r t6$rescue_perm_p[1]`). **Least rescued:** `r t6$subtype[nrow(t6)]` (Rescue Score `r f(t6$Rescue_Score[nrow(t6)], 3)`). No subtype's rescue exceeds the permutation null at p < 0.1; the smallest attainable p is 0.1.
+
+# Planar cell polarity (PCP)
+
+```{r f7a}
+fig("Fig7A_pcp_expression")
+```
+```{r f7b}
+fig("Fig7B_pcp_activity_map")
+```
+```{r f7c}
+fig("Fig7C_pcp_synapse_correlation")
+```
+
+```{r t7}
+kable(t7[, .(subtype, `PCP genes tested` = n_core_tested, `PDS (mean |t|)` = round(PDS, 2), `mean logFC` = round(mean_logFC_cort, 2),
+             `n down` = n_core_down, `down p<0.05` = genes_down_p05, `rescued genes` = genes_rescued,
+             `PCP module d` = round(PCP_module_delta_std, 2), `ketamine d` = round(PCP_module_ket_delta_std, 2), SDS = round(SDS, 2))],
+      caption = "Table 7. PCP pathway results per subtype (core genes: Celsr1-3, Prickle1-2, Fzd3, Fzd6, Vangl1-2, Dvl1-3). Exc_CLA_Car3 is absent: no PCP gene passed the expression filter.")
+kable(t7g[set == "core", .(gene, `subtypes tested` = n_subtypes, `n down` = n_down, `mean t (CORT)` = round(mean_t_cort, 2),
+                           `n rescued` = n_rescued, `mean t (Ket vs CORT)` = round(mean_t_ket, 2), `rho vs SDS` = round(rho_logFC_vs_SDS, 2),
+                           `baseline % cells` = round(baseline_pct_mean, 1))],
+      caption = "PCP gene ranking (importance = -mean t(CORT) x fraction of subtypes rescued).")
+```
+
+The PCP Dysregulation Score (PDS) is the mean |moderated t| of the expressed core PCP genes for CORT vs Control. *Vangl1*, *Fzd6* and *Celsr1* are barely detected in neurons in this dataset, and *Vangl2* and *Prickle1* only sparsely. The correlation between the PCP-module change and the SDS across subtypes is weak (rho = `r f(t7$rho_PCPdelta_vs_SDS_across_subtypes[1])`, n = `r nrow(t7)`).
+
+# Integrated prioritisation
+
+```{r f8}
+fig("Fig8A_prioritization")
+```
+```{r fs8, out.width="55%"}
+fig("FigS8_rank_robustness")
+```
+```{r t8}
+kable(t8[, .(rank = rank_main, subtype, CVS = round(CVS, 2), SDS = round(SDS, 2), PDS = round(PDS, 2), Rescue = round(Rescue_Score, 3),
+             `MDD-relevance` = round(MDD_Relevance, 2), `scores used` = n_scores, `LOO rank range` = paste0(rank_LOO_min, "-", rank_LOO_max),
+             `rank-mean rank` = rank_by_rankmean)], caption = "Table 8. Integrated neuronal prioritisation.")
+```
+
+# Mechanistic interpretation of the top-ranked populations
+
+```{r t9a}
+kable(t9a[, head(.SD, 12), by = subtype][, .(subtype, gene, `logFC CORT` = round(logFC_CORT_vs_Control, 2), `p CORT` = signif(P.Value_CORT_vs_Control, 2),
+                                            `logFC Ket vs CORT` = round(logFC_CORTKet_vs_CORT, 2), `ketamine reverses` = ketamine_reverses)],
+      caption = "Most dysregulated genes (top 12 by p; nominal only - none survive FDR).")
+kable(t9b[method == "camera", head(.SD, 6), by = subtype][, .(subtype, term, direction, p = signif(p, 2), FDR = signif(fdr, 2))],
+      caption = "Top GO:BP pathways (camera; none FDR < 0.1).")
+kable(t9c[, .(subtype, gene, `logFC CORT` = round(logFC_CORT_vs_Control, 2), `logFC Ket vs CORT` = round(logFC_CORTKet_vs_CORT, 2),
+              `subtype marker log2FC` = round(marker_log2FC, 2))],
+      caption = "Candidate biomarkers: subtype-enriched genes changed by CORT (p < 0.05) and moved back by ketamine.")
+```
+
+**`r top3[1]` (deep-layer corticothalamic).**
+
+* *Genes:* the largest nominal changes include lower *Scg3*, *Dtna*, *Ywhab*, *Cep170b* and *Rab11fip3* and higher *Rptor*, most of them moved back by ketamine.
+* *Pathways:* the top camera sets point to reduced postsynaptic receptor endocytosis and internalisation and reduced regulation of calcium transport (nominal p ~ 0.01).
+* *Synaptic and rescue evidence:* 8/10 synaptic modules are lower under CORT. This subtype has the largest Rescue Score.
+* *PCP:* no core PCP gene is lower under CORT.
+* *Biomarker candidates:* *Scg3* (a dense-core vesicle/secretogranin protein that can be measured in CSF) and *Pcdh7*.
+
+**`r top3[2]` (upper-layer intratelencephalic).**
+
+* *Synaptic evidence:* 9/10 synaptic modules are lower, with the second-highest SDS overall. Nominal decreases include *Cadm2* (synaptic adhesion), *Rtn4r* (NgR1, which limits structural plasticity), *Nrgn* (neurogranin, a postsynaptic calmodulin-binding protein) and mitochondrial OXPHOS transcripts; all are moved back by ketamine.
+* *Pathways:* calcium-regulated neurotransmitter exocytosis is lower (camera nominal).
+* *PCP:* this subtype has the highest PCP dysregulation. *Celsr2* is lower under CORT (logFC `r f(t7b[subtype=='Exc_L2/3_IT' & gene=='Celsr2', logFC_cort])`, p = `r f(t7b[subtype=='Exc_L2/3_IT' & gene=='Celsr2', P_cort], 3)`) and *Prickle2* is lower (logFC `r f(t7b[subtype=='Exc_L2/3_IT' & gene=='Prickle2', logFC_cort])`, p = `r f(t7b[subtype=='Exc_L2/3_IT' & gene=='Prickle2', P_cort], 2)`), and ketamine raises both. This is the pattern the paper reported by RNAscope in PFC excitatory neurons. The subtype contains the BLA-projecting IT neurons that the paper manipulated chemogenetically and with CRISPR.
+* *Biomarker candidates:* neurogranin (*Nrgn*) is an established CSF synaptic biomarker, so it is the most translatable candidate here.
+
+**`r top3[3]` (claustrum / L6 IT *Car3*).**
+
+* *Synaptic evidence:* this subtype has the highest SDS.
+* *Genes:* *Nrgn* is lower and *Bdnf* and *C1ql3* are higher under CORT.
+* *Caveat:* it is small (`r t4[subtype == top3[3], n_cells_ctrl + n_cells_cort]` Control+CORT PFC cells), only 2 CORT+Ket animals were testable, and its PCP score could not be computed. Its leave-one-score-out rank ranges from `r t8[subtype == top3[3], rank_LOO_min]` to `r t8[subtype == top3[3], rank_LOO_max]`.
+
+**Relevance to MDD biology.** Lower glutamatergic synapse, spine and plasticity programmes in PFC excitatory neurons, reversed by ketamine, match the synaptic-deficit model of MDD and ketamine's synaptogenic action. In human dlPFC snRNA-seq of MDD (Nagy et al. 2020, Nat Neurosci), most changes were in deep-layer excitatory neurons and immature OPCs, which is compatible with the L6 CT signal here. Here the cross-subtype consistency is the robust part of the evidence; which subtype is affected most is not resolved.
+
+# Answers to the seven questions
+
+1. **Most vulnerable to chronic CORT:** by the composite CVS, `r t4$subtype[1]` (CVS `r f(t4$CVS[1])`). This is a striatal contaminant population with no FDR-significant genes. Among cortical populations the highest CVS is `r t4[grepl("^Exc", subtype)]$subtype[1]`. No subtype shows statistically significant transcriptome-wide vulnerability with 2 animals per arm.
+2. **Strongest synaptic dysfunction:** `r t5$subtype[1]` (SDS `r f(t5$SDS[1])`), closely followed by `r t5$subtype[2]` (SDS `r f(t5$SDS[2])`). The ranking among the top two is within noise.
+3. **Most effectively rescued by ketamine:** `r t6$subtype[1]` (Rescue Score `r f(t6$Rescue_Score[1], 3)`, permutation p = `r t6$rescue_perm_p[1]`). Least rescued: `r t6$subtype[nrow(t6)]`.
+4. **Priority for MDD model development:** the composite ranks `r top3[1]` first and `r top3[2]` second, and the leave-one-score-out ranges overlap (`r t8$rank_LOO_min[1]`-`r t8$rank_LOO_max[1]` vs `r t8$rank_LOO_min[2]`-`r t8$rank_LOO_max[2]`). **Recommended: L2/3 IT excitatory neurons (`r top3[2]`)**, with L6 CT as co-candidate.
+5. **Supporting evidence for that choice:**
+    * second-highest SDS, with 9/10 synaptic modules lower under CORT and reversed by ketamine;
+    * the highest PCP dysregulation, with the only nominally significant core-PCP decrease among the top subtypes (*Celsr2*), plus lower *Prickle2*, both raised by ketamine;
+    * nominal decreases in *Nrgn*, *Cadm2* and *Rtn4r*, all reversed by ketamine;
+    * the L6 CT lead rests on a rescue margin that is not significant (p = 0.1);
+    * anatomical concordance with the BLA-projecting IL-PFC IT neurons that the paper validated functionally.
+6. **Most mechanistically important PCP genes:** ***Prickle2*** (consistent CORT decrease, ketamine reversal, and the strongest association with synaptic dysfunction), then ***Celsr2*** (reversed by ketamine in every testable subtype; nominally lower under CORT in L2/3 IT). *Celsr3*, *Vangl2*, *Fzd3* and *Dvl1-3* show no consistent pattern.
+7. **Strongest validation experiment:** retrograde labelling of BLA-projecting IL-PFC neurons combined with MERFISH or multiplexed smFISH (*Prickle2*, *Celsr2*, *Celsr3*, *Nrgn*, *Dlg4*, *Gria1*, layer markers) in >= 6 animals per arm across all four arms, paired with dendritic-spine counts in the same sections. This tests subtype, PCP and synapse coupling in situ at the right replication level, without dissociation artefacts.
+
+# Recommended follow-up experiments (ranked by value)
+
+1. **Spatial single-cell transcriptomics (MERFISH) with projection labelling**, as in Q7. It resolves L2/3 IT vs L6 CT and is free of dissociation artefacts.
+2. **Single-nucleus RNA-seq, >= 6 animals per arm, PFC and BLA processed separately.** Nuclei avoid the ex vivo IEG and mitochondrial artefacts that dominate this dataset. Power is the main limitation here.
+3. **Cell-type-specific *Prickle2* knockdown or overexpression** (Cre-dependent in Cux2-CreER for L2/3 IT or Ntsr1-Cre for L6 CT, or in retrogradely labelled cells), followed by spine imaging and whole-cell mEPSC recording, with and without ketamine.
+4. **Slice electrophysiology** (AMPA/NMDA ratio, mEPSC frequency) in L2/3 vs L6 neurons across the four arms.
+5. **Synaptosome proteomics** of PFC to test whether Prickle2/Celsr2 protein and PSD proteins follow the transcript changes.
+
+# Technical summary (for computational biologists)
+
+* **Input and QC:** GEO GSE191016 filtered CellRanger matrices (mm9) for 20 libraries. QC by fixed floors, a per-library MAD ceiling and a 20% mt cut (chosen at the knee of a bimodal distribution); scDblFinder per library (seeded, serial BiocParallel). Result: `r format(n_keep, big.mark=",")` cells.
+* **Atlas:** Seurat `r packageVersion("Seurat")` log-normalisation; vst HVGs excluding mt, ribo and dissociation-IEG genes; Harmony `r packageVersion("harmony")` by library; Louvain clustering; uwot UMAP.
+* **Annotation:** automatic marker-score annotation with versioned overrides. Clusters with > 70% of cells from one library and neuron subclusters with glial robust z > 5 were excluded automatically.
+* **Differential expression:** animal-level pseudobulk; edgeR filterByExpr and TMM; limma voomWithQualityWeights; robust eBayes; all four arms fitted jointly.
+* **Primary scope:** PFC, because BLA CORT is not estimable. Sensitivities: regions pooled per animal, and the 2x2 factorial CORT main effect.
+* **Single-cell DE:** Wilcoxon (presto) on region-matched, equal-n cells (pseudoreplicated; reported but given one fifth of the weight in the CVS).
+* **Pathways:** fgsea (GO:BP from org.Mm.eg.db / GO.db, offline) and limma camera with estimated inter-gene correlation.
+* **Distances:** animal-level between/within ratio, plus a cell-level bootstrap on within-subtype PCA without Harmony (Harmony would remove treatment signal because each library is a single arm).
+* **Rescue:** permutation null over CORT/CORT+Ket labellings, which addresses regression to the mean.
+* **Scores:** each score is min-max scaled across subtypes, so it is relative within this dataset, not an absolute effect size.
+* **Main limitations:**
+    * n = 2 animals in Control and CORT;
+    * BLA CORT arm lost to QC;
+    * enzymatic dissociation (IEG and mitochondrial artefacts; neurons under-represented, about 24% of retained cells);
+    * mm9 alignment;
+    * only `r nrow(t4)` of `r length(unique(neu_counts$subtype))` neuronal subtypes are assessable;
+    * scores are relative, so a top rank does not imply a significant effect.
+
+# Reproducibility
+
+Seed `r CFG$seed` (each script adds a fixed offset); all parameters in `config/config.yaml`; gene sets in `config/*.yaml`; run `bash run_all.sh`. Environment: `env/environment.yml`, `env/sessionInfo.txt`, and `env/setup_env.sh`, which also installs three Bioconductor annotation data packages into `env/Rlib`.
+
+```{r si}
+si <- sessionInfo()
+pk <- c("Seurat", "SeuratObject", "harmony", "scDblFinder", "edgeR", "limma", "fgsea", "org.Mm.eg.db", "GO.db", "ggplot2")
+kable(data.frame(package = pk, version = sapply(pk, function(p) as.character(packageVersion(p)))), row.names = FALSE,
+      caption = paste("Key package versions;", si$R.version$version.string))
+```

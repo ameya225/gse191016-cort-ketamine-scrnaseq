@@ -1,0 +1,177 @@
+subtype	gene	set	logFC_cort	t_cort	P_cort	logFC_ket	t_ket	P_ket	logFC_ck_vs_ctrl	tested	rescued	baseline_mean	baseline_pct
+Exc_Abi3bp_Igfn1	Celsr1	core								FALSE	FALSE	0	0
+Exc_Abi3bp_Igfn1	Celsr2	core	0.3523	0.4163	0.6772	-0.533	-0.7127	0.476	-0.1807	TRUE	TRUE	0.4617	22.45
+Exc_Abi3bp_Igfn1	Celsr3	core								FALSE	FALSE	0.4342	22.45
+Exc_Abi3bp_Igfn1	Prickle1	core								FALSE	FALSE	0.1738	8.163
+Exc_Abi3bp_Igfn1	Prickle2	core	0.6383	0.5344	0.5931	-0.6618	-0.6841	0.494	-0.0235	TRUE	TRUE	0.3212	16.33
+Exc_Abi3bp_Igfn1	Fzd3	core	-0.463	-0.4585	0.6466	-0.6507	-0.6466	0.5179	-1.114	TRUE	FALSE	0.5354	24.49
+Exc_Abi3bp_Igfn1	Fzd6	core								FALSE	FALSE	0	0
+Exc_Abi3bp_Igfn1	Vangl1	core								FALSE	FALSE	0.03441	2.041
+Exc_Abi3bp_Igfn1	Vangl2	core								FALSE	FALSE	0.1838	10.2
+Exc_Abi3bp_Igfn1	Dvl1	core	-0.104	-0.07205	0.9426	1.648	1.466	0.1426	1.544	TRUE	FALSE	0.4273	22.45
+Exc_Abi3bp_Igfn1	Dvl2	core								FALSE	FALSE	0.4037	20.41
+Exc_Abi3bp_Igfn1	Dvl3	core								FALSE	FALSE	0.1135	6.122
+Exc_Abi3bp_Igfn1	Ankrd6	extended								FALSE	FALSE	0.024	2.041
+Exc_Abi3bp_Igfn1	Scrib	extended								FALSE	FALSE	0.1109	6.122
+Exc_Abi3bp_Igfn1	Daam1	extended								FALSE	FALSE	0.179	8.163
+Exc_Abi3bp_Igfn1	Wnt5a	extended								FALSE	FALSE	0.07258	4.082
+Exc_Abi3bp_Igfn1	Ror2	extended								FALSE	FALSE	0	0
+Exc_Abi3bp_Igfn1	Ryk	extended								FALSE	FALSE	0.1709	10.2
+Exc_Abi3bp_Igfn1	Invs	extended								FALSE	FALSE	0.1298	6.122
+Exc_Abi3bp_Igfn1	Ptk7	extended								FALSE	FALSE	0	0
+Exc_Abi3bp_Igfn1	Fat4	extended								FALSE	FALSE	0.2553	12.24
+Exc_Abi3bp_Igfn1	Dchs1	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Celsr1	core								FALSE	FALSE	0	0
+Exc_CLA_Car3	Celsr2	core								FALSE	FALSE	0.5918	32
+Exc_CLA_Car3	Celsr3	core								FALSE	FALSE	0.3984	20
+Exc_CLA_Car3	Prickle1	core								FALSE	FALSE	0.04541	4
+Exc_CLA_Car3	Prickle2	core								FALSE	FALSE	0.4319	28
+Exc_CLA_Car3	Fzd3	core								FALSE	FALSE	0.1828	8
+Exc_CLA_Car3	Fzd6	core								FALSE	FALSE	0	0
+Exc_CLA_Car3	Vangl1	core								FALSE	FALSE	0	0
+Exc_CLA_Car3	Vangl2	core								FALSE	FALSE	0.17	8
+Exc_CLA_Car3	Dvl1	core								FALSE	FALSE	0.4101	20
+Exc_CLA_Car3	Dvl2	core								FALSE	FALSE	0.2178	12
+Exc_CLA_Car3	Dvl3	core								FALSE	FALSE	0.3	16
+Exc_CLA_Car3	Ankrd6	extended								FALSE	FALSE	0.1346	8
+Exc_CLA_Car3	Scrib	extended	1.315	0.9326	0.3549	-0.339	-0.3488	0.7285	0.976	TRUE	TRUE	0.157	8
+Exc_CLA_Car3	Daam1	extended								FALSE	FALSE	0.2857	20
+Exc_CLA_Car3	Wnt5a	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Ror2	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Ryk	extended								FALSE	FALSE	0.2058	12
+Exc_CLA_Car3	Invs	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Ptk7	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Fat4	extended								FALSE	FALSE	0	0
+Exc_CLA_Car3	Dchs1	extended								FALSE	FALSE	0	0
+Exc_Cpne7_Miat	Celsr1	core								FALSE	FALSE	0.009074	0.4184
+Exc_Cpne7_Miat	Celsr2	core	0.4906	0.7575	0.4507	-0.4324	-0.8121	0.4188	0.05816	TRUE	TRUE	0.4453	17.57
+Exc_Cpne7_Miat	Celsr3	core	-0.4422	-0.4239	0.6757	1.059	1.317	0.2011	0.6168	TRUE	FALSE	0.4225	16.32
+Exc_Cpne7_Miat	Prickle1	core	0.08104	0.1054	0.9163	-0.7282	-1.047	0.2978	-0.6471	TRUE	FALSE	0.04942	2.092
+Exc_Cpne7_Miat	Prickle2	core	0.5164	0.593	0.5546	0.2291	0.3474	0.7291	0.7455	TRUE	FALSE	0.1981	8.368
+Exc_Cpne7_Miat	Fzd3	core	0.3738	0.4614	0.6456	-0.7556	-1.159	0.2496	-0.3818	TRUE	FALSE	0.1886	7.531
+Exc_Cpne7_Miat	Fzd6	core								FALSE	FALSE	0	0
+Exc_Cpne7_Miat	Vangl1	core								FALSE	FALSE	0.01074	0.4184
+Exc_Cpne7_Miat	Vangl2	core								FALSE	FALSE	0.02299	0.8368
+Exc_Cpne7_Miat	Dvl1	core	-0.393	-0.523	0.6022	0.3203	0.5499	0.5837	-0.07275	TRUE	TRUE	0.4337	16.74
+Exc_Cpne7_Miat	Dvl2	core	-0.6255	-0.7176	0.4748	1.192	1.592	0.1147	0.566	TRUE	TRUE	0.1416	5.858
+Exc_Cpne7_Miat	Dvl3	core	-0.455	-0.4462	0.6565	0.8021	0.9342	0.3526	0.3471	TRUE	TRUE	0.131	5.858
+Exc_Cpne7_Miat	Ankrd6	extended								FALSE	FALSE	0.05462	2.092
+Exc_Cpne7_Miat	Scrib	extended	0.8233	1.042	0.3002	-0.6809	-1.089	0.2792	0.1424	TRUE	TRUE	0.1751	7.113
+Exc_Cpne7_Miat	Daam1	extended	0.4132	0.5093	0.6118	0.2874	0.4265	0.6707	0.7006	TRUE	FALSE	0.2084	8.368
+Exc_Cpne7_Miat	Wnt5a	extended								FALSE	FALSE	0.0336	1.674
+Exc_Cpne7_Miat	Ror2	extended								FALSE	FALSE	0	0
+Exc_Cpne7_Miat	Ryk	extended	0.9177	1.139	0.2576	-0.9106	-1.461	0.1474	0.007093	TRUE	TRUE	0.1429	5.858
+Exc_Cpne7_Miat	Invs	extended								FALSE	FALSE	0.079	2.929
+Exc_Cpne7_Miat	Ptk7	extended								FALSE	FALSE	0	0
+Exc_Cpne7_Miat	Fat4	extended								FALSE	FALSE	0.0854	3.766
+Exc_Cpne7_Miat	Dchs1	extended								FALSE	FALSE	0.03466	1.255
+Exc_Frzb_Hs3st1	Celsr1	core								FALSE	FALSE	0	0
+Exc_Frzb_Hs3st1	Celsr2	core	0.9487	1.939	0.05596	-0.5983	-1.552	0.1244	0.3504	TRUE	TRUE	0.8385	48.28
+Exc_Frzb_Hs3st1	Celsr3	core	0.3077	0.5457	0.5868	0.007608	0.01724	0.9863	0.3153	TRUE	FALSE	0.4561	30.34
+Exc_Frzb_Hs3st1	Prickle1	core	0.2473	0.3199	0.7499	-0.5863	-0.9175	0.3616	-0.339	TRUE	FALSE	0.1555	11.03
+Exc_Frzb_Hs3st1	Prickle2	core	-0.6116	-1.021	0.3105	0.114	0.2131	0.8318	-0.4976	TRUE	TRUE	0.4894	31.72
+Exc_Frzb_Hs3st1	Fzd3	core	0.3113	0.695	0.489	-0.3724	-1.007	0.3167	-0.0611	TRUE	TRUE	0.8613	48.28
+Exc_Frzb_Hs3st1	Fzd6	core								FALSE	FALSE	0	0
+Exc_Frzb_Hs3st1	Vangl1	core								FALSE	FALSE	0	0
+Exc_Frzb_Hs3st1	Vangl2	core	0.7182	0.4329	0.6662	0.6963	0.6433	0.5218	1.415	TRUE	FALSE	0.07171	4.828
+Exc_Frzb_Hs3st1	Dvl1	core	1.401	2.169	0.03299	-0.6929	-1.552	0.1245	0.7084	TRUE	TRUE	0.235	15.86
+Exc_Frzb_Hs3st1	Dvl2	core	0.09754	0.07418	0.941	0.4499	0.4188	0.6765	0.5474	TRUE	FALSE	0.1216	8.966
+Exc_Frzb_Hs3st1	Dvl3	core	0.9716	0.8735	0.3859	-0.5431	-0.8628	0.3918	0.4285	TRUE	TRUE	0.1825	14.48
+Exc_Frzb_Hs3st1	Ankrd6	extended	-1.517	-1.382	0.1708	0.2395	0.2207	0.8259	-1.278	TRUE	TRUE	0.186	13.79
+Exc_Frzb_Hs3st1	Scrib	extended								FALSE	FALSE	0.1202	8.276
+Exc_Frzb_Hs3st1	Daam1	extended	-0.1257	-0.1333	0.8943	0.946	1.34	0.1839	0.8203	TRUE	FALSE	0.1983	14.48
+Exc_Frzb_Hs3st1	Wnt5a	extended								FALSE	FALSE	0.01656	1.379
+Exc_Frzb_Hs3st1	Ror2	extended								FALSE	FALSE	0.01147	0.6897
+Exc_Frzb_Hs3st1	Ryk	extended	-0.9061	-1.172	0.2445	0.08126	0.1119	0.9112	-0.8248	TRUE	TRUE	0.2018	13.1
+Exc_Frzb_Hs3st1	Invs	extended								FALSE	FALSE	0.07413	5.517
+Exc_Frzb_Hs3st1	Ptk7	extended								FALSE	FALSE	0	0
+Exc_Frzb_Hs3st1	Fat4	extended								FALSE	FALSE	0.1056	6.897
+Exc_Frzb_Hs3st1	Dchs1	extended								FALSE	FALSE	0	0
+Exc_L2/3_IT	Celsr1	core								FALSE	FALSE	0	0
+Exc_L2/3_IT	Celsr2	core	-1.67	-2.295	0.02293	1.076	1.656	0.09957	-0.5935	TRUE	TRUE	0.6561	37.84
+Exc_L2/3_IT	Celsr3	core	0.8959	1.101	0.2722	0.2065	0.3538	0.7239	1.102	TRUE	FALSE	0.5227	28.38
+Exc_L2/3_IT	Prickle1	core								FALSE	FALSE	0.1747	10.81
+Exc_L2/3_IT	Prickle2	core	-1.291	-1.522	0.1296	0.718	0.9257	0.3557	-0.573	TRUE	TRUE	0.4873	27.03
+Exc_L2/3_IT	Fzd3	core	-0.4513	-0.5521	0.5824	0.162	0.2242	0.8232	-0.2893	TRUE	TRUE	0.6272	37.84
+Exc_L2/3_IT	Fzd6	core								FALSE	FALSE	0	0
+Exc_L2/3_IT	Vangl1	core								FALSE	FALSE	0	0
+Exc_L2/3_IT	Vangl2	core								FALSE	FALSE	0.04752	2.703
+Exc_L2/3_IT	Dvl1	core	0.02384	0.03323	0.9735	-0.207	-0.3515	0.7256	-0.1832	TRUE	FALSE	0.3907	24.32
+Exc_L2/3_IT	Dvl2	core	1.126	0.8402	0.4018	0.2218	0.2671	0.7897	1.348	TRUE	FALSE	0.1607	9.459
+Exc_L2/3_IT	Dvl3	core	0.7142	0.8325	0.4062	-1.352	-1.749	0.08192	-0.6376	TRUE	TRUE	0.2498	14.86
+Exc_L2/3_IT	Ankrd6	extended								FALSE	FALSE	0.09628	5.405
+Exc_L2/3_IT	Scrib	extended	2.043	1.368	0.1728	-0.2277	-0.2351	0.8144	1.816	TRUE	TRUE	0	0
+Exc_L2/3_IT	Daam1	extended	-0.3004	-0.3235	0.7466	0.1055	0.1445	0.8853	-0.1949	TRUE	TRUE	0.2884	17.57
+Exc_L2/3_IT	Wnt5a	extended								FALSE	FALSE	0.02662	1.351
+Exc_L2/3_IT	Ror2	extended								FALSE	FALSE	0	0
+Exc_L2/3_IT	Ryk	extended	1.964	1.585	0.1145	-1.667	-2.214	0.02793	0.2973	TRUE	TRUE	0.1662	10.81
+Exc_L2/3_IT	Invs	extended	1.274	0.9248	0.3562	-0.2634	-0.3231	0.7469	1.011	TRUE	TRUE	0.04813	2.703
+Exc_L2/3_IT	Ptk7	extended								FALSE	FALSE	0	0
+Exc_L2/3_IT	Fat4	extended								FALSE	FALSE	0.09914	5.405
+Exc_L2/3_IT	Dchs1	extended								FALSE	FALSE	0	0
+Exc_L6_CT	Celsr1	core								FALSE	FALSE	0	0
+Exc_L6_CT	Celsr2	core	0.4385	0.7706	0.4441	-0.5795	-1.3	0.1987	-0.141	TRUE	TRUE	0.6557	33.33
+Exc_L6_CT	Celsr3	core	0.105	0.1635	0.8707	0.1625	0.3321	0.741	0.2675	TRUE	FALSE	0.5286	26.98
+Exc_L6_CT	Prickle1	core								FALSE	FALSE	0.1854	12.7
+Exc_L6_CT	Prickle2	core								FALSE	FALSE	0.2816	15.87
+Exc_L6_CT	Fzd3	core	0.716	0.951	0.3456	-0.1414	-0.2623	0.7941	0.5746	TRUE	TRUE	0.3378	19.05
+Exc_L6_CT	Fzd6	core								FALSE	FALSE	0	0
+Exc_L6_CT	Vangl1	core								FALSE	FALSE	0	0
+Exc_L6_CT	Vangl2	core								FALSE	FALSE	0.1642	9.524
+Exc_L6_CT	Dvl1	core	0.9323	1.265	0.2126	-1.306	-2.144	0.03763	-0.3741	TRUE	TRUE	0.431	20.63
+Exc_L6_CT	Dvl2	core								FALSE	FALSE	0.2048	11.11
+Exc_L6_CT	Dvl3	core								FALSE	FALSE	0.1141	6.349
+Exc_L6_CT	Ankrd6	extended								FALSE	FALSE	0.03209	1.587
+Exc_L6_CT	Scrib	extended	-0.1323	-0.134	0.8939	-0.6437	-0.9049	0.3693	-0.776	TRUE	FALSE	0.1685	9.524
+Exc_L6_CT	Daam1	extended								FALSE	FALSE	0.09755	4.762
+Exc_L6_CT	Wnt5a	extended								FALSE	FALSE	0	0
+Exc_L6_CT	Ror2	extended								FALSE	FALSE	0.03951	1.587
+Exc_L6_CT	Ryk	extended								FALSE	FALSE	0.06175	3.175
+Exc_L6_CT	Invs	extended								FALSE	FALSE	0.2019	12.7
+Exc_L6_CT	Ptk7	extended								FALSE	FALSE	0	0
+Exc_L6_CT	Fat4	extended								FALSE	FALSE	0	0
+Exc_L6_CT	Dchs1	extended								FALSE	FALSE	0	0
+Exc_Rspo2_Hs3st2	Celsr1	core								FALSE	FALSE	0	0
+Exc_Rspo2_Hs3st2	Celsr2	core	-0.6345	-1.168	0.2437	0.6228	1.476	0.1409	-0.01167	TRUE	TRUE	0.9638	55.66
+Exc_Rspo2_Hs3st2	Celsr3	core	0.529	0.7272	0.4677	0.1531	0.2894	0.7725	0.6821	TRUE	FALSE	0.3961	24.53
+Exc_Rspo2_Hs3st2	Prickle1	core	1.248	1.483	0.1391	-1.358	-2.423	0.01598	-0.1092	TRUE	TRUE	0.1362	9.434
+Exc_Rspo2_Hs3st2	Prickle2	core	-0.03243	-0.04841	0.9614	0.1379	0.2707	0.7868	0.1054	TRUE	FALSE	0.4156	29.25
+Exc_Rspo2_Hs3st2	Fzd3	core	-0.2797	-0.4799	0.6318	-0.5005	-1.053	0.2935	-0.7802	TRUE	FALSE	0.7096	41.51
+Exc_Rspo2_Hs3st2	Fzd6	core								FALSE	FALSE	0.01068	0.9434
+Exc_Rspo2_Hs3st2	Vangl1	core								FALSE	FALSE	0.03068	1.887
+Exc_Rspo2_Hs3st2	Vangl2	core								FALSE	FALSE	0.09197	5.66
+Exc_Rspo2_Hs3st2	Dvl1	core	0.7679	1.179	0.2394	-0.4385	-0.9664	0.3346	0.3294	TRUE	TRUE	0.441	30.19
+Exc_Rspo2_Hs3st2	Dvl2	core	1.327	1.021	0.3082	-1.052	-1.444	0.1497	0.2749	TRUE	TRUE	0.1183	8.491
+Exc_Rspo2_Hs3st2	Dvl3	core	-0.1076	-0.1226	0.9025	0.01451	0.02054	0.9836	-0.0931	TRUE	TRUE	0.1551	10.38
+Exc_Rspo2_Hs3st2	Ankrd6	extended								FALSE	FALSE	0.03551	2.83
+Exc_Rspo2_Hs3st2	Scrib	extended	1.661	1.185	0.2371	-0.699	-1.056	0.2918	0.9616	TRUE	TRUE	0.1351	9.434
+Exc_Rspo2_Hs3st2	Daam1	extended	0.8505	1.121	0.2634	-0.572	-1.083	0.2796	0.2785	TRUE	TRUE	0.2825	20.75
+Exc_Rspo2_Hs3st2	Wnt5a	extended								FALSE	FALSE	0.05497	3.774
+Exc_Rspo2_Hs3st2	Ror2	extended								FALSE	FALSE	0	0
+Exc_Rspo2_Hs3st2	Ryk	extended	0.06968	0.06496	0.9482	0.7128	1.007	0.3149	0.7825	TRUE	FALSE	0.1831	13.21
+Exc_Rspo2_Hs3st2	Invs	extended								FALSE	FALSE	0.1423	8.491
+Exc_Rspo2_Hs3st2	Ptk7	extended								FALSE	FALSE	0	0
+Exc_Rspo2_Hs3st2	Fat4	extended								FALSE	FALSE	0.05304	3.774
+Exc_Rspo2_Hs3st2	Dchs1	extended								FALSE	FALSE	0	0
+Inh_MSN_D2	Celsr1	core								FALSE	FALSE	0	0
+Inh_MSN_D2	Celsr2	core	-0.182	-0.2582	0.7967	0.2913	0.5055	0.6141	0.1093	TRUE	TRUE	0.4251	21.21
+Inh_MSN_D2	Celsr3	core	-0.2438	-0.371	0.7113	0.1482	0.2718	0.7862	-0.0956	TRUE	TRUE	0.2866	14.14
+Inh_MSN_D2	Prickle1	core								FALSE	FALSE	0.14	8.081
+Inh_MSN_D2	Prickle2	core	-1.918	-1.745	0.08358	1.445	1.432	0.1549	-0.4722	TRUE	TRUE	0.3062	17.17
+Inh_MSN_D2	Fzd3	core	-0.2273	-0.3303	0.7417	0.04579	0.07989	0.9365	-0.1815	TRUE	TRUE	0.468	23.23
+Inh_MSN_D2	Fzd6	core								FALSE	FALSE	0	0
+Inh_MSN_D2	Vangl1	core								FALSE	FALSE	0	0
+Inh_MSN_D2	Vangl2	core								FALSE	FALSE	0	0
+Inh_MSN_D2	Dvl1	core	0.07773	0.09693	0.923	-0.3129	-0.4692	0.6398	-0.2351	TRUE	FALSE	0.2075	11.11
+Inh_MSN_D2	Dvl2	core	0.4535	0.3613	0.7186	0.2618	0.3229	0.7474	0.7153	TRUE	FALSE	0.07021	4.04
+Inh_MSN_D2	Dvl3	core								FALSE	FALSE	0.05342	3.03
+Inh_MSN_D2	Ankrd6	extended								FALSE	FALSE	0.04284	2.02
+Inh_MSN_D2	Scrib	extended								FALSE	FALSE	0	0
+Inh_MSN_D2	Daam1	extended								FALSE	FALSE	0.1783	9.091
+Inh_MSN_D2	Wnt5a	extended								FALSE	FALSE	0.07024	4.04
+Inh_MSN_D2	Ror2	extended								FALSE	FALSE	0	0
+Inh_MSN_D2	Ryk	extended	-0.004988	-0.004757	0.9962	0.04864	0.06257	0.9502	0.04365	TRUE	FALSE	0.1444	8.081
+Inh_MSN_D2	Invs	extended								FALSE	FALSE	0.05642	3.03
+Inh_MSN_D2	Ptk7	extended								FALSE	FALSE	0.01643	1.01
+Inh_MSN_D2	Fat4	extended								FALSE	FALSE	0	0
+Inh_MSN_D2	Dchs1	extended								FALSE	FALSE	0.03034	2.02

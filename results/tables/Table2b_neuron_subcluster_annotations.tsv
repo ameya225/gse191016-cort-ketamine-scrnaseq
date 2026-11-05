@@ -1,0 +1,22 @@
+subcluster	exc_level	inh_level	class	subtype	score	margin	glia_max_robust_z	glia_class	top_sample	top_sample_frac	n_cells	frac_PFC	top_markers
+N0	1.278	0.296	Exc	Exc_Cpne7_Miat	0.437	0.061	0.5	Ependymal_choroid	BLA_BCD-Sal_9901	0.16	1059	0.586	Cpne7, Ankrd11, AC149090.1, Miat, Srrm2, Mical2, Kcnq1ot1, Ahi1, Matk, Celf4, Cacna1a, Snrnp70
+N1	1.221	0.647	Exc	Glia_contaminated_excluded	0.747	0.442	14.18	Endothelial	BLA_CORT-Sal_9970	0.589	633	0.166	Ttr, Mfge8, Apoe, Hopx, S100a13, Ubb, Htra1, Uqcr11, Dbi, Mt2, Gm11808, Plpp3
+N2	1.656	0.13	Exc	Exc_Frzb_Hs3st1	0.64	0.063	0.005	Astrocytes	PFC_CORT-Ket_9971	0.133	541	0.628	Frzb, Hs3st1, Lrrn1, Chgb, Nptxr, Hspa2, Nov, Ndst4, Fam19a2, Slc30a3, Kcnj4, Epdr1
+N3	1.535	0.124	Exc	Exc_Rspo2_Hs3st2	1.133	0.124	0.573	Astrocytes	PFC_CORT-Ket_9971	0.176	449	0.69	Rspo2, Hs3st2, Dkkl1, Etv1, Neurod6, Gfra2, Sccpdh, C1ql3, Kcng1, Hgf, Dkk3, Bmp3
+N4	0.446	1.582	Inh	Inh_MSN_D2	3.75	2.472	0.445	Oligodendrocytes	PFC_CORT-Ket_9971	0.158	444	0.813	Gpr6, Adora2a, Drd2, Penk, Rgs9, Gpr88, Mhrt, Tgfa, Nexn, Lrrc10b, Mme, Gprin3
+N5	1.411	0.139	Exc	Exc_L6_CT	1.538	1.161	1.767	Endothelial	PFC_CORT-Ket_9971	0.24	367	0.883	Ighm, Nxph3, Rai14, Rell1, Col5a1, Sdk2, Zfpm2, Rnf152, Tpbg, Col12a1, Podn, Cdh24
+N6	1.296	0.128	Exc	Exc_L2/3_IT	1.859	1.544	-0.033	Astrocytes	PFC_CORT-Ket_9971	0.168	364	0.766	Stard8, Cd34, Nectin3, Etnk2, Cpne9, Itga4, Robo3, Rasgrf2, BC030499, Gpc6, Greb1l, Lamp5
+N7	1.135	0.753	Exc	Glia_contaminated_excluded	0.375	0.1	6.592	Endothelial	PFC_BCD-Ket_9949	0.146	343	0.793	Aspa, Mertk, Tmem63a, Neat1, Mag, Mog, Cldn11, 1700047M11Rik, Plp1, Gjc3, Phkg1, Mal
+N8	1.488	0.155	Exc	Exc_L4/5_IT	2.196	1.784	1.19	Astrocytes	PFC_CORT-Ket_9971	0.254	315	0.908	Rspo1, Gm29674, Rorb, Kcnab3, Ddit4l, Pld5, Adam33, Kcnh5, Pamr1, AC124561.1, Exph5, Cpne9
+N9	0.381	2.133	Inh	Inh_Sst	3.247	0.853	-0.203	Oligodendrocytes	PFC_CORT-Ket_9971	0.175	275	0.673	Crhbp, Sst, Tmem132c, Lhx6, Eya4, Moxd1, Nxph1, Rbp4, Pvalb, Sox6, Npy, Btbd11
+N10	0.532	1.704	Inh	Inh_ITC_CeA	1.764	0.777	2.195	Endothelial	BLA_BCD-Sal_9901	0.124	233	0.459	Baiap3, Pbx3, Foxp2, Tshz1, Pcdh8, Tmem255a, Six3, Sv2c, Erbb4, Inpp4b, Cpne2, Ccdc187
+N11	0.353	1.627	Inh	Inh_MSN_D1	3.441	2.662	0.76	Oligodendrocytes	PFC_BCD-Ket_9946	0.184	223	0.865	Slc35d3, Tac1, Gpr139, Pdyn, Drd1, Syndig1l, Gpr149, Isl1, Rxrg, Tgfa, Scn4b, Serpina9
+N12	1.442	0.172	Exc	Exc_Abi3bp_Igfn1	0.246	0.043	0.231	Ependymal_choroid	BLA_BCD-Sal_9901	0.126	183	0.628	Abi3bp, Igfn1, Ndst4, Epha6, Zfp536, Gm46123, Fam19a2, Zfp618, Nrp2, Fras1, Pid1, Crtac1
+N13	1.657	0.106	Exc	Exc_CLA_Car3	3.717	0.948	2.531	Endothelial	PFC_CORT-Ket_9971	0.242	132	0.826	Nr4a2, Col24a1, Oprk1, Sstr2, Cbln1, Tmem163, Gnb4, Gfra1, Rgs12, Col11a1, Lypd6b, Rxfp1
+N14	1.2	0.223	Exc	Exc_L5_PT	2.28	1.078	-0.31	Oligodendrocytes	PFC_CORT-Ket_9971	0.238	122	0.861	Fam84b, Fezf2, Pou3f1, Coro6, Gm19410, Npr3, Bcl6, 3100002H09Rik, Npnt, Igfbp4, Nefh, Tcerg1l
+N15	1.468	1.14	Exc	Exc_Piriform_CoA	2.401	1.063	3.077	Pericytes	BLA_BCD-Sal_9947	0.161	118	0.347	Ndnf, Ecel1, Slc17a6, Tmem163, AW551984, Reln, Gpx3, Resp18, Calb2, Adcyap1, Zim1, Scg2
+N16	0.36	2.157	Inh	Inh_Vip	3.318	0.723	2.876	Microglia	BLA_BCD-Sal_9901	0.13	115	0.478	Vip, Tac2, Htr3a, Crh, Npas1, Adarb2, Prox1, Igf1, Frem1, Dlx6os1, Pde5a, Dlx1
+N17	1.086	1.003	Exc	Glia_contaminated_excluded	0.489	0.124	64.802	Endothelial	PFC_BCD-Ket_9949	0.243	111	0.775	Nostrin, Slco1a4, Abcb1a, Ly6a, Flt1, Ly6c1, Prom1, Cldn5, Ptprb, Adgrl4, Itih5, Clec2d
+N18	0.308	3.2	Inh	Inh_Lamp5	2.914	1.889	1.768	OPCs	PFC_CORT-Sal_9970	0.119	67	0.537	Hapln1, Ddr2, Egfr, Pnoc, Kit, Npy, Baiap2l2, Fam46a, Cplx3, Gm16070, Pgf, Kirrel
+N19	0.937	0.576	Exc	Glia_contaminated_excluded	0.355	0.027	19.371	OPCs	BLA_BCD-Sal_9901	0.119	59	0.678	Neu4, Cspg4, Pdgfra, Sema3d, Gpr17, Matn4, Olig2, C1ql1, Rlbp1, Tmem100, Vcan, Ednrb
+N20	1.242	0.647	Exc	Glia_contaminated_excluded	0.235	0.027	62.902	Microglia	BLA_CORT-Sal_9970	0.591	44	0.273	Fcrls, C1qb, P2ry12, Selplg, Trem2, C1qc, Tmem119, Tyrobp, Ctss, Csf1r, Cx3cr1, Laptm5

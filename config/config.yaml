@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# GSE191016 (Freitas et al. 2024, PMID 38858386) re-analysis - global settings
+# Every script reads this file; change parameters here, never inside scripts.
+# ---------------------------------------------------------------------------
+seed: 20240620          # global seed (GEO release date of the BLA samples)
+n_threads: 4
+
+qc:
+  # Applied per sample: hard floors plus a robust MAD rule on the upper tail.
+  min_features: 300     # < 300 genes = empty droplet / debris in 10x v3 brain data
+  min_counts: 500
+  max_features_hard: 7500
+  max_mads: 5           # upper bound on log10(nCount), log10(nFeature): median + 5 MAD
+  max_percent_mt: 20    # %mt is bimodal (50% of barcodes > 46% mt, median 367 genes = damaged cells).
+                        # Median genes/cell is flat up to 15% (871-1006), still 705 at 15-20%, and
+                        # falls to 566 at 20-30% -> 20% is the knee (see QC_mt_knee.tsv).
+  max_percent_ribo: 25
+  remove_doublets: true # scDblFinder (per-sample, seeded)
+
+atlas:
+  n_hvg: 3000
+  n_pcs: 30
+  harmony_group: "sample_id"
+  k_param: 20
+  resolution: 0.8
+  umap_min_dist: 0.3
+  max_single_sample_frac: 0.7   # clusters dominated by one library are flagged and excluded
+
+neurons:
+  n_hvg: 2000
+  n_pcs: 25
+  k_param: 20
+  resolution: 0.8
+  min_cells_per_subtype: 80
+  min_label_margin: 0.15        # below this, a subcluster is named by its top markers, not a canonical label
+  max_glia_robust_z: 5          # neuron subclusters with glial marker robust z > 5 = doublets/ambient, excluded
+
+de:
+  region_scope: PFC            # primary analysis region (PFC | BLA | pooled); see R/de_functions.R header
+  min_cells_pseudobulk: 5      # an ANIMAL contributes to a subtype pseudobulk only if >= 5 cells (PFC+BLA summed)
+  min_samples_per_group: 2     # need >= 2 animals in Control and in CORT
+  fdr: 0.10
+  nominal_p: 0.05
+  min_abs_lfc: 0.25
+  sc_downsample_cells: 150     # single-cell DE: equal cells per arm per subtype (removes power bias)
+  sc_logfc_threshold: 0.25
+  sc_min_pct: 0.10
+
+distance:
+  n_pcs: 20
+  n_boot: 100
+  n_cells: 100
+
+rescue:
+  cort_gene_p: 0.05
+  cort_gene_min_lfc: 0.25
+  min_cort_genes: 20
+  top_n_fallback: 100
+
+pcp:
+  core_genes: [Celsr1, Celsr2, Celsr3, Prickle1, Prickle2, Fzd3, Fzd6, Vangl1, Vangl2, Dvl1, Dvl2, Dvl3]
+  extended_genes: [Ankrd6, Scrib, Daam1, Wnt5a, Ror2, Ryk, Invs, Ptk7, Fat4, Dchs1]
+
+# --- CORT sub-population module (scripts 11-13, run_cort_subpop.sh) -----------
+cort_subpop:
+  outdir: results/cort_subpop
+  scope: PFC                    # BLA CORT arm has ~no neurons after QC (see main README)
+  min_class_cells: 80           # a population is considered only if >= 80 PFC cells in total
+  separability:                 # animal-pair classifier test (scripts/11)
+    min_cells_per_animal: 15
+    max_cells_per_animal: 60
+    n_hvg: 1000
+    n_pcs: 10
+    n_folds: 5
+    n_rep: 30
+  psd95_complex: [Dlg4, Dlg3, Dlg2, Dlgap1, Dlgap2, Dlgap3, Dlgap4, Shank1, Shank2, Shank3, Homer1,
+                  Grin1, Grin2a, Grin2b, Gria1, Gria2, Cacng2, Cacng8, Nlgn1, Nlgn2, Nlgn3, Syngap1,
+                  Camk2a, Nos1, Lrrc7, Cript, Kalrn, Adam22, Lgi1, Sptan1]
+  maguk_family: [Dlg1, Dlg2, Dlg3, Dlg4]
+  # Targeted CORT-response read-outs (scripts/12). Defined a priori as canonical
+  # glucocorticoid-receptor (GR) target genes and core circadian-clock genes;
+  # GR signalling entrains peripheral/glial clocks, so both are expected CORT read-outs.
+  gr_targets: [Fkbp5, Tsc22d3, Sgk1, Per1, Klf9, Klf15, Zbtb16, Errfi1, Ddit4, Sult1a1, Mt2, Pdk4, Cdkn1a,
+               Nfkbia, Fam107a, Hif3a, Map3k6, Arrdc2, Sesn1, Mertk, Glul, Plin4, Lcn2, Cables1]
+  clock_output: [Dbp, Tef, Hlf, Nr1d1, Nr1d2, Per1, Per2, Per3, Cry2, Ciart, Bhlhe40, Bhlhe41]
+  clock_antiphase: [Arntl, Npas2, Clock, Nfil3, Cry1]

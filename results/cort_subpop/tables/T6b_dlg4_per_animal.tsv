@@ -1,0 +1,219 @@
+key	label	mouse_id	group	n_cells	dlg4_cpm	dlg4_detect	dlg4_mean_lognorm	median_umi
+class::Excitatory_neurons	[class] Excitatory_neurons	9901	Control	229	335.9	0.4891	0.9335	1999
+class::Excitatory_neurons	[class] Excitatory_neurons	9946	Ket	385	419.1	0.6961	1.273	3205
+class::Excitatory_neurons	[class] Excitatory_neurons	9947	Control	123	188	0.2764	0.5472	1776
+class::Excitatory_neurons	[class] Excitatory_neurons	9949	Ket	182	390.1	0.4121	0.9084	1102
+class::Excitatory_neurons	[class] Excitatory_neurons	9967	CORT_Ket	96	392.2	0.5938	1.121	2503
+class::Excitatory_neurons	[class] Excitatory_neurons	9968	CORT_Ket	241	334.7	0.4066	0.8469	1603
+class::Excitatory_neurons	[class] Excitatory_neurons	9969	CORT	132	299.7	0.3182	0.6896	956
+class::Excitatory_neurons	[class] Excitatory_neurons	9970	CORT	319	315.7	0.3762	0.7922	1345
+class::Excitatory_neurons	[class] Excitatory_neurons	9971	CORT_Ket	606	358.5	0.4076	0.8815	1308
+class::Excitatory_neurons	[class] Excitatory_neurons	9986	Ket	266	326	0.5075	0.9878	2036
+class::Endothelial	[class] Endothelial	9901	Control	159	45.98	0.08176	0.1581	1660
+class::Endothelial	[class] Endothelial	9946	Ket	276	54	0.05797	0.1466	926.5
+class::Endothelial	[class] Endothelial	9947	Control	14	0	0	0	731.5
+class::Endothelial	[class] Endothelial	9949	Ket	212	26.09	0.03774	0.07322	1338
+class::Endothelial	[class] Endothelial	9967	CORT_Ket	275	29.21	0.03636	0.07742	1035
+class::Endothelial	[class] Endothelial	9968	CORT_Ket	351	40.24	0.06553	0.1311	1344
+class::Endothelial	[class] Endothelial	9969	CORT	381	22.15	0.03675	0.07146	1409
+class::Endothelial	[class] Endothelial	9970	CORT	247	33.95	0.03239	0.08288	836
+class::Endothelial	[class] Endothelial	9971	CORT_Ket	226	55.27	0.05752	0.1337	824
+class::Endothelial	[class] Endothelial	9986	Ket	238	33.4	0.07143	0.1286	1703
+class::Astrocytes	[class] Astrocytes	9901	Control	130	151.7	0.1769	0.3931	1174
+class::Astrocytes	[class] Astrocytes	9946	Ket	161	133.9	0.1553	0.3445	1156
+class::Astrocytes	[class] Astrocytes	9947	Control	2	0	0	0	549
+class::Astrocytes	[class] Astrocytes	9949	Ket	226	100.1	0.1549	0.2859	1592
+class::Astrocytes	[class] Astrocytes	9967	CORT_Ket	187	121.8	0.1604	0.3471	1346
+class::Astrocytes	[class] Astrocytes	9968	CORT_Ket	267	140.7	0.176	0.3792	1381
+class::Astrocytes	[class] Astrocytes	9969	CORT	270	112.4	0.1556	0.3159	1660
+class::Astrocytes	[class] Astrocytes	9970	CORT	137	110.8	0.09489	0.2425	837
+class::Astrocytes	[class] Astrocytes	9971	CORT_Ket	165	136.2	0.1212	0.3012	838
+class::Astrocytes	[class] Astrocytes	9986	Ket	192	137.9	0.2188	0.4	1640
+class::Microglia	[class] Microglia	9901	Control	167	86.51	0.1198	0.243	1698
+class::Microglia	[class] Microglia	9946	Ket	141	69.14	0.06383	0.1472	1107
+class::Microglia	[class] Microglia	9949	Ket	183	100.3	0.1639	0.3216	1724
+class::Microglia	[class] Microglia	9967	CORT_Ket	149	74.86	0.1141	0.2213	1569
+class::Microglia	[class] Microglia	9968	CORT_Ket	275	65.21	0.09091	0.1926	1519
+class::Microglia	[class] Microglia	9969	CORT	249	65.34	0.1124	0.2127	1842
+class::Microglia	[class] Microglia	9970	CORT	185	108.2	0.0973	0.2378	876
+class::Microglia	[class] Microglia	9971	CORT_Ket	183	82.44	0.0765	0.1814	912
+class::Microglia	[class] Microglia	9986	Ket	144	70.65	0.1319	0.24	2035
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9901	Control	45	467.9	0.4444	1.056	1416
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9946	Ket	156	410.9	0.5705	1.141	2357
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9947	Control	93	172.2	0.2258	0.4665	1394
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9949	Ket	88	364.2	0.3409	0.8015	1085
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9967	CORT_Ket	66	422.9	0.5909	1.21	1799
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9968	CORT_Ket	82	361.1	0.378	0.841	1164
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9969	CORT	47	389.1	0.2979	0.7293	928
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9970	CORT	81	383.3	0.4074	0.8986	1161
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9971	CORT_Ket	170	302.3	0.3118	0.7133	1110
+class::Inhibitory_neurons	[class] Inhibitory_neurons	9986	Ket	24	146.2	0.2917	0.4571	1536
+class::Oligodendrocytes	[class] Oligodendrocytes	9901	Control	35	20.31	0.05714	0.07846	3040
+class::Oligodendrocytes	[class] Oligodendrocytes	9946	Ket	71	0	0	0	1276
+class::Oligodendrocytes	[class] Oligodendrocytes	9947	Control	36	0	0	0	662.5
+class::Oligodendrocytes	[class] Oligodendrocytes	9949	Ket	71	31.37	0.09859	0.1464	3153
+class::Oligodendrocytes	[class] Oligodendrocytes	9967	CORT_Ket	45	62.6	0.1333	0.2448	2181
+class::Oligodendrocytes	[class] Oligodendrocytes	9968	CORT_Ket	138	46.93	0.1014	0.178	2531
+class::Oligodendrocytes	[class] Oligodendrocytes	9969	CORT	162	34.34	0.09877	0.1466	3265
+class::Oligodendrocytes	[class] Oligodendrocytes	9970	CORT	81	46.3	0.07407	0.1332	1488
+class::Oligodendrocytes	[class] Oligodendrocytes	9971	CORT_Ket	85	23.42	0.03529	0.08179	1458
+class::Oligodendrocytes	[class] Oligodendrocytes	9986	Ket	59	45.43	0.1356	0.2302	3757
+class::Pericytes	[class] Pericytes	9901	Control	22	44.62	0.09091	0.195	1490
+class::Pericytes	[class] Pericytes	9946	Ket	46	60.15	0.06522	0.1518	765
+class::Pericytes	[class] Pericytes	9947	Control	1	0	0	0	644
+class::Pericytes	[class] Pericytes	9949	Ket	43	97.48	0.1628	0.3197	1441
+class::Pericytes	[class] Pericytes	9967	CORT_Ket	23	116.8	0.1304	0.285	869
+class::Pericytes	[class] Pericytes	9968	CORT_Ket	69	40.11	0.05797	0.1173	974
+class::Pericytes	[class] Pericytes	9969	CORT	51	66.34	0.09804	0.1719	1208
+class::Pericytes	[class] Pericytes	9970	CORT	43	20.82	0.02326	0.03565	730
+class::Pericytes	[class] Pericytes	9971	CORT_Ket	34	39.15	0.05882	0.1627	812.5
+class::Pericytes	[class] Pericytes	9986	Ket	43	33.15	0.06977	0.1119	1648
+class::OPCs	[class] OPCs	9901	Control	26	116.7	0.1154	0.2864	752
+class::OPCs	[class] OPCs	9946	Ket	36	145.6	0.1389	0.359	946
+class::OPCs	[class] OPCs	9947	Control	1	0	0	0	643
+class::OPCs	[class] OPCs	9949	Ket	24	184.3	0.1667	0.4437	859.5
+class::OPCs	[class] OPCs	9967	CORT_Ket	29	95.24	0.1379	0.2888	937
+class::OPCs	[class] OPCs	9968	CORT_Ket	62	135.2	0.1129	0.278	774.5
+class::OPCs	[class] OPCs	9969	CORT	60	193.3	0.1833	0.4322	934
+class::OPCs	[class] OPCs	9970	CORT	26	277.7	0.1538	0.4701	619
+class::OPCs	[class] OPCs	9971	CORT_Ket	33	81.98	0.06061	0.1687	610
+class::OPCs	[class] OPCs	9986	Ket	46	144.3	0.1739	0.3894	1046
+class::SMC	[class] SMC	9901	Control	1	0	0	0	4186
+class::SMC	[class] SMC	9946	Ket	9	225.3	0.2222	0.4847	1008
+class::SMC	[class] SMC	9947	Control	1	0	0	0	950
+class::SMC	[class] SMC	9949	Ket	7	96.04	0.2857	0.3912	1857
+class::SMC	[class] SMC	9967	CORT_Ket	11	0	0	0	1199
+class::SMC	[class] SMC	9968	CORT_Ket	17	92.88	0.2353	0.3387	2379
+class::SMC	[class] SMC	9969	CORT	23	31.87	0.08696	0.1422	2508
+class::SMC	[class] SMC	9970	CORT	8	0	0	0	995
+class::SMC	[class] SMC	9971	CORT_Ket	8	0	0	0	1549
+class::SMC	[class] SMC	9986	Ket	2	0	0	0	3602
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9901	Control	52	367.6	0.3077	0.7463	1220
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9946	Ket	50	512.4	0.5	1.037	1564
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9947	Control	8	172.4	0.125	0.3127	692.5
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9949	Ket	76	322.5	0.25	0.617	776.5
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9967	CORT_Ket	17	553.7	0.4118	0.9733	1008
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9968	CORT_Ket	72	468.6	0.3472	0.8625	866.5
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9969	CORT	70	298.4	0.2	0.5422	676.5
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9970	CORT	79	300.1	0.2532	0.6301	904
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9971	CORT_Ket	129	435.8	0.3566	0.8802	851
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	9986	Ket	68	388.9	0.3235	0.7986	1070
+subtype::Inh_MSN_D2	Inh_MSN_D2	9901	Control	18	692.9	0.7222	1.68	1354
+subtype::Inh_MSN_D2	Inh_MSN_D2	9946	Ket	62	498.9	0.6129	1.263	2078
+subtype::Inh_MSN_D2	Inh_MSN_D2	9947	Control	39	183.8	0.2051	0.4268	1229
+subtype::Inh_MSN_D2	Inh_MSN_D2	9949	Ket	45	370.4	0.3111	0.7207	968
+subtype::Inh_MSN_D2	Inh_MSN_D2	9967	CORT_Ket	26	438.7	0.5	1.094	1348
+subtype::Inh_MSN_D2	Inh_MSN_D2	9968	CORT_Ket	38	381.1	0.3421	0.782	1131
+subtype::Inh_MSN_D2	Inh_MSN_D2	9969	CORT	15	604.8	0.5333	1.282	848
+subtype::Inh_MSN_D2	Inh_MSN_D2	9970	CORT	42	400.4	0.5	1.047	1222
+subtype::Inh_MSN_D2	Inh_MSN_D2	9971	CORT_Ket	70	285	0.2857	0.6385	981
+subtype::Inh_MSN_D2	Inh_MSN_D2	9986	Ket	6	331.7	0.3333	0.6262	2290
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9901	Control	35	317	0.7143	1.148	2956
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9946	Ket	70	399.9	0.7571	1.359	3570
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9947	Control	23	222.9	0.4348	0.7822	2414
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9949	Ket	4	342.7	0.5	0.7733	3382
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9967	CORT_Ket	16	394	0.6875	1.176	3658
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9968	CORT_Ket	38	249.6	0.3684	0.7001	2691
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9969	CORT	17	272.8	0.5294	0.8741	2536
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9970	CORT	34	180.7	0.2353	0.4188	1656
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9971	CORT_Ket	72	334.9	0.375	0.7647	1887
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	9986	Ket	31	273.2	0.6452	1.054	3885
+subtype::Exc_L6_CT	Exc_L6_CT	9901	Control	22	444	0.5	1.127	1612
+subtype::Exc_L6_CT	Exc_L6_CT	9946	Ket	68	464.6	0.7941	1.457	2712
+subtype::Exc_L6_CT	Exc_L6_CT	9947	Control	15	91.01	0.06667	0.1768	1608
+subtype::Exc_L6_CT	Exc_L6_CT	9949	Ket	18	533.5	0.5556	1.327	858
+subtype::Exc_L6_CT	Exc_L6_CT	9967	CORT_Ket	12	381.8	0.5833	1.101	2246
+subtype::Exc_L6_CT	Exc_L6_CT	9968	CORT_Ket	21	276	0.3333	0.6997	1174
+subtype::Exc_L6_CT	Exc_L6_CT	9969	CORT	9	194.8	0.3333	0.6123	1424
+subtype::Exc_L6_CT	Exc_L6_CT	9970	CORT	37	319.8	0.3784	0.8291	1135
+subtype::Exc_L6_CT	Exc_L6_CT	9971	CORT_Ket	88	389.4	0.375	0.8803	1100
+subtype::Exc_L6_CT	Exc_L6_CT	9986	Ket	34	385.5	0.6176	1.192	1655
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9901	Control	26	256.5	0.5385	0.9113	3304
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9946	Ket	69	370.3	0.6812	1.178	4006
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9947	Control	27	143.3	0.2963	0.5359	2230
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9949	Ket	10	238.4	0.5	0.8181	3460
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9967	CORT_Ket	14	385.8	0.7857	1.328	3972
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9968	CORT_Ket	17	453.8	0.5882	1.155	2363
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9969	CORT	9	285.3	0.6667	1.05	2200
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9970	CORT	34	344.7	0.5	0.9246	2000
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9971	CORT_Ket	79	336.3	0.5443	0.9912	2151
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	9986	Ket	25	354.4	0.76	1.26	4021
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9901	Control	27	214.6	0.3704	0.6872	1579
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9946	Ket	38	322.1	0.5	0.9728	2026
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9947	Control	16	116.4	0.125	0.2779	1044
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9949	Ket	19	371.7	0.3684	0.8845	911
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9967	CORT_Ket	8	432.1	0.375	0.99	1186
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9968	CORT_Ket	22	168.1	0.1818	0.3828	1346
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9969	CORT	4	0	0	0	978.5
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9970	CORT	38	229.3	0.2632	0.6342	1136
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9971	CORT_Ket	80	344.1	0.325	0.7687	1013
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	9986	Ket	34	188.9	0.3235	0.5992	2033
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9901	Control	26	302.4	0.4615	0.8961	2247
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9946	Ket	41	480.5	0.8049	1.447	3153
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9947	Control	18	175.8	0.3889	0.6942	1958
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9949	Ket	20	505.2	0.6	1.252	1652
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9967	CORT_Ket	13	435	0.6154	1.156	2514
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9968	CORT_Ket	26	398.6	0.7308	1.297	2279
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9969	CORT	5	499.7	0.4	1.03	2051
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9970	CORT	31	428.8	0.6129	1.242	1473
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9971	CORT_Ket	61	405.1	0.5082	1.099	1589
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	9986	Ket	38	368.5	0.6053	1.19	2123
+subtype::Inh_MSN_D1	Inh_MSN_D1	9901	Control	4	792.2	0.75	1.737	2103
+subtype::Inh_MSN_D1	Inh_MSN_D1	9946	Ket	41	499.9	0.6829	1.398	2592
+subtype::Inh_MSN_D1	Inh_MSN_D1	9947	Control	23	168.2	0.2609	0.5209	1743
+subtype::Inh_MSN_D1	Inh_MSN_D1	9949	Ket	21	467	0.619	1.374	1718
+subtype::Inh_MSN_D1	Inh_MSN_D1	9967	CORT_Ket	17	459.9	0.7647	1.418	2536
+subtype::Inh_MSN_D1	Inh_MSN_D1	9968	CORT_Ket	14	512	0.7143	1.491	1484
+subtype::Inh_MSN_D1	Inh_MSN_D1	9969	CORT	9	524.3	0.3333	0.819	1391
+subtype::Inh_MSN_D1	Inh_MSN_D1	9970	CORT	25	438.6	0.6	1.187	2205
+subtype::Inh_MSN_D1	Inh_MSN_D1	9971	CORT_Ket	36	383.1	0.4722	1.033	1447
+subtype::Inh_MSN_D1	Inh_MSN_D1	9986	Ket	3	352.7	1	1.478	3744
+subtype::Inh_Sst	Inh_Sst	9901	Control	21	240	0.381	0.6873	1804
+subtype::Inh_Sst	Inh_Sst	9946	Ket	32	252.6	0.4688	0.8099	3139
+subtype::Inh_Sst	Inh_Sst	9947	Control	7	60.64	0.1429	0.2684	2203
+subtype::Inh_Sst	Inh_Sst	9949	Ket	16	280.3	0.3125	0.6863	1713
+subtype::Inh_Sst	Inh_Sst	9967	CORT_Ket	8	222.5	0.5	0.9402	2427
+subtype::Inh_Sst	Inh_Sst	9968	CORT_Ket	15	194	0.3333	0.5694	1505
+subtype::Inh_Sst	Inh_Sst	9969	CORT	3	283.7	0.3333	0.8011	994
+subtype::Inh_Sst	Inh_Sst	9970	CORT	18	190.7	0.2778	0.5779	1134
+subtype::Inh_Sst	Inh_Sst	9971	CORT_Ket	48	223.7	0.2917	0.6277	1364
+subtype::Inh_Sst	Inh_Sst	9986	Ket	17	181.8	0.4118	0.604	1540
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9901	Control	16	368	0.375	0.7692	1726
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9946	Ket	12	515.6	0.6667	1.442	1838
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9947	Control	6	323.7	0.1667	0.4716	1078
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9949	Ket	5	540.9	0.6	1.385	1957
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9967	CORT_Ket	7	188.7	0.4286	0.959	2855
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9968	CORT_Ket	15	151.9	0.2667	0.525	1586
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9969	CORT	8	589.2	0.5	1.249	1066
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9970	CORT	9	75.99	0.1111	0.262	1383
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9971	CORT_Ket	23	111.1	0.08696	0.2335	1188
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	9986	Ket	14	229.3	0.3571	0.7428	1884
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9901	Control	10	541.5	0.6	1.181	2232
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9946	Ket	23	369.6	0.7826	1.256	3942
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9947	Control	5	614	0.6	1.335	1609
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9949	Ket	5	511.6	0.6	1.33	1544
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9967	CORT_Ket	1	668.3	1	2.039	4489
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9968	CORT_Ket	7	122.7	0.1429	0.4191	1992
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9969	CORT	5	370.2	0.4	0.9426	1139
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9970	CORT	14	443.9	0.4286	1.017	1668
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9971	CORT_Ket	32	323.7	0.4688	0.9424	1662
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	9986	Ket	7	419.6	0.4286	1.068	1848
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9901	Control	4	1017	0.25	0.8324	649
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9946	Ket	13	316.4	0.3846	0.8974	1296
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9947	Control	13	163.7	0.1538	0.3505	889
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9949	Ket	16	365.3	0.375	0.8301	940.5
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9967	CORT_Ket	12	530.1	0.5833	1.329	1435
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9968	CORT_Ket	13	265.7	0.3077	0.6967	1161
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9969	CORT	13	89.18	0.07692	0.2159	854
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9970	CORT	12	350.8	0.3333	0.7763	1096
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9971	CORT_Ket	9	798.6	0.5556	1.495	886
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	9986	Ket	2	424.8	0.5	1.085	1177
+subtype::Exc_L5_PT	Exc_L5_PT	9901	Control	8	534.2	0.875	1.616	2700
+subtype::Exc_L5_PT	Exc_L5_PT	9946	Ket	14	469.4	0.7143	1.347	4893
+subtype::Exc_L5_PT	Exc_L5_PT	9949	Ket	9	506.3	0.6667	1.427	1573
+subtype::Exc_L5_PT	Exc_L5_PT	9967	CORT_Ket	3	284.8	1	1.328	6035
+subtype::Exc_L5_PT	Exc_L5_PT	9968	CORT_Ket	13	484.6	0.6154	1.322	1839
+subtype::Exc_L5_PT	Exc_L5_PT	9969	CORT	3	237.8	0.3333	0.7208	1300
+subtype::Exc_L5_PT	Exc_L5_PT	9970	CORT	19	450.8	0.5789	1.2	1698
+subtype::Exc_L5_PT	Exc_L5_PT	9971	CORT_Ket	29	364.4	0.5172	1.012	2281
+subtype::Exc_L5_PT	Exc_L5_PT	9986	Ket	7	348.5	0.5714	1.11	2590

@@ -1,0 +1,27 @@
+# Gene-set definitions for the synaptic module analysis (05_synaptic.R).
+# GO-derived modules are built at run time from org.Mm.eg.db (GOALL mapping,
+# i.e. term + all descendant terms; IEA evidence included), restricted to genes
+# expressed in >= 5% of neurons, and capped at 200 genes by neuronal expression
+# to keep AddModuleScore well conditioned. Curated modules are used verbatim.
+go_modules:
+  Glutamatergic_synapse: "GO:0098978"
+  Postsynaptic_density: "GO:0014069"
+  Dendritic_spine: "GO:0043197"
+  Synaptic_transmission: "GO:0007268"      # chemical synaptic transmission
+  Synapse_organization: "GO:0050808"
+  LTP: "GO:0060291"                        # long-term synaptic potentiation
+  Neuroplasticity: "GO:0048167"            # regulation of synaptic plasticity
+curated_modules:
+  AMPA_signaling: [Gria1, Gria2, Gria3, Gria4, Cacng2, Cacng3, Cacng4, Cacng8, Cnih2, Cnih3, Shisa6, Shisa9,
+                   Gripap1, Grip1, Grip2, Pick1, Nsf, Dlg4, Camk2a, Camk2b, Prkca, Prkacb, Nptx1, Nptx2, Nptxr, Olfm1, Lrrtm1, Lrrtm2]
+  NMDA_signaling: [Grin1, Grin2a, Grin2b, Grin2c, Grin2d, Grin3a, Dlg4, Dlg3, Dlg2, Camk2a, Camk2b, Syngap1,
+                   Nos1, Src, Fyn, Ptk2b, Rasgrf1, Rasgrf2, Ppp3ca, Ppp3cb, Ppp1ca, Ppp1r1b, Shank1, Shank2, Shank3, Dlgap1, Homer1]
+  BDNF_signaling: [Bdnf, Ntrk2, Ntrk3, Ntf3, Shc1, Shc3, Grb2, Sos1, Frs2, Plcg1, Pik3ca, Pik3r1, Akt1, Akt3, Mtor,
+                   Rps6kb1, Eif4ebp2, Mapk1, Mapk3, Map2k1, Creb1, Crtc1, Camk4, Rheb, Eef2, Eef2k, Gab1, Ptpn11]
+  Immediate_early_genes: [Fos, Fosb, Fosl2, Jun, Junb, Egr1, Egr2, Egr3, Egr4, Arc, Npas4, Nr4a1, Nr4a2, Nr4a3,
+                          Ier2, Ier5, Dusp1, Dusp6, Btg2, Klf4, Atf3, Homer1, Gadd45b, Gadd45g]
+# Genes induced by enzymatic dissociation (van den Brink et al. 2017 Nat Methods;
+# Wu et al. 2017 Neuron). Excluded from HVG selection; IEG module is reported but
+# flagged and excluded from the Synaptic Dysfunction Score.
+dissociation_ieg: [Fos, Fosb, Jun, Junb, Jund, Egr1, Egr2, Egr3, Atf3, Ier2, Ier3, Ier5, Dusp1, Nr4a1, Klf2, Klf4,
+                   Klf6, Zfp36, Btg2, Hspa1a, Hspa1b, Hspa8, Hsph1, Dnajb1, Cebpd, Socs3, Ppp1r15a, Arc, Npas4]

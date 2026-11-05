@@ -1,0 +1,16 @@
+subtype	primary_assessable	pooled_assessable	pooled_n_FDR10	pooled_pi1	factorial_CORTmain_n_FDR10	factorial_CORTmain_pi1	logFC_spearman_primary_vs_pooled	logFC_spearman_CORTvsCtrl_vs_CORTmain
+Exc_Abi3bp_Igfn1	TRUE	TRUE	0	0.000821	0	0.00534	0.756	0.828
+Exc_CLA_Car3	TRUE	TRUE	0	5.08e-07	0	3.84e-05	0.795	0.793
+Exc_Cpne7_Miat	TRUE	TRUE	0	4.54e-05	0	1.19e-05	0.684	0.81
+Exc_Frzb_Hs3st1	TRUE	TRUE	0	0.000141	1	0.0231	0.704	0.83
+Exc_L2/3_IT	TRUE	TRUE	0	2.37e-07	0	0.000882	0.832	0.831
+Exc_L4/5_IT	FALSE	TRUE	0	1.84e-06				
+Exc_L5_PT	FALSE	FALSE						
+Exc_L6_CT	TRUE	TRUE	0	3.47e-06	0	4.62e-05	0.846	0.852
+Exc_Piriform_CoA	FALSE	FALSE						
+Exc_Rspo2_Hs3st2	TRUE	TRUE	0	1.7e-05	0	2.11e-08	0.801	0.805
+Inh_ITC_CeA	FALSE	TRUE	0	9.62e-05				
+Inh_MSN_D1	FALSE	TRUE	6	0.158				
+Inh_MSN_D2	TRUE	TRUE	0	0.0281	0	0.0035	0.803	0.834
+Inh_Sst	FALSE	TRUE	0	0.00021				
+Inh_Vip	FALSE	TRUE	0	0.0345				

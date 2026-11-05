@@ -1,0 +1,164 @@
+---
+title: "Which PFC sub-populations are impacted by chronic corticosterone?"
+subtitle: "Overall transcriptome, synaptic programmes and PSD-95 (Dlg4) - GSE191016 re-analysis"
+date: "`r format(Sys.Date())`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    number_sections: true
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_knit$set(root.dir = normalizePath(".."))
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, out.width = "95%", fig.align = "center")
+```
+
+```{r load}
+source("R/utils.R"); library(knitr)
+OUT <- CFG$cort_subpop$outdir
+rt <- function(n) fread(file.path(OUT, "tables", paste0(n, ".tsv")))
+fig <- function(n) include_graphics(normalizePath(file.path(OUT, "figures", paste0(n, ".png"))))
+f2 <- function(x, d = 2) formatC(x, format = "f", digits = d)
+pops <- rt("T1_populations"); cpa <- rt("T1b_cells_per_animal"); t2 <- rt("T2_overall_impact"); t3 <- rt("T3_module_effects")
+t4 <- rt("T4_synaptic_summary"); t5 <- rt("T5_dlg4_baseline"); t6 <- rt("T6_dlg4_cort"); s <- rt("T8_population_summary")
+sep_pairs <- rt("Separability_pairs")
+hit <- s[tier == "CORT read-out (FDR<0.1)"]
+m <- function(pop, mod, cn) t3[label == pop & module == mod & contrast == cn]
+endo_sal <- m("[class] Endothelial", "Clock_output", "CORT_vs_Control")
+neu_rows <- t3[module %in% c("GR_targets", "Clock_output") & (grepl("neurons", label) | !grepl("^\\[class\\]", label))]
+syn_sal <- t4[contrast == "CORT_vs_Control"]; syn_main <- t4[contrast == "CORT_main"]
+dl <- t6[reason == "tested"]
+exc_main <- dl[label == "[class] Excitatory_neurons" & contrast == "CORT_main"]
+p9947 <- sep_pairs[grepl("9947", pair) & background == "saline" & !cross_arm]
+```
+
+# Answer in brief
+
+**Design constraint.** In PFC there are 2 vehicle+saline (Control) and 2 CORT+saline animals. Vehicle+saline animal #9947 contributes almost no glial cells and is a technical outlier for neurons too. Each population was therefore tested with three CORT contrasts:
+
+* CORT vs Control (saline background, 2 vs 2 animals);
+* CORT+ketamine vs vehicle+ketamine (ketamine background, 3 vs 3);
+* the CORT main effect of the 2×2 factorial design (all 10 animals).
+
+In every contrast the animal is the unit of replication.
+
+1. **Overall transcriptome: no population shows a transcriptome-wide CORT effect in neurons.** No neuronal population reaches more than `r max(t2[grepl("neurons", label) | !grepl("^\\[class\\]", label)]$n_FDR10, na.rm = TRUE)` gene(s) at FDR < 0.1 in any contrast. For no population is the animal-pair classifier's Delta-AUC interval entirely above zero: CORT-vs-vehicle animals are no easier to separate than two animals from the same arm. Non-neuronal populations carry the only gene-level signal: endothelial cells have `r max(t2[label == "[class] Endothelial"]$n_FDR10, na.rm = TRUE)` genes and oligodendrocytes `r max(t2[label == "[class] Oligodendrocytes"]$n_FDR10, na.rm = TRUE)` genes at FDR < 0.1, both in the factorial contrast.
+2. **The populations that show a CORT signature are vascular and glial, and the signature is specific.** Glucocorticoid-receptor (GR) target genes and circadian clock genes change in `r paste(sub("\\[class\\] ", "", hit$label), collapse = ", ")` (module FDR < 0.1). The clearest case is endothelial cells: clock-output genes (*Dbp*, *Nr1d1/2*, *Tef*, *Per1/3*) fall and *Arntl* rises. This holds even in the 2 vs 2 saline comparison (FDR `r signif(endo_sal$fdr, 2)`) and replicates in the ketamine background. No neuronal population shows a GR or clock module change (smallest neuronal FDR `r signif(min(neu_rows$fdr), 2)`).
+3. **Synaptic programmes: a modest decrease in neurons that does not replicate.** In the saline 2 vs 2 contrast, most neuronal populations have 8-10 of 10 synaptic modules lower under CORT (largest in L2/3 IT). No module reaches FDR < 0.1 in any population. In the better-powered factorial and ketamine-background contrasts the neuronal decrease shrinks to about zero.
+4. **PSD-95 (Dlg4): no detectable dysregulation in any population.** Dlg4 is a neuronal transcript, detected in 30-60% of neurons and in < 20% of glial or vascular cells. No population has a Dlg4 change at FDR < 0.1; the smallest FDR across all tests is `r signif(min(dl$adj.P.Val), 2)`. In pooled excitatory neurons the factorial estimate is `r f2(exc_main$logFC)` log2FC (95% CI `r f2(exc_main$lo)` to `r f2(exc_main$hi)`), which rules out changes larger than about `r f2(2^max(abs(c(exc_main$lo, exc_main$hi))), 1)`-fold. The only population with a consistent but non-significant decrease in all three contrasts is the small, marker-defined excitatory cluster Exc_Abi3bp_Igfn1.
+
+```{r f5}
+fig("F5_summary")
+```
+
+```{r t8}
+kable(s[, .(Population = label, `PFC cells` = n_cells_pfc, Tier = tier, `Strongest CORT read-out` = cort_readout_best,
+            `Max genes FDR<0.1` = max_FDR10_genes, `Synaptic lfc (saline)` = round(synaptic_lfc_CORT_vs_Control, 3),
+            `Synaptic lfc (factorial)` = round(synaptic_lfc_CORT_main, 3), `Dlg4 lfc (factorial)` = round(dlg4_lfc_main, 2), `Dlg4 min p` = signif(dlg4_min_p, 2))],
+      caption = "Population summary (T8). Tier rules are given in scripts/14_cort_summary.R.")
+```
+
+# Populations and replication
+
+All analyses use PFC cells only; the BLA CORT arm has essentially no neurons after QC. A population is a major cell class (atlas) or a neuronal subtype with at least `r CFG$cort_subpop$min_class_cells` PFC cells. A contrast is estimable only if each arm has at least 2 animals with at least `r CFG$de$min_cells_pseudobulk` cells.
+
+```{r cpa}
+w <- dcast(cpa, label ~ paste(group, mouse_id), value.var = "n", fill = 0)
+kable(w, caption = "PFC cells per animal per population (T1b). Note animal 9947 (Control): almost no glia.")
+```
+
+# Overall transcriptomic change
+
+```{r f1a}
+fig("F1A_separability")
+```
+
+**Animal-pair separability.** For each pair of animals, a cross-validated classifier tries to tell their cells apart. If CORT changed the transcriptome, CORT-vs-vehicle pairs would separate better than same-arm pairs. No population's Delta-AUC interval lies entirely above zero in either background; several neuronal populations lie below zero in the ketamine background. In the saline background the same-arm Control pair (9901 vs 9947) is among the most separable pairs in every population (AUC `r f2(min(p9947$mean_auc))`-`r f2(max(p9947$mean_auc))`). This is the outlier animal again.
+
+```{r f1d}
+fig("F1D_pairwise_auc")
+```
+```{r f1b}
+fig("F1B_overall_heatmap")
+```
+```{r f1c}
+fig("F1C_pvalue_calibration")
+```
+
+```{r t2}
+kable(t2[!is.na(contrast), .(Population = label, contrast, `genes tested` = genes_tested, `FDR<0.1` = n_FDR10, `frac p<0.05` = round(frac_p05, 3),
+                             pi1 = signif(pi1, 2), `camera excess` = round(camera_excess, 3))], caption = "Pseudobulk metrics (T2).")
+```
+
+# Direct CORT read-outs: GR targets and circadian clock
+
+The GR-target genes (`r paste(CFG$cort_subpop$gr_targets, collapse = ", ")`) and clock genes were fixed in `config/config.yaml` before testing. They act as a positive control for whether cells registered the CORT exposure. Module tests use limma *fry* on the animal-level model.
+
+```{r f2a}
+fig("F2A_cort_readouts")
+```
+```{r f2b}
+fig("F2B_cort_readout_genes")
+```
+
+**Interpretation.**
+
+* *Direction.* GR targets (*Klf9*, *Tsc22d3*, *Zbtb16*, *Sgk1*, *Per1*, *Fam107a*) are lower, not higher, in CORT animals. Lower clock-output genes and higher *Arntl* indicate a shifted clock phase. Both fit chronic oral CORT suppressing the animals' own glucocorticoid rhythm, so that GR activity at harvest is lower; the GEO record does not state harvest time or whether CORT continued after ketamine.
+* *Caveat.* Clock genes are very sensitive to time of sacrifice, so a difference in harvest time between arms could produce part of this signal.
+* *Why vascular and glial cells.* Endothelial cells, pericytes, astrocytes and microglia are the cells most exposed and most responsive to circulating glucocorticoids. Their clocks are strongly entrained by GR signalling.
+
+# Synaptic programmes
+
+```{r f3a}
+fig("F3A_synaptic_modules")
+```
+```{r f3b}
+fig("F3B_synaptic_summary")
+```
+
+```{r t4}
+kable(t4[order(contrast, synaptic_mean_logFC), .(Population = label, contrast, `mean lfc (10 modules)` = round(synaptic_mean_logFC, 3),
+            `modules down` = n_modules_down, `down FDR<0.1` = n_modules_down_fdr10, `PSD-95 partners lfc` = round(psd95_partners_logFC, 3),
+            `PSD-95 partners p` = signif(psd95_partners_p, 2))], caption = "Synaptic module summary (T4).")
+```
+
+The saline-background decrease in neuronal synaptic modules fits the paper's synapse-loss model. Three things limit it: it rests on 2 vs 2 animals, one of which (#9947) is an outlier; no module survives FDR; and the decrease is not seen when CORT is estimated from all animals.
+
+# PSD-95 (Dlg4)
+
+```{r f4a, out.width="70%"}
+fig("F4A_dlg4_baseline")
+```
+```{r f4b}
+fig("F4B_dlg4_per_animal")
+```
+```{r f4c}
+fig("F4C_dlg4_forest")
+```
+```{r f4d}
+fig("F4D_psd95_complex_genes")
+```
+```{r f4e}
+fig("F4E_dlg4_vs_synaptic")
+```
+
+```{r t6}
+kable(dl[order(contrast, P.Value), .(Population = label, contrast, logFC = round(logFC, 2), `95% CI` = paste0(f2(lo), " to ", f2(hi)),
+                                     p = signif(P.Value, 2), FDR = signif(adj.P.Val, 2), AveExpr = round(AveExpr, 1))],
+      caption = "Dlg4 under CORT, every testable population and contrast (T6).")
+```
+
+**Interpretation.** PSD-95 mRNA does not change detectably under CORT in any PFC population, and its change does not track the synaptic-module change across populations. PSD-95 protein loss at synapses, which is what spine-loss models usually measure, may be post-transcriptional (local translation, synaptic targeting, degradation). Single-cell transcript counts cannot address that. With 2-3 animals per arm the confidence intervals still allow changes of about 1.5-2-fold in individual neuronal subtypes.
+
+# Methods summary
+
+* **Data:** PFC cells from the QC'd atlas (scripts 01-03).
+* **Neurons:** neuron-glia doublet and library-specific clusters removed.
+* **Pseudobulk:** counts summed per animal × population.
+* **Model:** limma-voom with sample quality weights. Model A (cell means) gives the CORT vs Control, CORT+Ket vs Ket, CORT+Ket vs CORT and Ket vs Control contrasts. Model B (additive ~ cort + ket) gives the CORT main effect.
+* **Gene-set tests:** camera for GO:BP (correlation-adjusted); fry for the predefined modules.
+* **Separability:** LDA on 10 within-population PCs; 5-fold CV; ≤ 60 random cells per animal; 30 repeats.
+* **Dlg4 CIs:** approximate (logFC ± 1.96·SE, with SE = logFC/t).
+* **Seed and parameters:** `config/config.yaml`.

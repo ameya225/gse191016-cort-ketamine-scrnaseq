@@ -1,0 +1,57 @@
+key	label	level	contrast	n_modules	synaptic_mean_logFC	n_modules_down	n_modules_down_fdr10	n_modules_up_fdr10	min_fdr	psd95_partners_logFC	psd95_partners_dir	psd95_partners_p	psd95_partners_fdr	gr_logFC	gr_dir	gr_p	gr_fdr
+class::Astrocytes	[class] Astrocytes	class	CORTKet_vs_Ket	10	0.09633	0	0	0	0.8765	0.1685	Up	0.4963	0.9715	-0.2044	Down	0.1584	0.4173
+class::Astrocytes	[class] Astrocytes	class	CORT_main	10	-0.01343	8	0	0	0.9054	0.01621	Down	0.9415	0.9415	-0.1973	Down	0.1339	0.3793
+class::Endothelial	[class] Endothelial	class	CORTKet_vs_Ket	10	0.0386	2	0	0	0.8765	0.008299	Up	0.7999	0.9715	-0.6503	Down	0.02751	0.2232
+class::Endothelial	[class] Endothelial	class	CORT_main	10	-0.03457	9	0	0	0.9054	-0.0876	Down	0.8022	0.9415	-0.7554	Down	0.005035	0.07247
+class::Endothelial	[class] Endothelial	class	CORT_vs_Control	10	-0.1636	9	0	0	0.6905	-0.3171	Down	0.5332	0.9487	-0.8559	Down	0.1265	0.4215
+class::Excitatory_neurons	[class] Excitatory_neurons	class	CORTKet_vs_Ket	10	0.02744	3	0	0	0.8765	-0.1218	Down	0.363	0.9715	0.1619	Up	0.1718	0.4173
+class::Excitatory_neurons	[class] Excitatory_neurons	class	CORT_main	10	0.002918	6	0	0	0.9054	-0.07925	Down	0.3442	0.9415	0.06958	Up	0.4352	0.7398
+class::Excitatory_neurons	[class] Excitatory_neurons	class	CORT_vs_Control	10	-0.07478	10	0	0	0.6905	-0.01633	Down	0.8278	0.9487	-0.1186	Down	0.3986	0.6216
+class::Inhibitory_neurons	[class] Inhibitory_neurons	class	CORTKet_vs_Ket	10	0.046	0	0	0	0.8765	-0.01954	Down	0.8698	0.9715	-0.1104	Down	0.6921	0.9545
+class::Inhibitory_neurons	[class] Inhibitory_neurons	class	CORT_main	10	0.0008436	6	0	0	0.9054	-0.0885	Down	0.4009	0.9415	-0.2064	Down	0.4187	0.7398
+class::Inhibitory_neurons	[class] Inhibitory_neurons	class	CORT_vs_Control	10	-0.06123	10	0	0	0.6905	-0.1366	Down	0.3824	0.9487	-0.6439	Down	0.1725	0.4281
+class::Microglia	[class] Microglia	class	CORTKet_vs_Ket	10	-0.05006	9	0	0	0.8765	-0.07357	Down	0.8425	0.9715	-0.5025	Down	0.04276	0.2232
+class::Microglia	[class] Microglia	class	CORT_main	10	-0.1112	9	0	0	0.3727	-0.1114	Down	0.5853	0.9415	-0.4502	Down	0.01705	0.07247
+class::OPCs	[class] OPCs	class	CORTKet_vs_Ket	10	0.0674	0	0	0	0.8765	0.1376	Up	0.3841	0.9715	0.05497	Up	0.8083	0.9545
+class::OPCs	[class] OPCs	class	CORT_main	10	0.05327	1	0	0	0.9054	0.1977	Up	0.1986	0.9415	0.04785	Up	0.8895	0.9451
+class::Oligodendrocytes	[class] Oligodendrocytes	class	CORTKet_vs_Ket	10	0.05417	2	0	0	0.8765	-0.09104	Down	0.9091	0.9715	-0.6595	Down	0.08363	0.2843
+class::Oligodendrocytes	[class] Oligodendrocytes	class	CORT_main	10	0.01392	4	0	0	0.8013	-0.1081	Down	0.7672	0.9415	-0.8717	Down	0.01365	0.07247
+class::Oligodendrocytes	[class] Oligodendrocytes	class	CORT_vs_Control	10	-0.01463	7	0	0	0.6905	-0.1283	Down	0.8574	0.9487	-1.163	Down	0.08765	0.4215
+class::Pericytes	[class] Pericytes	class	CORTKet_vs_Ket	10	-0.06142	8	0	0	0.8765	-0.07904	Down	0.7514	0.9715	-0.7393	Down	0.0486	0.2232
+class::Pericytes	[class] Pericytes	class	CORT_main	10	-0.09156	10	0	0	0.7866	-0.01896	Down	0.8424	0.9415	-0.9248	Down	0.009684	0.07247
+class::SMC	[class] SMC	class	CORTKet_vs_Ket	7	-0.09593	5	1	0	0.09777					-0.03362	Down	0.9545	0.9545
+class::SMC	[class] SMC	class	CORT_main	7	-0.09593	5	0	0	0.1974					-0.03362	Down	0.9545	0.9545
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	subtype	CORTKet_vs_Ket	10	0.01257	4	0	0	0.8765	-0.1224	Down	0.7528	0.9715				
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	subtype	CORT_main	10	-0.01814	5	0	0	0.8013	-0.0909	Down	0.786	0.9415				
+subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1	subtype	CORT_vs_Control	10	-0.1241	7	0	0	0.6905	-0.09413	Down	0.9061	0.9487				
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	subtype	CORTKet_vs_Ket	10	0.1304	0	0	0	0.8765	-0.008973	Up	0.9228	0.9715				
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	subtype	CORT_main	10	0.09078	1	0	0	0.3727	-0.03427	Down	0.8874	0.9415				
+subtype::Exc_CLA_Car3	Exc_CLA_Car3	subtype	CORT_vs_Control	10	-0.003876	8	0	0	0.1639	-0.2143	Down	0.3972	0.9487				
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	subtype	CORTKet_vs_Ket	10	-0.05249	10	0	0	0.2561	-0.1639	Down	0.3836	0.9715	-0.2261	Down	0.5761	0.9409
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	subtype	CORT_main	10	0.01763	1	0	0	0.3727	-0.03961	Down	0.922	0.9415	-0.08149	Down	0.8262	0.9451
+subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat	subtype	CORT_vs_Control	10	0.1321	1	0	0	0.6905	0.2239	Up	0.3189	0.9487	0.3309	Up	0.5241	0.6551
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	subtype	CORTKet_vs_Ket	10	-0.09027	10	0	0	0.8765	-0.1596	Down	0.2888	0.9715	0.05296	Up	0.7528	0.9545
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	subtype	CORT_main	10	-0.0666	9	0	0	0.8013	-0.1504	Down	0.182	0.9415	0.01021	Up	0.8698	0.9451
+subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1	subtype	CORT_vs_Control	10	-0.05056	9	0	0	0.6905	-0.1211	Down	0.6055	0.9487	-0.03303	Down	0.7123	0.7914
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	subtype	CORTKet_vs_Ket	10	0.02337	2	0	0	0.8765	-0.0413	Down	0.6869	0.9715	0.3681	Up	0.4184	0.8892
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	subtype	CORT_main	10	-0.05016	9	0	0	0.8881	-0.1025	Down	0.3074	0.9415	0.3756	Up	0.3119	0.6628
+subtype::Exc_L2/3_IT	Exc_L2/3_IT	subtype	CORT_vs_Control	10	-0.2199	10	0	0	0.6905	-0.1827	Down	0.3178	0.9487	0.182	Up	0.9103	0.9103
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	subtype	CORTKet_vs_Ket	10	-0.03041	7	0	0	0.8765	0.04093	Up	0.9614	0.9715	0.0161	Up	0.922	0.9545
+subtype::Exc_L4/5_IT	Exc_L4/5_IT	subtype	CORT_main	10	0.01951	4	0	0	0.8013	0.07178	Up	0.747	0.9415	-0.2314	Down	0.5319	0.7536
+subtype::Exc_L5_PT	Exc_L5_PT	subtype	CORTKet_vs_Ket	10	0.03553	1	0	0	0.8765	-0.01557	Down	0.9715	0.9715				
+subtype::Exc_L5_PT	Exc_L5_PT	subtype	CORT_main	10	0.05965	1	0	0	0.5325	0.03501	Up	0.8135	0.9415				
+subtype::Exc_L6_CT	Exc_L6_CT	subtype	CORTKet_vs_Ket	10	-0.03567	8	0	0	0.8765	0.01735	Up	0.935	0.9715	-0.1424	Down	0.523	0.9409
+subtype::Exc_L6_CT	Exc_L6_CT	subtype	CORT_main	10	-0.04938	8	0	0	0.8013	0.02659	Up	0.9035	0.9415	-0.2157	Down	0.3015	0.6628
+subtype::Exc_L6_CT	Exc_L6_CT	subtype	CORT_vs_Control	10	-0.06731	9	0	0	0.1639	0.0132	Down	0.9487	0.9487	-0.6402	Down	0.2141	0.4281
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	subtype	CORTKet_vs_Ket	10	0.06702	1	0	0	0.8765	-0.04962	Down	0.7237	0.9715	0.3371	Up	0.05252	0.2232
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	subtype	CORT_main	10	0.05006	0	0	0	0.898	-0.03672	Down	0.6012	0.9415	0.1008	Up	0.6174	0.8074
+subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2	subtype	CORT_vs_Control	10	0.0067	8	0	0	0.6905	0.05344	Down	0.9108	0.9487	-0.5685	Down	0.08226	0.4215
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	subtype	CORTKet_vs_Ket	10	0.009526	6	0	0	0.8765	0.06192	Up	0.6119	0.9715				
+subtype::Inh_ITC_CeA	Inh_ITC_CeA	subtype	CORT_main	10	0.03685	1	0	0	0.9054	0.2577	Up	0.1403	0.9415				
+subtype::Inh_MSN_D1	Inh_MSN_D1	subtype	CORTKet_vs_Ket	10	-0.03641	9	0	0	0.8765	-0.0137	Up	0.8833	0.9715	-0.1542	Down	0.6088	0.9409
+subtype::Inh_MSN_D1	Inh_MSN_D1	subtype	CORT_main	10	-0.05836	9	0	0	0.8013	0.003355	Up	0.8965	0.9415	-0.4419	Down	0.09656	0.3283
+subtype::Inh_MSN_D2	Inh_MSN_D2	subtype	CORTKet_vs_Ket	10	0.06321	2	0	0	0.8765	0.08086	Up	0.6127	0.9715	-0.02864	Down	0.9227	0.9545
+subtype::Inh_MSN_D2	Inh_MSN_D2	subtype	CORT_main	10	0.008233	5	0	0	0.898	-0.03877	Down	0.8256	0.9415	-0.1708	Down	0.5063	0.7536
+subtype::Inh_MSN_D2	Inh_MSN_D2	subtype	CORT_vs_Control	10	-0.09887	9	0	0	0.6905	-0.2386	Down	0.3188	0.9487	-0.3709	Down	0.4351	0.6216
+subtype::Inh_Sst	Inh_Sst	subtype	CORTKet_vs_Ket	10	0.04142	3	0	0	0.8765	-0.04077	Down	0.7589	0.9715				
+subtype::Inh_Sst	Inh_Sst	subtype	CORT_main	10	0.07032	0	0	0	0.8013	0.04668	Up	0.8943	0.9415				

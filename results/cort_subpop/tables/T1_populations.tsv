@@ -1,0 +1,23 @@
+level	population	n_cells_pfc	key	label
+class	Excitatory_neurons	2579	class::Excitatory_neurons	[class] Excitatory_neurons
+class	Endothelial	2379	class::Endothelial	[class] Endothelial
+class	Astrocytes	1737	class::Astrocytes	[class] Astrocytes
+class	Microglia	1676	class::Microglia	[class] Microglia
+class	Inhibitory_neurons	852	class::Inhibitory_neurons	[class] Inhibitory_neurons
+class	Oligodendrocytes	783	class::Oligodendrocytes	[class] Oligodendrocytes
+class	Pericytes	375	class::Pericytes	[class] Pericytes
+class	OPCs	343	class::OPCs	[class] OPCs
+class	SMC	87	class::SMC	[class] SMC
+subtype	Exc_Cpne7_Miat	621	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+subtype	Inh_MSN_D2	361	subtype::Inh_MSN_D2	Inh_MSN_D2
+subtype	Exc_Frzb_Hs3st1	340	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+subtype	Exc_L6_CT	324	subtype::Exc_L6_CT	Exc_L6_CT
+subtype	Exc_Rspo2_Hs3st2	310	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+subtype	Exc_L4/5_IT	286	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+subtype	Exc_L2/3_IT	279	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+subtype	Inh_MSN_D1	193	subtype::Inh_MSN_D1	Inh_MSN_D1
+subtype	Inh_Sst	185	subtype::Inh_Sst	Inh_Sst
+subtype	Exc_Abi3bp_Igfn1	115	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+subtype	Exc_CLA_Car3	109	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+subtype	Inh_ITC_CeA	107	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+subtype	Exc_L5_PT	105	subtype::Exc_L5_PT	Exc_L5_PT

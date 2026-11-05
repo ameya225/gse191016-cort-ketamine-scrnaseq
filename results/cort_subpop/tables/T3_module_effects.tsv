@@ -1,0 +1,769 @@
+key	contrast	module	module_group	n_genes	direction	p	p_mixed	mean_logFC	frac_down	fdr	label	level
+class::Excitatory_neurons	CORT_vs_Control	GR_targets	CORT read-out	17	Down	0.3986	0.6425	-0.1186	0.4706	0.6216	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Clock_output	CORT read-out	12	Down	0.635	0.4588	-0.1067	0.4167	0.8774	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Clock_antiphase	CORT read-out	5	Up	0.4796	0.8063	0.3118	0.4	0.872	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Down	0.4869	0.5304	-0.1176	0.61	0.8299	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Postsynaptic_density	Synaptic	200	Down	0.6641	0.5704	-0.03434	0.57	0.8984	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Dendritic_spine	Synaptic	188	Down	0.6639	0.8255	-0.02602	0.5585	0.9768	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Synaptic_transmission	Synaptic	200	Down	0.4195	0.5148	-0.151	0.655	0.7277	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Synapse_organization	Synaptic	200	Down	0.5783	0.6521	-0.08823	0.6	0.9744	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	LTP	Synaptic	89	Down	0.4717	0.661	-0.06308	0.573	0.9015	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Neuroplasticity	Synaptic	188	Down	0.5674	0.6796	-0.04848	0.5372	0.9222	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	AMPA_signaling	Synaptic	25	Down	0.9834	0.5784	0.005699	0.56	0.9834	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	NMDA_signaling	Synaptic	23	Down	0.5947	0.2496	-0.0767	0.5217	0.9636	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	BDNF_signaling	Synaptic	24	Down	0.4	0.6439	-0.148	0.6667	0.6905	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	10	Up	0.8836	0.7218	0.1917	0.5	0.896	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_vs_Control	PSD95_partners	PSD-95 complex	29	Down	0.8278	0.8211	-0.01633	0.4483	0.9487	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	GR_targets	CORT read-out	17	Up	0.1718	0.06406	0.1619	0.2941	0.4173	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Clock_output	CORT read-out	12	Down	0.8548	0.6446	-0.002979	0.5833	0.9217	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	5	Down	0.437	0.9615	-0.1595	0.8	0.7597	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Up	0.9929	0.744	0.006459	0.53	0.9929	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	200	Down	0.9713	0.6548	0.006596	0.53	0.9713	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Dendritic_spine	Synaptic	188	Up	0.4654	0.6861	0.04741	0.4309	0.8765	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Up	0.9845	0.6616	0.01019	0.525	0.9888	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Synapse_organization	Synaptic	200	Down	0.9668	0.761	0.003605	0.55	0.9928	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	LTP	Synaptic	89	Up	0.6173	0.6846	0.06081	0.4719	0.9595	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Neuroplasticity	Synaptic	188	Up	0.5706	0.6151	0.06084	0.5	0.9758	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	AMPA_signaling	Synaptic	25	Up	0.7723	0.6977	0.03663	0.56	0.975	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	NMDA_signaling	Synaptic	23	Down	0.9768	0.5295	0.008241	0.4783	0.9768	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	BDNF_signaling	Synaptic	24	Up	0.8497	0.7572	0.03357	0.5	0.9253	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	10	Up	0.1463	0.2838	0.6125	0	0.4975	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	29	Down	0.363	0.4928	-0.1218	0.6552	0.9715	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	GR_targets	CORT read-out	17	Up	0.4352	0.1377	0.06958	0.4118	0.7398	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Clock_output	CORT read-out	12	Down	0.6789	0.2433	-0.01761	0.6667	0.9142	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Clock_antiphase	CORT read-out	5	Up	0.9069	0.9937	0.01678	0.6	0.9343	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Glutamatergic_synapse	Synaptic	200	Down	0.6948	0.6845	-0.02563	0.59	0.9948	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Postsynaptic_density	Synaptic	200	Down	0.8789	0.5282	0.001684	0.54	0.9668	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Dendritic_spine	Synaptic	188	Up	0.6763	0.7492	0.02406	0.4415	0.9269	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Synaptic_transmission	Synaptic	200	Down	0.6905	0.641	-0.02856	0.58	0.9695	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Synapse_organization	Synaptic	200	Down	0.7205	0.77	-0.02125	0.57	0.9964	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	LTP	Synaptic	89	Up	0.9054	0.7903	0.02479	0.4831	0.9054	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Neuroplasticity	Synaptic	188	Up	0.7051	0.6311	0.03872	0.4787	0.9525	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	AMPA_signaling	Synaptic	25	Up	0.7336	0.8036	0.02953	0.48	0.9684	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	NMDA_signaling	Synaptic	23	Down	0.8638	0.1859	-0.001565	0.6087	0.9809	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	BDNF_signaling	Synaptic	24	Down	0.7944	0.5256	-0.0126	0.5417	0.9207	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	Immediate_early_genes	Synaptic (IEG)	10	Up	0.1227	0.2165	0.5104	0	0.3495	[class] Excitatory_neurons	class
+class::Excitatory_neurons	CORT_main	PSD95_partners	PSD-95 complex	29	Down	0.3442	0.4976	-0.07925	0.5862	0.9415	[class] Excitatory_neurons	class
+class::Endothelial	CORT_vs_Control	GR_targets	CORT read-out	18	Down	0.1265	0.07143	-0.8559	0.6111	0.4215	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Clock_output	CORT read-out	10	Down	0.001293	0.0002693	-1.794	0.9	0.01551	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Clock_antiphase	CORT read-out	3	Up	0.05859	0.3445	1.208	0	0.2343	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Glutamatergic_synapse	Synaptic	174	Down	0.7607	0.5231	-0.1685	0.592	0.8299	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Postsynaptic_density	Synaptic	166	Up	0.8673	0.3026	-0.0282	0.5181	0.8984	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Dendritic_spine	Synaptic	147	Down	0.7979	0.3098	-0.09454	0.517	0.9768	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Synaptic_transmission	Synaptic	167	Down	0.6671	0.7264	-0.194	0.6108	0.7277	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Synapse_organization	Synaptic	159	Down	0.721	0.5951	-0.1778	0.6038	0.9744	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	LTP	Synaptic	68	Down	0.8553	0.8892	-0.09015	0.5588	0.9015	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Neuroplasticity	Synaptic	142	Down	0.5996	0.7346	-0.1519	0.5634	0.9222	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	AMPA_signaling	Synaptic	14	Down	0.4543	0.4319	-0.3613	0.6429	0.8517	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	NMDA_signaling	Synaptic	19	Down	0.5699	0.6494	-0.297	0.5789	0.9636	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	BDNF_signaling	Synaptic	22	Down	0.5139	0.649	-0.07209	0.5	0.6905	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	8	Up	0.4487	0.6505	0.8126	0	0.896	[class] Endothelial	class
+class::Endothelial	CORT_vs_Control	PSD95_partners	PSD-95 complex	18	Down	0.5332	0.6003	-0.3171	0.6111	0.9487	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	GR_targets	CORT read-out	18	Down	0.02751	0.002846	-0.6503	0.6111	0.2232	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Down	9.435e-05	8.435e-05	-1.752	1	0.001981	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	3	Up	0.004129	0.1055	1.482	0	0.0289	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	174	Up	0.8648	0.6733	0.05428	0.4483	0.9929	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	166	Up	0.8486	0.7389	0.04267	0.4759	0.9713	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Dendritic_spine	Synaptic	147	Up	0.8765	0.5007	0.0341	0.4626	0.8765	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	167	Up	0.8506	0.7403	0.06256	0.4611	0.9888	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Synapse_organization	Synaptic	159	Up	0.9306	0.735	0.03539	0.4591	0.9928	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	LTP	Synaptic	68	Down	0.8562	0.72	0.01648	0.5441	0.9595	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Neuroplasticity	Synaptic	142	Down	0.9758	0.7882	0.03033	0.507	0.9758	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	AMPA_signaling	Synaptic	14	Up	0.8005	0.5556	0.08044	0.3571	0.975	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	NMDA_signaling	Synaptic	19	Up	0.911	0.8135	-0.004457	0.4737	0.9768	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	BDNF_signaling	Synaptic	22	Up	0.7918	0.6827	0.03425	0.4545	0.9253	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	8	Up	0.935	0.8567	0.05972	0.5	0.935	[class] Endothelial	class
+class::Endothelial	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	18	Up	0.7999	0.9091	0.008299	0.5	0.9715	[class] Endothelial	class
+class::Endothelial	CORT_main	GR_targets	CORT read-out	18	Down	0.005035	4.407e-05	-0.7554	0.6111	0.07247	[class] Endothelial	class
+class::Endothelial	CORT_main	Clock_output	CORT read-out	10	Down	6.273e-06	4.372e-06	-1.784	0.9	0.0001317	[class] Endothelial	class
+class::Endothelial	CORT_main	Clock_antiphase	CORT read-out	3	Up	0.001079	0.0683	1.308	0	0.007552	[class] Endothelial	class
+class::Endothelial	CORT_main	Glutamatergic_synapse	Synaptic	174	Down	0.9115	0.4297	-0.02714	0.5057	0.9948	[class] Endothelial	class
+class::Endothelial	CORT_main	Postsynaptic_density	Synaptic	166	Up	0.8589	0.4412	0.01385	0.494	0.9668	[class] Endothelial	class
+class::Endothelial	CORT_main	Dendritic_spine	Synaptic	147	Down	0.9694	0.1323	-0.0163	0.449	0.9694	[class] Endothelial	class
+class::Endothelial	CORT_main	Synaptic_transmission	Synaptic	167	Down	0.8656	0.5815	-0.02675	0.515	0.9695	[class] Endothelial	class
+class::Endothelial	CORT_main	Synapse_organization	Synaptic	159	Down	0.7961	0.6979	-0.04803	0.5346	0.9964	[class] Endothelial	class
+class::Endothelial	CORT_main	LTP	Synaptic	68	Down	0.7747	0.6789	-0.02384	0.5588	0.9054	[class] Endothelial	class
+class::Endothelial	CORT_main	Neuroplasticity	Synaptic	142	Down	0.6693	0.3976	-0.03763	0.5352	0.9525	[class] Endothelial	class
+class::Endothelial	CORT_main	AMPA_signaling	Synaptic	14	Down	0.6424	0.6627	-0.1047	0.6429	0.9684	[class] Endothelial	class
+class::Endothelial	CORT_main	NMDA_signaling	Synaptic	19	Down	0.8093	0.6689	-0.07367	0.5263	0.9809	[class] Endothelial	class
+class::Endothelial	CORT_main	BDNF_signaling	Synaptic	22	Down	0.8888	0.4761	-0.001485	0.4545	0.9332	[class] Endothelial	class
+class::Endothelial	CORT_main	Immediate_early_genes	Synaptic (IEG)	8	Up	0.5292	0.7701	0.2755	0.125	0.692	[class] Endothelial	class
+class::Endothelial	CORT_main	PSD95_partners	PSD-95 complex	18	Down	0.8022	0.7972	-0.0876	0.5	0.9415	[class] Endothelial	class
+class::Astrocytes	CORTKet_vs_Ket	GR_targets	CORT read-out	17	Down	0.1584	0.01163	-0.2044	0.4706	0.4173	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Clock_output	CORT read-out	12	Down	0.0008097	0.01661	-0.41	0.9167	0.005668	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	4	Down	0.8919	0.9085	-0.04522	0.5	0.9353	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	193	Up	0.5857	0.4687	0.08191	0.4249	0.9929	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	183	Up	0.626	0.3495	0.055	0.4754	0.9713	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Dendritic_spine	Synaptic	157	Up	0.7393	0.4278	0.02189	0.4459	0.8765	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	183	Up	0.5796	0.3481	0.1091	0.4208	0.9888	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Synapse_organization	Synaptic	183	Up	0.8737	0.4648	0.02041	0.5191	0.9928	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	LTP	Synaptic	73	Up	0.1436	0.4289	0.15	0.3973	0.9595	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Neuroplasticity	Synaptic	156	Up	0.3971	0.4647	0.09217	0.4103	0.9758	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	AMPA_signaling	Synaptic	21	Up	0.5148	0.8737	0.1314	0.2857	0.975	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	NMDA_signaling	Synaptic	23	Up	0.1603	0.02574	0.2802	0.2609	0.9768	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	BDNF_signaling	Synaptic	23	Up	0.5768	0.4524	0.02119	0.4348	0.9253	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	5	Up	0.8153	0.4951	0.1173	0.4	0.9253	[class] Astrocytes	class
+class::Astrocytes	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	27	Up	0.4963	0.4532	0.1685	0.3333	0.9715	[class] Astrocytes	class
+class::Astrocytes	CORT_main	GR_targets	CORT read-out	17	Down	0.1339	0.001842	-0.1973	0.5882	0.3793	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Clock_output	CORT read-out	12	Down	0.0001105	8.305e-06	-0.4306	0.9167	0.0007733	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Clock_antiphase	CORT read-out	4	Down	0.9343	1	-0.03975	0.25	0.9343	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Glutamatergic_synapse	Synaptic	193	Down	0.796	0.3624	-0.03408	0.5285	0.9948	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Postsynaptic_density	Synaptic	183	Down	0.8137	0.2048	-0.0243	0.5191	0.9668	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Dendritic_spine	Synaptic	157	Down	0.7554	0.2735	-0.03084	0.4841	0.9269	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Synaptic_transmission	Synaptic	183	Down	0.9219	0.3408	-0.004688	0.5027	0.9695	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Synapse_organization	Synaptic	183	Down	0.55	0.2718	-0.07558	0.6011	0.9964	[class] Astrocytes	class
+class::Astrocytes	CORT_main	LTP	Synaptic	73	Up	0.655	0.345	0.02382	0.4521	0.9054	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Neuroplasticity	Synaptic	156	Down	0.9092	0.3623	-0.01962	0.5064	0.9525	[class] Astrocytes	class
+class::Astrocytes	CORT_main	AMPA_signaling	Synaptic	21	Down	0.8047	0.8624	-0.003116	0.5238	0.9684	[class] Astrocytes	class
+class::Astrocytes	CORT_main	NMDA_signaling	Synaptic	23	Up	0.6721	0.1306	0.07219	0.3043	0.9809	[class] Astrocytes	class
+class::Astrocytes	CORT_main	BDNF_signaling	Synaptic	23	Down	0.6969	0.2999	-0.03812	0.5217	0.9207	[class] Astrocytes	class
+class::Astrocytes	CORT_main	Immediate_early_genes	Synaptic (IEG)	5	Up	0.3599	0.6726	0.3794	0.2	0.5536	[class] Astrocytes	class
+class::Astrocytes	CORT_main	PSD95_partners	PSD-95 complex	27	Down	0.9415	0.4228	0.01621	0.4074	0.9415	[class] Astrocytes	class
+class::Microglia	CORTKet_vs_Ket	GR_targets	CORT read-out	16	Down	0.04276	0.07057	-0.5025	0.8125	0.2232	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Clock_output	CORT read-out	8	Down	0.03173	0.01303	-0.6463	0.875	0.1443	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	3	Up	0.06793	0.4528	1.197	0	0.2378	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	187	Down	0.8182	0.7043	-0.05041	0.5241	0.9929	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	174	Down	0.9434	0.7984	0.007532	0.5172	0.9713	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Dendritic_spine	Synaptic	151	Down	0.7192	0.7408	-0.05192	0.5563	0.8765	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	177	Down	0.8067	0.714	-0.05173	0.5819	0.9888	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Synapse_organization	Synaptic	172	Down	0.7084	0.7049	-0.1105	0.5523	0.9928	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	LTP	Synaptic	67	Down	0.7841	0.833	-0.005018	0.4925	0.9595	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Neuroplasticity	Synaptic	143	Down	0.6516	0.8382	-0.04249	0.5455	0.9758	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	AMPA_signaling	Synaptic	16	Up	0.821	0.5928	-0.02597	0.5	0.975	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	NMDA_signaling	Synaptic	22	Down	0.7886	0.6018	-0.08234	0.6818	0.9768	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	BDNF_signaling	Synaptic	23	Down	0.09567	0.4231	-0.08774	0.6087	0.9253	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	7	Up	0.1131	0.679	0.477	0.1429	0.4805	[class] Microglia	class
+class::Microglia	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	23	Down	0.8425	0.7806	-0.07357	0.6087	0.9715	[class] Microglia	class
+class::Microglia	CORT_main	GR_targets	CORT read-out	16	Down	0.01705	0.02886	-0.4502	0.875	0.07247	[class] Microglia	class
+class::Microglia	CORT_main	Clock_output	CORT read-out	8	Down	0.003731	0.0002347	-0.7539	0.875	0.01959	[class] Microglia	class
+class::Microglia	CORT_main	Clock_antiphase	CORT read-out	3	Up	0.1758	0.7374	0.7888	0	0.4101	[class] Microglia	class
+class::Microglia	CORT_main	Glutamatergic_synapse	Synaptic	187	Down	0.4233	0.402	-0.1581	0.6791	0.9948	[class] Microglia	class
+class::Microglia	CORT_main	Postsynaptic_density	Synaptic	174	Down	0.5786	0.3083	-0.09463	0.6207	0.9668	[class] Microglia	class
+class::Microglia	CORT_main	Dendritic_spine	Synaptic	151	Down	0.315	0.4718	-0.1088	0.6159	0.898	[class] Microglia	class
+class::Microglia	CORT_main	Synaptic_transmission	Synaptic	177	Down	0.4457	0.5303	-0.1436	0.6441	0.9695	[class] Microglia	class
+class::Microglia	CORT_main	Synapse_organization	Synaptic	172	Down	0.3139	0.3247	-0.2006	0.686	0.9964	[class] Microglia	class
+class::Microglia	CORT_main	LTP	Synaptic	67	Down	0.4774	0.2136	-0.06913	0.5522	0.9054	[class] Microglia	class
+class::Microglia	CORT_main	Neuroplasticity	Synaptic	143	Down	0.3503	0.4081	-0.1079	0.6434	0.9525	[class] Microglia	class
+class::Microglia	CORT_main	AMPA_signaling	Synaptic	16	Up	0.9684	0.8907	-0.009502	0.4375	0.9684	[class] Microglia	class
+class::Microglia	CORT_main	NMDA_signaling	Synaptic	22	Down	0.5416	0.2923	-0.1205	0.6364	0.9809	[class] Microglia	class
+class::Microglia	CORT_main	BDNF_signaling	Synaptic	23	Down	0.05324	0.5489	-0.09944	0.4783	0.3727	[class] Microglia	class
+class::Microglia	CORT_main	Immediate_early_genes	Synaptic (IEG)	7	Up	0.1965	0.7481	0.2448	0.1429	0.4176	[class] Microglia	class
+class::Microglia	CORT_main	PSD95_partners	PSD-95 complex	23	Down	0.5853	0.5566	-0.1114	0.6957	0.9415	[class] Microglia	class
+class::Inhibitory_neurons	CORT_vs_Control	GR_targets	CORT read-out	5	Down	0.1725	0.7595	-0.6439	1	0.4281	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Clock_output	CORT read-out	11	Up	0.8774	0.7408	0.02786	0.7273	0.8774	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Clock_antiphase	CORT read-out	3	Down	0.9229	1	0.02726	0.6667	0.9229	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Down	0.6934	0.4958	-0.06798	0.575	0.8299	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Postsynaptic_density	Synaptic	200	Down	0.7869	0.4948	-0.02683	0.545	0.8984	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Dendritic_spine	Synaptic	180	Down	0.9768	0.7699	0.03211	0.4778	0.9768	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Synaptic_transmission	Synaptic	199	Down	0.6402	0.5274	-0.06494	0.5578	0.7277	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Synapse_organization	Synaptic	197	Down	0.7652	0.5714	-0.05138	0.5482	0.9744	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	LTP	Synaptic	85	Down	0.5862	0.5072	-0.08473	0.6118	0.9015	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Neuroplasticity	Synaptic	178	Down	0.6212	0.6353	-0.05801	0.5674	0.9222	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	AMPA_signaling	Synaptic	24	Down	0.3575	0.6693	-0.112	0.4583	0.8517	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	NMDA_signaling	Synaptic	23	Down	0.6424	0.5855	-0.08892	0.5217	0.9636	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	BDNF_signaling	Synaptic	22	Down	0.449	0.3454	-0.08965	0.5455	0.6905	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	7	Down	0.7964	0.8742	0.1421	0.5714	0.896	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_vs_Control	PSD95_partners	PSD-95 complex	28	Down	0.3824	0.4784	-0.1366	0.6071	0.9487	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	GR_targets	CORT read-out	5	Down	0.6921	0.9631	-0.1104	0.6	0.9545	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Clock_output	CORT read-out	11	Up	0.7327	0.5596	0.11	0.5455	0.9217	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	3	Up	0.9353	0.978	0.02256	0.3333	0.9353	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Up	0.7869	0.7237	0.05229	0.475	0.9929	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	200	Up	0.559	0.7092	0.06155	0.43	0.9713	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Dendritic_spine	Synaptic	180	Up	0.8215	0.7959	0.02053	0.4778	0.8765	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	199	Up	0.7203	0.706	0.05346	0.4673	0.9888	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Synapse_organization	Synaptic	197	Up	0.7002	0.7509	0.05358	0.4721	0.9928	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	LTP	Synaptic	85	Up	0.7618	0.8923	0.05763	0.3882	0.9595	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Neuroplasticity	Synaptic	178	Up	0.6631	0.8094	0.07319	0.3989	0.9758	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	AMPA_signaling	Synaptic	24	Up	0.935	0.5456	-0.007773	0.5	0.975	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	NMDA_signaling	Synaptic	23	Up	0.6965	0.9634	0.05922	0.3478	0.9768	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	BDNF_signaling	Synaptic	22	Up	0.9681	0.9048	0.03635	0.4545	0.9681	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	7	Up	0.4171	0.7013	0.6004	0.2857	0.6843	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	28	Down	0.8698	0.9901	-0.01954	0.5357	0.9715	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	GR_targets	CORT read-out	5	Down	0.4187	0.8757	-0.2064	0.6	0.7398	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Clock_output	CORT read-out	11	Up	0.4703	0.5056	0.1201	0.3636	0.8978	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Clock_antiphase	CORT read-out	3	Down	0.8457	0.9534	-0.01639	0.6667	0.9343	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Glutamatergic_synapse	Synaptic	200	Down	0.9198	0.5265	0.0004094	0.525	0.9948	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Postsynaptic_density	Synaptic	200	Up	0.812	0.4135	0.02221	0.505	0.9668	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Dendritic_spine	Synaptic	180	Up	0.8371	0.6407	0.02213	0.4889	0.9269	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Synaptic_transmission	Synaptic	199	Down	0.9262	0.5223	-0.0007617	0.5327	0.9695	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Synapse_organization	Synaptic	197	Up	0.9566	0.6444	0.006735	0.4873	0.9964	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	LTP	Synaptic	85	Down	0.8203	0.5726	-0.01687	0.5176	0.9054	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Neuroplasticity	Synaptic	178	Down	0.9988	0.6111	0.01555	0.5056	0.9988	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	AMPA_signaling	Synaptic	24	Down	0.6294	0.5008	-0.05665	0.4583	0.9684	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	NMDA_signaling	Synaptic	23	Up	0.9629	0.8177	0.002229	0.3913	0.9809	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	BDNF_signaling	Synaptic	22	Down	0.8258	0.447	0.01345	0.5	0.9207	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	Immediate_early_genes	Synaptic (IEG)	7	Up	0.3369	0.4331	0.5974	0.2857	0.5536	[class] Inhibitory_neurons	class
+class::Inhibitory_neurons	CORT_main	PSD95_partners	PSD-95 complex	28	Down	0.4009	0.5432	-0.0885	0.5714	0.9415	[class] Inhibitory_neurons	class
+class::Oligodendrocytes	CORT_vs_Control	GR_targets	CORT read-out	12	Down	0.08765	0.02801	-1.163	0.8333	0.4215	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Clock_output	CORT read-out	4	Down	0.7492	0.9629	-0.4668	0.5	0.8774	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Glutamatergic_synapse	Synaptic	134	Down	0.6523	0.4547	-0.0874	0.5448	0.8299	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Postsynaptic_density	Synaptic	132	Down	0.7674	0.2047	-0.05993	0.5379	0.8984	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Dendritic_spine	Synaptic	113	Down	0.5168	0.374	-0.06045	0.531	0.9768	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Synaptic_transmission	Synaptic	119	Down	0.7357	0.3061	-0.04427	0.4958	0.7357	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Synapse_organization	Synaptic	124	Down	0.6862	0.2611	-0.06186	0.5565	0.9744	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	LTP	Synaptic	50	Up	0.6395	0.1413	0.1056	0.52	0.9015	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	Neuroplasticity	Synaptic	106	Up	0.9833	0.2949	0.01776	0.4717	0.9833	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	AMPA_signaling	Synaptic	11	Down	0.5627	0.6625	-0.01178	0.4545	0.8517	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	NMDA_signaling	Synaptic	11	Up	0.8343	0.8642	0.05564	0.4545	0.9757	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	BDNF_signaling	Synaptic	16	Down	0.6905	0.7911	0.0003423	0.5	0.6905	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_vs_Control	PSD95_partners	PSD-95 complex	13	Down	0.8574	0.9255	-0.1283	0.6154	0.9487	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	GR_targets	CORT read-out	12	Down	0.08363	0.01646	-0.6595	0.8333	0.2843	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Clock_output	CORT read-out	4	Down	0.7703	0.6105	-0.1609	0.75	0.9217	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	134	Up	0.8424	0.3424	0.04326	0.4776	0.9929	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	132	Up	0.5948	0.3394	0.06511	0.4394	0.9713	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Dendritic_spine	Synaptic	113	Up	0.8514	0.5814	0.03594	0.4779	0.8765	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	119	Up	0.6788	0.1836	0.1034	0.479	0.9888	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Synapse_organization	Synaptic	124	Down	0.9928	0.2366	-0.000831	0.5323	0.9928	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	LTP	Synaptic	50	Up	0.3181	0.5458	0.1054	0.42	0.9595	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	Neuroplasticity	Synaptic	106	Up	0.692	0.4643	0.05396	0.4811	0.9758	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	AMPA_signaling	Synaptic	11	Up	0.7049	0.9274	0.03894	0.3636	0.975	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	NMDA_signaling	Synaptic	11	Down	0.9595	0.8055	-0.07122	0.5455	0.9768	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	BDNF_signaling	Synaptic	16	Up	0.2354	0.6993	0.1677	0.375	0.9253	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	13	Down	0.9091	0.6091	-0.09104	0.6154	0.9715	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	GR_targets	CORT read-out	12	Down	0.01365	0.0007355	-0.8717	0.8333	0.07247	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Clock_output	CORT read-out	4	Down	0.7421	0.6038	-0.1979	0.75	0.9142	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Glutamatergic_synapse	Synaptic	134	Down	0.881	0.1112	-0.01012	0.5597	0.9948	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Postsynaptic_density	Synaptic	132	Up	0.8286	0.1023	0.01448	0.5152	0.9668	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Dendritic_spine	Synaptic	113	Down	0.719	0.2524	-0.01556	0.5575	0.9269	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Synaptic_transmission	Synaptic	119	Up	0.9214	0.1242	0.03704	0.521	0.9695	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Synapse_organization	Synaptic	124	Down	0.7464	0.1095	-0.03515	0.5887	0.9964	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	LTP	Synaptic	50	Up	0.286	0.1545	0.08866	0.42	0.9054	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	Neuroplasticity	Synaptic	106	Up	0.7941	0.1135	0.02288	0.5	0.9525	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	AMPA_signaling	Synaptic	11	Down	0.8099	0.8532	-0.02806	0.4545	0.9684	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	NMDA_signaling	Synaptic	11	Up	0.9783	0.5905	-0.04094	0.4545	0.9809	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	BDNF_signaling	Synaptic	16	Up	0.4237	0.8636	0.106	0.4375	0.8013	[class] Oligodendrocytes	class
+class::Oligodendrocytes	CORT_main	PSD95_partners	PSD-95 complex	13	Down	0.7672	0.394	-0.1081	0.5385	0.9415	[class] Oligodendrocytes	class
+class::Pericytes	CORTKet_vs_Ket	GR_targets	CORT read-out	13	Down	0.0486	0.05047	-0.7393	0.8462	0.2232	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Clock_output	CORT read-out	7	Down	0.0002514	3.885e-05	-2.177	1	0.00264	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	104	Down	0.452	0.6777	-0.0877	0.625	0.9929	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	102	Up	0.8396	0.4021	-0.007193	0.549	0.9713	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Dendritic_spine	Synaptic	94	Down	0.07202	0.1973	-0.1406	0.5745	0.8765	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	85	Down	0.8301	0.6851	-0.01994	0.4824	0.9888	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Synapse_organization	Synaptic	87	Down	0.4169	0.7569	-0.1154	0.5862	0.9928	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	LTP	Synaptic	35	Down	0.7088	0.1845	-0.0437	0.4571	0.9595	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Neuroplasticity	Synaptic	75	Down	0.8382	0.5542	-0.006265	0.4933	0.9758	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	AMPA_signaling	Synaptic	7	Up	0.6486	0.1169	0.1414	0.4286	0.975	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	NMDA_signaling	Synaptic	7	Down	0.0527	0.6304	-0.259	0.8571	0.9768	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	BDNF_signaling	Synaptic	18	Down	0.4111	0.3785	-0.07572	0.6111	0.9253	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	4	Up	0.8164	0.5837	0.4922	0.75	0.9253	[class] Pericytes	class
+class::Pericytes	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	7	Down	0.7514	0.7328	-0.07904	0.5714	0.9715	[class] Pericytes	class
+class::Pericytes	CORT_main	GR_targets	CORT read-out	13	Down	0.009684	0.001563	-0.9248	0.8462	0.07247	[class] Pericytes	class
+class::Pericytes	CORT_main	Clock_output	CORT read-out	7	Down	1.768e-05	1.891e-06	-2.219	1	0.0001856	[class] Pericytes	class
+class::Pericytes	CORT_main	Glutamatergic_synapse	Synaptic	104	Down	0.1645	0.1331	-0.1412	0.6346	0.9948	[class] Pericytes	class
+class::Pericytes	CORT_main	Postsynaptic_density	Synaptic	102	Down	0.7979	0.3338	-0.02724	0.5294	0.9668	[class] Pericytes	class
+class::Pericytes	CORT_main	Dendritic_spine	Synaptic	94	Down	0.03575	0.03341	-0.1389	0.5851	0.7866	[class] Pericytes	class
+class::Pericytes	CORT_main	Synaptic_transmission	Synaptic	85	Down	0.4551	0.44	-0.0892	0.5529	0.9695	[class] Pericytes	class
+class::Pericytes	CORT_main	Synapse_organization	Synaptic	87	Down	0.2315	0.1921	-0.1382	0.5977	0.9964	[class] Pericytes	class
+class::Pericytes	CORT_main	LTP	Synaptic	35	Down	0.5609	0.3764	-0.05995	0.5429	0.9054	[class] Pericytes	class
+class::Pericytes	CORT_main	Neuroplasticity	Synaptic	75	Down	0.3913	0.5508	-0.05404	0.5467	0.9525	[class] Pericytes	class
+class::Pericytes	CORT_main	AMPA_signaling	Synaptic	7	Down	0.7579	0.1323	0.04286	0.5714	0.9684	[class] Pericytes	class
+class::Pericytes	CORT_main	NMDA_signaling	Synaptic	7	Down	0.05256	0.6386	-0.1967	0.8571	0.9809	[class] Pericytes	class
+class::Pericytes	CORT_main	BDNF_signaling	Synaptic	18	Down	0.4579	0.3619	-0.113	0.6111	0.8013	[class] Pericytes	class
+class::Pericytes	CORT_main	Immediate_early_genes	Synaptic (IEG)	4	Up	0.9076	0.6637	0.2701	0.5	0.9626	[class] Pericytes	class
+class::Pericytes	CORT_main	PSD95_partners	PSD-95 complex	7	Down	0.8424	0.8094	-0.01896	0.4286	0.9415	[class] Pericytes	class
+class::OPCs	CORTKet_vs_Ket	GR_targets	CORT read-out	6	Up	0.8083	0.3984	0.05497	0.5	0.9545	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Clock_output	CORT read-out	5	Down	0.7117	0.9511	-0.06849	0.6	0.9217	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	172	Up	0.3658	0.3843	0.07648	0.4651	0.9929	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	167	Up	0.3965	0.7086	0.04441	0.4731	0.9713	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Dendritic_spine	Synaptic	118	Up	0.4296	0.3672	0.02969	0.4661	0.8765	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	166	Up	0.1257	0.3576	0.1297	0.4157	0.9888	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Synapse_organization	Synaptic	162	Up	0.671	0.4781	0.02321	0.4753	0.9928	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	LTP	Synaptic	57	Up	0.1203	0.6816	0.2014	0.2807	0.9595	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	Neuroplasticity	Synaptic	116	Up	0.1647	0.5844	0.1106	0.3966	0.9758	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	AMPA_signaling	Synaptic	18	Up	0.7356	0.6221	-0.0005196	0.4444	0.975	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	NMDA_signaling	Synaptic	16	Up	0.8576	0.7433	0.06212	0.5625	0.9768	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	BDNF_signaling	Synaptic	12	Up	0.8586	0.4006	-0.00319	0.5	0.9253	[class] OPCs	class
+class::OPCs	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	19	Up	0.3841	0.2776	0.1376	0.5263	0.9715	[class] OPCs	class
+class::OPCs	CORT_main	GR_targets	CORT read-out	6	Up	0.8895	0.5464	0.04785	0.6667	0.9451	[class] OPCs	class
+class::OPCs	CORT_main	Clock_output	CORT read-out	5	Up	0.9119	1	0.0231	0.4	0.9142	[class] OPCs	class
+class::OPCs	CORT_main	Glutamatergic_synapse	Synaptic	172	Up	0.6001	0.206	0.04437	0.4477	0.9948	[class] OPCs	class
+class::OPCs	CORT_main	Postsynaptic_density	Synaptic	167	Up	0.3535	0.552	0.04558	0.479	0.9668	[class] OPCs	class
+class::OPCs	CORT_main	Dendritic_spine	Synaptic	118	Up	0.802	0.4671	0.01755	0.4915	0.9269	[class] OPCs	class
+class::OPCs	CORT_main	Synaptic_transmission	Synaptic	166	Up	0.2642	0.1005	0.08167	0.3976	0.9695	[class] OPCs	class
+class::OPCs	CORT_main	Synapse_organization	Synaptic	162	Down	0.6294	0.3567	-0.01861	0.537	0.9964	[class] OPCs	class
+class::OPCs	CORT_main	LTP	Synaptic	57	Up	0.2822	0.7187	0.1203	0.3333	0.9054	[class] OPCs	class
+class::OPCs	CORT_main	Neuroplasticity	Synaptic	116	Up	0.4479	0.4499	0.06291	0.4397	0.9525	[class] OPCs	class
+class::OPCs	CORT_main	AMPA_signaling	Synaptic	18	Up	0.78	0.9663	0.02415	0.3889	0.9684	[class] OPCs	class
+class::OPCs	CORT_main	NMDA_signaling	Synaptic	16	Up	0.4896	0.883	0.1402	0.375	0.9809	[class] OPCs	class
+class::OPCs	CORT_main	BDNF_signaling	Synaptic	12	Up	0.7331	0.5848	0.01459	0.3333	0.9207	[class] OPCs	class
+class::OPCs	CORT_main	PSD95_partners	PSD-95 complex	19	Up	0.1986	0.4547	0.1977	0.3684	0.9415	[class] OPCs	class
+class::SMC	CORTKet_vs_Ket	GR_targets	CORT read-out	3	Down	0.9545	0.3304	-0.03362	0.6667	0.9545	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	28	Up	0.7495	0.3685	0.06563	0.5357	0.9929	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	46	Up	0.2753	0.2786	0.1748	0.4565	0.9713	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Dendritic_spine	Synaptic	22	Down	0.1045	0.02575	0.01465	0.5455	0.8765	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	26	Down	0.3453	0.3356	-0.136	0.5385	0.9888	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Synapse_organization	Synaptic	32	Down	0.7801	0.2363	-0.06699	0.5938	0.9928	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	LTP	Synaptic	9	Down	0.1586	0.064	-0.5689	0.7778	0.9595	[class] SMC	class
+class::SMC	CORTKet_vs_Ket	Neuroplasticity	Synaptic	20	Down	0.004444	0.1347	-0.1546	0.55	0.09777	[class] SMC	class
+class::SMC	CORT_main	GR_targets	CORT read-out	3	Down	0.9545	0.3301	-0.03362	0.6667	0.9545	[class] SMC	class
+class::SMC	CORT_main	Glutamatergic_synapse	Synaptic	28	Up	0.7641	0.3715	0.06563	0.5357	0.9948	[class] SMC	class
+class::SMC	CORT_main	Postsynaptic_density	Synaptic	46	Up	0.18	0.2792	0.1748	0.4565	0.9668	[class] SMC	class
+class::SMC	CORT_main	Dendritic_spine	Synaptic	22	Down	0.1199	0.02715	0.01465	0.5455	0.898	[class] SMC	class
+class::SMC	CORT_main	Synaptic_transmission	Synaptic	26	Down	0.3583	0.3353	-0.136	0.5385	0.9695	[class] SMC	class
+class::SMC	CORT_main	Synapse_organization	Synaptic	32	Down	0.7484	0.2226	-0.06699	0.5938	0.9964	[class] SMC	class
+class::SMC	CORT_main	LTP	Synaptic	9	Down	0.1578	0.0635	-0.5689	0.7778	0.9054	[class] SMC	class
+class::SMC	CORT_main	Neuroplasticity	Synaptic	20	Down	0.008974	0.1371	-0.1546	0.55	0.1974	[class] SMC	class
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	GR_targets	CORT read-out	4	Up	0.5241	1	0.3309	0.25	0.6551	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Clock_output	CORT read-out	10	Up	0.2022	0.3135	0.4999	0.3	0.5806	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Up	0.4835	0.6719	0.2204	0.33	0.8299	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Postsynaptic_density	Synaptic	200	Up	0.3984	0.6798	0.2343	0.36	0.8984	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Dendritic_spine	Synaptic	159	Up	0.2788	0.6946	0.1498	0.4025	0.8365	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Synaptic_transmission	Synaptic	200	Up	0.6048	0.7786	0.1497	0.36	0.7277	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Synapse_organization	Synaptic	200	Up	0.6483	0.7986	0.1263	0.385	0.9744	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	LTP	Synaptic	74	Up	0.6953	0.815	0.06761	0.4324	0.9015	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Neuroplasticity	Synaptic	154	Up	0.5536	0.7765	0.1102	0.4221	0.9222	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	AMPA_signaling	Synaptic	23	Up	0.09935	0.4628	0.1689	0.3913	0.8517	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	NMDA_signaling	Synaptic	22	Up	0.3732	0.5997	0.2123	0.3636	0.9241	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	BDNF_signaling	Synaptic	17	Down	0.2629	0.6617	-0.1188	0.5882	0.6905	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	5	Up	0.04983	0.1345	1.103	0.2	0.4983	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	PSD95_partners	PSD-95 complex	27	Up	0.3189	0.4856	0.2239	0.3704	0.9487	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	GR_targets	CORT read-out	4	Down	0.5761	0.6189	-0.2261	0.5	0.9409	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Down	0.5044	0.6194	-0.115	0.6	0.8959	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Down	0.6837	0.7975	-0.08724	0.605	0.9929	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	200	Down	0.8355	0.8494	-0.0322	0.545	0.9713	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Dendritic_spine	Synaptic	159	Down	0.8118	0.8344	-0.007216	0.5849	0.8765	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Down	0.6579	0.8605	-0.09204	0.605	0.9888	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Synapse_organization	Synaptic	200	Down	0.8766	0.9024	-0.02707	0.555	0.9928	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	LTP	Synaptic	74	Down	0.9053	0.807	-0.01635	0.527	0.9595	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Neuroplasticity	Synaptic	154	Down	0.9342	0.6833	0.007687	0.526	0.9758	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	AMPA_signaling	Synaptic	23	Down	0.8446	0.6598	-0.0113	0.5652	0.975	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	NMDA_signaling	Synaptic	22	Down	0.9173	0.6001	0.01018	0.6364	0.9768	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	BDNF_signaling	Synaptic	17	Down	0.01219	0.2792	-0.2693	0.6471	0.2561	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	5	Up	0.2625	0.1024	0.6212	0.2	0.6843	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	27	Down	0.3836	0.7966	-0.1639	0.6667	0.9715	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	GR_targets	CORT read-out	4	Down	0.8262	0.7265	-0.08149	0.5	0.9451	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Clock_output	CORT read-out	10	Up	0.8348	0.9391	0.07083	0.4	0.9142	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Glutamatergic_synapse	Synaptic	200	Up	0.8693	0.8042	0.02746	0.46	0.9948	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Postsynaptic_density	Synaptic	200	Up	0.7257	0.8132	0.0593	0.415	0.9668	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Dendritic_spine	Synaptic	159	Up	0.6647	0.8995	0.04427	0.4843	0.9269	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Synaptic_transmission	Synaptic	200	Up	0.9695	0.878	0.003771	0.47	0.9695	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Synapse_organization	Synaptic	200	Up	0.8218	0.8889	0.03528	0.44	0.9964	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	LTP	Synaptic	74	Up	0.8062	0.8278	0.02995	0.4595	0.9054	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Neuroplasticity	Synaptic	154	Up	0.7702	0.8609	0.04287	0.4935	0.9525	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	AMPA_signaling	Synaptic	23	Up	0.425	0.6006	0.0683	0.5217	0.9684	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	NMDA_signaling	Synaptic	22	Up	0.6215	0.7123	0.08355	0.3636	0.9809	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	BDNF_signaling	Synaptic	17	Down	0.02057	0.3049	-0.2185	0.5294	0.3727	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	Immediate_early_genes	Synaptic (IEG)	5	Up	0.09511	0.2155	0.704	0.2	0.3495	Exc_Cpne7_Miat	subtype
+subtype::Exc_Cpne7_Miat	CORT_main	PSD95_partners	PSD-95 complex	27	Down	0.922	0.8493	-0.03961	0.4074	0.9415	Exc_Cpne7_Miat	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	GR_targets	CORT read-out	3	Down	0.4351	1	-0.3709	0.6667	0.6216	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Clock_output	CORT read-out	8	Down	0.4395	0.3284	-0.1336	0.625	0.7535	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Glutamatergic_synapse	Synaptic	199	Down	0.5049	0.5097	-0.1301	0.5729	0.8299	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Postsynaptic_density	Synaptic	197	Down	0.6302	0.4767	-0.02146	0.5584	0.8984	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Dendritic_spine	Synaptic	142	Down	0.256	0.5476	-0.1586	0.6056	0.8365	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Synaptic_transmission	Synaptic	198	Down	0.4827	0.5597	-0.1168	0.5758	0.7277	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Synapse_organization	Synaptic	195	Down	0.5596	0.5604	-0.07644	0.5487	0.9744	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	LTP	Synaptic	69	Down	0.4132	0.697	-0.1941	0.6812	0.9015	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Neuroplasticity	Synaptic	149	Down	0.314	0.6279	-0.1714	0.6443	0.9222	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	AMPA_signaling	Synaptic	19	Up	0.7779	0.4043	0.1726	0.4211	0.8517	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	NMDA_signaling	Synaptic	20	Down	0.2972	0.4682	-0.2256	0.7	0.9241	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	BDNF_signaling	Synaptic	12	Down	0.5241	0.706	-0.06701	0.5833	0.6905	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	6	Down	0.2176	0.43	-0.4482	0.6667	0.896	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_vs_Control	PSD95_partners	PSD-95 complex	25	Down	0.3188	0.4319	-0.2386	0.72	0.9487	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	GR_targets	CORT read-out	3	Down	0.9227	1	-0.02864	0.6667	0.9545	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Clock_output	CORT read-out	8	Down	0.2907	0.8894	-0.1767	0.875	0.6784	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	199	Up	0.6602	0.8732	0.09736	0.4221	0.9929	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	197	Up	0.4217	0.7965	0.1121	0.4315	0.9713	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Dendritic_spine	Synaptic	142	Down	0.8028	0.8499	-0.05201	0.5282	0.8765	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	198	Up	0.7206	0.8514	0.07502	0.4899	0.9888	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Synapse_organization	Synaptic	195	Up	0.668	0.8719	0.06478	0.4667	0.9928	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	LTP	Synaptic	69	Up	0.8484	0.8061	0.04544	0.5072	0.9595	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Neuroplasticity	Synaptic	149	Up	0.7819	0.7997	0.04385	0.4966	0.9758	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	AMPA_signaling	Synaptic	19	Up	0.6733	0.4315	0.0848	0.4737	0.975	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	NMDA_signaling	Synaptic	20	Up	0.3839	0.4953	0.191	0.3	0.9768	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	BDNF_signaling	Synaptic	12	Down	0.7738	0.5579	-0.03019	0.5	0.9253	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	6	Up	0.09792	0.3668	0.9039	0.1667	0.4805	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	25	Up	0.6127	0.9051	0.08086	0.4	0.9715	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	GR_targets	CORT read-out	3	Down	0.5063	1	-0.1708	1	0.7536	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Clock_output	CORT read-out	8	Down	0.09955	0.6333	-0.2215	0.875	0.3341	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Glutamatergic_synapse	Synaptic	199	Up	0.9948	0.6482	0.01902	0.4925	0.9948	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Postsynaptic_density	Synaptic	197	Up	0.7455	0.4518	0.05355	0.4822	0.9668	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Dendritic_spine	Synaptic	142	Down	0.4021	0.6233	-0.08424	0.5634	0.898	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Synaptic_transmission	Synaptic	198	Down	0.9319	0.6441	0.009688	0.5051	0.9695	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Synapse_organization	Synaptic	195	Up	0.9816	0.5487	0.01489	0.4821	0.9964	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	LTP	Synaptic	69	Down	0.7725	0.8407	-0.02639	0.4928	0.9054	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Neuroplasticity	Synaptic	149	Down	0.7374	0.749	-0.026	0.5302	0.9525	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	AMPA_signaling	Synaptic	19	Up	0.7662	0.08301	0.08928	0.6316	0.9684	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	NMDA_signaling	Synaptic	20	Up	0.8824	0.7779	0.04993	0.5	0.9809	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	BDNF_signaling	Synaptic	12	Down	0.7367	0.394	-0.0174	0.5	0.9207	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	Immediate_early_genes	Synaptic (IEG)	6	Up	0.3908	0.2313	0.5905	0.5	0.5536	Inh_MSN_D2	subtype
+subtype::Inh_MSN_D2	CORT_main	PSD95_partners	PSD-95 complex	25	Down	0.8256	0.6449	-0.03877	0.56	0.9415	Inh_MSN_D2	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	GR_targets	CORT read-out	5	Down	0.7123	0.5383	-0.03303	0.6	0.7914	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Clock_output	CORT read-out	10	Down	0.8323	0.8111	-0.1499	0.5	0.8774	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Down	0.5222	0.3803	-0.0841	0.525	0.8299	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Postsynaptic_density	Synaptic	200	Down	0.5847	0.3853	-0.04335	0.53	0.8984	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Dendritic_spine	Synaptic	178	Down	0.9116	0.6646	-0.006821	0.5	0.9768	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Synaptic_transmission	Synaptic	200	Down	0.6468	0.4472	-0.0599	0.52	0.7277	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Synapse_organization	Synaptic	200	Down	0.996	0.5612	-0.01539	0.51	0.996	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	LTP	Synaptic	85	Down	0.9015	0.4846	-0.01022	0.5059	0.9015	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Neuroplasticity	Synaptic	182	Down	0.7383	0.3798	-0.02196	0.511	0.9222	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	AMPA_signaling	Synaptic	24	Up	0.6145	0.6098	0.1259	0.5	0.8517	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	NMDA_signaling	Synaptic	22	Down	0.3106	0.4619	-0.2557	0.6818	0.9241	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	BDNF_signaling	Synaptic	23	Down	0.6805	0.7711	-0.1342	0.5217	0.6905	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	9	Up	0.896	0.5869	0.2136	0.4444	0.896	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	PSD95_partners	PSD-95 complex	26	Down	0.6055	0.8284	-0.1211	0.5769	0.9487	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	GR_targets	CORT read-out	5	Up	0.7528	0.1595	0.05296	0.2	0.9545	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Down	0.9217	0.7037	-0.007036	0.5	0.9217	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Down	0.2483	0.9013	-0.1018	0.685	0.9929	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	200	Down	0.5443	0.7834	-0.02359	0.59	0.9713	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Dendritic_spine	Synaptic	178	Down	0.2596	0.8668	-0.0879	0.6011	0.8765	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Down	0.3016	0.933	-0.09067	0.64	0.9888	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Synapse_organization	Synaptic	200	Down	0.2096	0.984	-0.1	0.695	0.9928	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	LTP	Synaptic	85	Down	0.2269	0.7965	-0.09876	0.5412	0.9595	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Neuroplasticity	Synaptic	182	Down	0.3874	0.7791	-0.0637	0.544	0.9758	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	AMPA_signaling	Synaptic	24	Down	0.8947	0.6531	0.005132	0.4583	0.975	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	NMDA_signaling	Synaptic	22	Down	0.2454	0.6807	-0.227	0.6818	0.9768	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	BDNF_signaling	Synaptic	23	Down	0.5457	0.7623	-0.1144	0.6087	0.9253	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	9	Up	0.927	0.5143	0.1331	0.3333	0.935	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	26	Down	0.2888	0.7674	-0.1596	0.6154	0.9715	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	GR_targets	CORT read-out	5	Up	0.8698	0.22	0.01021	0.2	0.9451	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Clock_output	CORT read-out	10	Down	0.8835	0.5441	-0.006938	0.5	0.9142	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Glutamatergic_synapse	Synaptic	200	Down	0.1495	0.421	-0.09561	0.64	0.9948	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Postsynaptic_density	Synaptic	200	Down	0.3826	0.2557	-0.0303	0.55	0.9668	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Dendritic_spine	Synaptic	178	Down	0.3617	0.5663	-0.04672	0.5337	0.898	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Synaptic_transmission	Synaptic	200	Down	0.2382	0.4606	-0.07585	0.61	0.9695	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Synapse_organization	Synaptic	200	Down	0.2857	0.6943	-0.06548	0.6	0.9964	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	LTP	Synaptic	85	Down	0.3805	0.5653	-0.04084	0.5059	0.9054	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Neuroplasticity	Synaptic	182	Down	0.4464	0.3644	-0.02717	0.5165	0.9525	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	AMPA_signaling	Synaptic	24	Up	0.6836	0.7976	0.06575	0.4167	0.9684	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	NMDA_signaling	Synaptic	22	Down	0.0954	0.1717	-0.2368	0.7273	0.9809	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	BDNF_signaling	Synaptic	23	Down	0.4407	0.352	-0.1129	0.5217	0.8013	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	Immediate_early_genes	Synaptic (IEG)	9	Up	0.6906	0.151	0.2579	0.2222	0.7827	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_Frzb_Hs3st1	CORT_main	PSD95_partners	PSD-95 complex	26	Down	0.182	0.3683	-0.1504	0.6538	0.9415	Exc_Frzb_Hs3st1	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	GR_targets	CORT read-out	3	Down	0.2141	0.8722	-0.6402	1	0.4281	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Clock_output	CORT read-out	5	Down	0.09295	0.709	-0.5635	1	0.5577	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Glutamatergic_synapse	Synaptic	199	Down	0.66	0.6932	-0.07261	0.5578	0.8299	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Postsynaptic_density	Synaptic	195	Up	0.7487	0.7339	0.08754	0.5231	0.8984	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Dendritic_spine	Synaptic	122	Down	0.6354	0.8535	-0.01977	0.5246	0.9768	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Synaptic_transmission	Synaptic	197	Down	0.645	0.776	-0.06311	0.5838	0.7277	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Synapse_organization	Synaptic	194	Down	0.8932	0.8502	0.02329	0.5206	0.9744	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	LTP	Synaptic	64	Down	0.6608	0.6181	-0.03873	0.5625	0.9015	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Neuroplasticity	Synaptic	132	Down	0.809	0.7507	0.01859	0.5455	0.9222	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	AMPA_signaling	Synaptic	15	Down	0.7113	0.5173	-0.07777	0.5333	0.8517	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	NMDA_signaling	Synaptic	18	Down	0.9757	0.8282	0.05988	0.5	0.9757	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	BDNF_signaling	Synaptic	10	Down	0.02731	0.5512	-0.5904	0.8	0.1639	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	3	Down	0.4206	0.9043	-0.4954	0.6667	0.896	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_vs_Control	PSD95_partners	PSD-95 complex	25	Down	0.9487	0.4561	0.0132	0.48	0.9487	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	GR_targets	CORT read-out	3	Down	0.523	0.8118	-0.1424	0.6667	0.9409	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Clock_output	CORT read-out	5	Down	0.8048	0.7828	-0.04107	0.6	0.9217	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	199	Down	0.9507	0.8456	-0.01111	0.5327	0.9929	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	195	Down	0.9091	0.7331	-0.008321	0.5538	0.9713	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Dendritic_spine	Synaptic	122	Up	0.7381	0.9038	0.03297	0.5246	0.8765	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	197	Down	0.9888	0.8713	0.001448	0.5025	0.9888	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Synapse_organization	Synaptic	194	Down	0.8606	0.8826	-0.01558	0.5258	0.9928	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	LTP	Synaptic	64	Up	0.9159	0.8353	0.0007085	0.5156	0.9595	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Neuroplasticity	Synaptic	132	Down	0.9359	0.8018	-0.01189	0.5076	0.9758	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	AMPA_signaling	Synaptic	15	Down	0.542	0.4275	-0.1098	0.6667	0.975	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	NMDA_signaling	Synaptic	18	Down	0.2586	0.9354	-0.2119	0.8889	0.9768	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	BDNF_signaling	Synaptic	10	Down	0.8395	0.9591	-0.0233	0.5	0.9253	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	3	Up	0.5296	1	0.35	0	0.715	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	25	Up	0.935	0.5491	0.01735	0.6	0.9715	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	GR_targets	CORT read-out	3	Down	0.3015	0.923	-0.2157	0.6667	0.6628	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Clock_output	CORT read-out	5	Down	0.2908	0.7914	-0.1629	0.6	0.6108	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Glutamatergic_synapse	Synaptic	199	Down	0.8082	0.8021	-0.02542	0.5226	0.9948	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Postsynaptic_density	Synaptic	195	Up	0.8334	0.6463	0.02045	0.5128	0.9668	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Dendritic_spine	Synaptic	122	Up	0.8158	0.8993	0.02334	0.4918	0.9269	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Synaptic_transmission	Synaptic	197	Down	0.8053	0.7908	-0.02032	0.5685	0.9695	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Synapse_organization	Synaptic	194	Down	0.8552	0.8366	-0.006844	0.5155	0.9964	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	LTP	Synaptic	64	Down	0.8633	0.8296	-0.01943	0.5312	0.9054	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Neuroplasticity	Synaptic	132	Down	0.9081	0.823	-0.005737	0.4848	0.9525	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	AMPA_signaling	Synaptic	15	Down	0.4034	0.2593	-0.1209	0.5333	0.9684	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	NMDA_signaling	Synaptic	18	Down	0.3945	0.8331	-0.1256	0.6667	0.9809	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	BDNF_signaling	Synaptic	10	Down	0.2144	0.67	-0.2134	0.7	0.8013	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	Immediate_early_genes	Synaptic (IEG)	3	Up	0.9626	1	0.1066	0.6667	0.9626	Exc_L6_CT	subtype
+subtype::Exc_L6_CT	CORT_main	PSD95_partners	PSD-95 complex	25	Up	0.9035	0.5328	0.02659	0.52	0.9415	Exc_L6_CT	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	GR_targets	CORT read-out	4	Down	0.08226	0.6252	-0.5685	0.75	0.4215	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Clock_output	CORT read-out	10	Down	0.2419	0.153	-0.1729	0.6	0.5806	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Clock_antiphase	CORT read-out	3	Down	0.654	0.9478	-0.2382	0.6667	0.872	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Down	0.7302	0.8728	-0.0505	0.61	0.8299	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Postsynaptic_density	Synaptic	200	Down	0.8984	0.9158	-0.01096	0.55	0.8984	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Dendritic_spine	Synaptic	169	Down	0.8355	0.8497	-0.01508	0.5148	0.9768	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Synaptic_transmission	Synaptic	200	Down	0.6333	0.839	-0.09076	0.63	0.7277	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Synapse_organization	Synaptic	200	Down	0.8329	0.9326	-0.03098	0.58	0.9744	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	LTP	Synaptic	78	Down	0.7529	0.8403	-0.05371	0.5641	0.9015	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Neuroplasticity	Synaptic	170	Down	0.8018	0.9069	-0.01342	0.5412	0.9222	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	AMPA_signaling	Synaptic	23	Up	0.6422	0.8553	0.1399	0.4348	0.8517	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	NMDA_signaling	Synaptic	22	Down	0.9238	0.6961	0.1012	0.6364	0.9757	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	BDNF_signaling	Synaptic	21	Up	0.616	0.8826	0.0913	0.3333	0.6905	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	9	Up	0.8249	0.8384	0.1715	0.5556	0.896	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	PSD95_partners	PSD-95 complex	27	Down	0.9108	0.7853	0.05344	0.5926	0.9487	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	GR_targets	CORT read-out	4	Up	0.05252	0.5252	0.3371	0.25	0.2232	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Down	0.03435	0.007202	-0.2551	0.8	0.1443	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	3	Down	0.2015	0.9091	-0.3326	0.6667	0.4701	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Up	0.647	0.8751	0.05394	0.425	0.9929	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	200	Up	0.4813	0.8361	0.05128	0.465	0.9713	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Dendritic_spine	Synaptic	169	Up	0.3295	0.7721	0.09628	0.3787	0.8765	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Up	0.652	0.756	0.06012	0.435	0.9888	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Synapse_organization	Synaptic	200	Up	0.7596	0.9009	0.02916	0.455	0.9928	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	LTP	Synaptic	78	Up	0.2514	0.7887	0.149	0.359	0.9595	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Neuroplasticity	Synaptic	170	Up	0.2291	0.7271	0.1321	0.3529	0.9758	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	AMPA_signaling	Synaptic	23	Up	0.9625	0.6293	-0.02539	0.4348	0.975	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	NMDA_signaling	Synaptic	22	Up	0.2061	0.5013	0.1517	0.2727	0.9768	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	BDNF_signaling	Synaptic	21	Down	0.8813	0.9284	-0.02796	0.5714	0.9253	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	9	Up	0.2843	0.729	0.4485	0.2222	0.6843	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	27	Down	0.7237	0.9285	-0.04962	0.5926	0.9715	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	GR_targets	CORT read-out	4	Up	0.6174	0.9589	0.1008	0.25	0.8074	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Clock_output	CORT read-out	10	Down	0.02511	0.03191	-0.1817	0.7	0.1055	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Clock_antiphase	CORT read-out	3	Down	0.1284	0.8077	-0.3114	0.6667	0.4101	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Glutamatergic_synapse	Synaptic	200	Up	0.8738	0.8932	0.01483	0.435	0.9948	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Postsynaptic_density	Synaptic	200	Up	0.4687	0.836	0.04093	0.47	0.9668	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Dendritic_spine	Synaptic	169	Up	0.3256	0.7823	0.07826	0.4497	0.898	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Synaptic_transmission	Synaptic	200	Up	0.919	0.9085	0.01049	0.465	0.9695	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Synapse_organization	Synaptic	200	Up	0.9247	0.9195	0.006569	0.47	0.9964	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	LTP	Synaptic	78	Up	0.3809	0.9633	0.09486	0.359	0.9054	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Neuroplasticity	Synaptic	170	Up	0.309	0.8827	0.09218	0.3647	0.9525	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	AMPA_signaling	Synaptic	23	Up	0.762	0.8827	0.02012	0.4783	0.9684	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	NMDA_signaling	Synaptic	22	Up	0.261	0.632	0.1282	0.3636	0.9809	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	BDNF_signaling	Synaptic	21	Up	0.8331	0.827	0.01423	0.4286	0.9207	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Immediate_early_genes	Synaptic (IEG)	9	Up	0.1206	0.4653	0.4699	0	0.3495	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_Rspo2_Hs3st2	CORT_main	PSD95_partners	PSD-95 complex	27	Down	0.6012	0.7552	-0.03672	0.5926	0.9415	Exc_Rspo2_Hs3st2	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	GR_targets	CORT read-out	4	Up	0.922	0.9718	0.0161	0.5	0.9545	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Down	0.5119	0.6958	-0.2398	0.5	0.8959	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Clock_antiphase	CORT read-out	3	Up	0.5427	1	0.2372	0.3333	0.7597	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	199	Down	0.7414	0.8598	-0.06556	0.5578	0.9929	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	198	Down	0.7442	0.8854	-0.05688	0.5556	0.9713	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Dendritic_spine	Synaptic	151	Up	0.4774	0.8978	0.0954	0.4437	0.8765	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Down	0.6587	0.8191	-0.09025	0.565	0.9888	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Synapse_organization	Synaptic	199	Down	0.6905	0.8994	-0.07934	0.5779	0.9928	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	LTP	Synaptic	78	Up	0.5987	0.8003	0.09806	0.4359	0.9595	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Neuroplasticity	Synaptic	156	Up	0.646	0.7699	0.08713	0.4359	0.9758	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	AMPA_signaling	Synaptic	19	Down	0.961	0.9716	0.01439	0.4737	0.975	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	NMDA_signaling	Synaptic	21	Down	0.4308	0.9745	-0.1322	0.5714	0.9768	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	BDNF_signaling	Synaptic	17	Down	0.2448	0.4602	-0.1749	0.6471	0.9253	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	8	Up	0.1012	0.03859	0.8854	0.125	0.4805	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	26	Up	0.9614	0.9747	0.04093	0.3846	0.9715	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	GR_targets	CORT read-out	4	Down	0.5319	0.6274	-0.2314	0.5	0.7536	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Clock_output	CORT read-out	10	Down	0.6675	0.6939	-0.1385	0.5	0.9142	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Clock_antiphase	CORT read-out	3	Up	0.8888	1	0.06205	0.6667	0.9343	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Glutamatergic_synapse	Synaptic	199	Down	0.9935	0.9419	-0.005048	0.5176	0.9948	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Postsynaptic_density	Synaptic	198	Up	0.995	0.9025	-0.003913	0.5152	0.995	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Dendritic_spine	Synaptic	151	Up	0.449	0.9713	0.07268	0.4437	0.898	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Synaptic_transmission	Synaptic	200	Down	0.9327	0.8735	-0.0145	0.535	0.9695	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Synapse_organization	Synaptic	199	Down	0.9124	0.9464	-0.01667	0.5226	0.9964	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	LTP	Synaptic	78	Up	0.4022	0.9361	0.1171	0.3846	0.9054	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Neuroplasticity	Synaptic	156	Up	0.3924	0.9425	0.1205	0.3974	0.9525	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	AMPA_signaling	Synaptic	19	Up	0.9285	0.8712	0.03149	0.5263	0.9684	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	NMDA_signaling	Synaptic	21	Up	0.8689	0.9674	0.01529	0.4286	0.9809	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	BDNF_signaling	Synaptic	17	Down	0.2799	0.4207	-0.1219	0.5294	0.8013	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	Immediate_early_genes	Synaptic (IEG)	8	Up	0.1504	0.1894	0.5899	0.125	0.3653	Exc_L4/5_IT	subtype
+subtype::Exc_L4/5_IT	CORT_main	PSD95_partners	PSD-95 complex	26	Up	0.747	0.9469	0.07178	0.3846	0.9415	Exc_L4/5_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	GR_targets	CORT read-out	3	Up	0.9103	1	0.182	0.3333	0.9103	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Clock_output	CORT read-out	10	Down	0.3072	0.2038	-0.2153	0.4	0.6145	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Glutamatergic_synapse	Synaptic	200	Down	0.3208	0.5886	-0.2296	0.695	0.8299	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Postsynaptic_density	Synaptic	199	Down	0.3058	0.6321	-0.189	0.6734	0.8984	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Dendritic_spine	Synaptic	148	Down	0.2749	0.6869	-0.1471	0.6149	0.8365	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Synaptic_transmission	Synaptic	200	Down	0.2822	0.5213	-0.2611	0.695	0.7277	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Synapse_organization	Synaptic	200	Down	0.3747	0.6356	-0.188	0.615	0.9744	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	LTP	Synaptic	76	Down	0.1602	0.5676	-0.3129	0.6842	0.9015	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Neuroplasticity	Synaptic	156	Down	0.1024	0.5421	-0.2936	0.6923	0.9222	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	AMPA_signaling	Synaptic	21	Down	0.7804	0.7952	-0.07513	0.5714	0.8517	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	NMDA_signaling	Synaptic	23	Down	0.2704	0.4394	-0.2084	0.7391	0.9241	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	BDNF_signaling	Synaptic	17	Down	0.4136	0.4762	-0.294	0.5882	0.6905	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	7	Down	0.8929	0.3248	0.1233	0.5714	0.896	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_vs_Control	PSD95_partners	PSD-95 complex	27	Down	0.3178	0.8198	-0.1827	0.8148	0.9487	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	GR_targets	CORT read-out	3	Up	0.4184	1	0.3681	0	0.8892	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Up	0.5926	0.562	0.08409	0.4	0.9217	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Up	0.9706	0.8332	0.009111	0.515	0.9929	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	199	Up	0.8609	0.7261	0.03648	0.5276	0.9713	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Dendritic_spine	Synaptic	148	Up	0.6811	0.7802	0.04345	0.4459	0.8765	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	200	Down	0.8967	0.7095	-0.01615	0.495	0.9888	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Synapse_organization	Synaptic	200	Up	0.9808	0.8222	0.007032	0.515	0.9928	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	LTP	Synaptic	76	Up	0.8639	0.7731	0.02937	0.4605	0.9595	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Neuroplasticity	Synaptic	156	Up	0.7784	0.8157	0.0347	0.4487	0.9758	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	AMPA_signaling	Synaptic	21	Up	0.8593	0.443	0.05638	0.5238	0.975	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	NMDA_signaling	Synaptic	23	Up	0.9553	0.6503	0.05457	0.6087	0.9768	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	BDNF_signaling	Synaptic	17	Down	0.8526	0.7238	-0.02121	0.6471	0.9253	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	7	Up	0.09708	0.2776	0.8061	0	0.4805	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	27	Down	0.6869	0.7561	-0.0413	0.6667	0.9715	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	GR_targets	CORT read-out	3	Up	0.3119	1	0.3756	0.3333	0.6628	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Clock_output	CORT read-out	10	Up	0.9108	0.4588	0.05469	0.5	0.9142	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Glutamatergic_synapse	Synaptic	200	Down	0.5552	0.6905	-0.07013	0.62	0.9948	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Postsynaptic_density	Synaptic	199	Down	0.6603	0.5723	-0.02992	0.598	0.9668	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Dendritic_spine	Synaptic	148	Down	0.8427	0.5997	-0.006566	0.5405	0.9269	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Synaptic_transmission	Synaptic	200	Down	0.4535	0.5595	-0.09065	0.635	0.9695	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Synapse_organization	Synaptic	200	Down	0.5854	0.7259	-0.05689	0.58	0.9964	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	LTP	Synaptic	76	Down	0.5211	0.638	-0.06581	0.6184	0.9054	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Neuroplasticity	Synaptic	156	Down	0.5297	0.6752	-0.05063	0.5577	0.9525	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	AMPA_signaling	Synaptic	21	Up	0.9507	0.6286	0.01777	0.5238	0.9684	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	NMDA_signaling	Synaptic	23	Down	0.5057	0.526	-0.03715	0.6087	0.9809	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	BDNF_signaling	Synaptic	17	Down	0.5498	0.4204	-0.1116	0.5294	0.8881	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	Immediate_early_genes	Synaptic (IEG)	7	Up	0.1234	0.1839	0.6511	0.4286	0.3495	Exc_L2/3_IT	subtype
+subtype::Exc_L2/3_IT	CORT_main	PSD95_partners	PSD-95 complex	27	Down	0.3074	0.7053	-0.1025	0.7037	0.9415	Exc_L2/3_IT	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	GR_targets	CORT read-out	5	Down	0.6088	0.8537	-0.1542	0.8	0.9409	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Clock_output	CORT read-out	10	Up	0.2013	0.7056	0.1891	0.2	0.5283	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	200	Down	0.7801	0.9161	-0.0428	0.54	0.9929	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	198	Down	0.934	0.8925	-0.004592	0.5404	0.9713	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Dendritic_spine	Synaptic	153	Down	0.7599	0.9554	-0.04946	0.5556	0.8765	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	198	Down	0.8969	0.9244	-0.007073	0.5505	0.9888	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Synapse_organization	Synaptic	196	Down	0.9173	0.9837	-0.01932	0.5153	0.9928	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	LTP	Synaptic	69	Down	0.6528	0.9915	-0.09724	0.6667	0.9595	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Neuroplasticity	Synaptic	151	Down	0.8534	0.9772	-0.02191	0.5695	0.9758	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	AMPA_signaling	Synaptic	21	Down	0.8322	0.5735	-0.06291	0.4762	0.975	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	NMDA_signaling	Synaptic	22	Up	0.9431	0.9055	0.02655	0.5455	0.9768	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	BDNF_signaling	Synaptic	20	Down	0.6359	0.9799	-0.08532	0.5	0.9253	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	6	Down	0.5468	0.743	0.05425	0.5	0.715	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	25	Up	0.8833	0.9213	-0.0137	0.44	0.9715	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	GR_targets	CORT read-out	5	Down	0.09656	0.2538	-0.4419	0.6	0.3283	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Clock_output	CORT read-out	10	Up	0.2119	0.8367	0.115	0.3	0.4945	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Glutamatergic_synapse	Synaptic	200	Down	0.5201	0.2159	-0.05557	0.515	0.9948	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Postsynaptic_density	Synaptic	198	Down	0.6249	0.2714	-0.02187	0.5404	0.9668	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Dendritic_spine	Synaptic	153	Down	0.3282	0.2566	-0.08713	0.6144	0.898	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Synaptic_transmission	Synaptic	198	Down	0.5978	0.3368	-0.03788	0.5354	0.9695	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Synapse_organization	Synaptic	196	Down	0.6576	0.4428	-0.04051	0.5102	0.9964	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	LTP	Synaptic	69	Down	0.2892	0.6598	-0.1697	0.6957	0.9054	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Neuroplasticity	Synaptic	151	Down	0.4905	0.4174	-0.07251	0.6026	0.9525	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	AMPA_signaling	Synaptic	21	Up	0.825	0.2779	0.03746	0.3333	0.9684	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	NMDA_signaling	Synaptic	22	Down	0.6242	0.152	-0.04038	0.4545	0.9809	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	BDNF_signaling	Synaptic	20	Down	0.3527	0.2763	-0.09556	0.5	0.8013	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	Immediate_early_genes	Synaptic (IEG)	6	Down	0.05871	0.2071	-0.09529	0.5	0.3495	Inh_MSN_D1	subtype
+subtype::Inh_MSN_D1	CORT_main	PSD95_partners	PSD-95 complex	25	Up	0.8965	0.1076	0.003355	0.44	0.9415	Inh_MSN_D1	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Clock_output	CORT read-out	4	Down	0.6723	1	-0.1696	0.5	0.9217	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	196	Down	0.8243	0.8337	-0.0276	0.5306	0.9929	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	193	Down	0.9389	0.9652	-0.0007301	0.5233	0.9713	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Dendritic_spine	Synaptic	113	Up	0.8713	0.9018	0.01435	0.5398	0.8765	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	194	Up	0.958	0.8509	0.01627	0.5052	0.9888	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Synapse_organization	Synaptic	186	Up	0.9447	0.8563	0.02399	0.5	0.9928	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	LTP	Synaptic	58	Up	0.899	0.8629	0.04678	0.5172	0.9595	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	Neuroplasticity	Synaptic	123	Up	0.7381	0.848	0.05537	0.4878	0.9758	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	AMPA_signaling	Synaptic	17	Up	0.6638	0.657	0.08224	0.5294	0.975	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	NMDA_signaling	Synaptic	17	Down	0.7738	0.6157	-0.05492	0.5294	0.9768	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	BDNF_signaling	Synaptic	10	Up	0.3643	0.5603	0.2585	0.4	0.9253	Inh_Sst	subtype
+subtype::Inh_Sst	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	22	Down	0.7589	0.8112	-0.04077	0.6364	0.9715	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Clock_output	CORT read-out	4	Down	0.9142	0.9591	-0.0109	0.5	0.9142	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Glutamatergic_synapse	Synaptic	196	Up	0.7931	0.8281	0.03816	0.4439	0.9948	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Postsynaptic_density	Synaptic	193	Up	0.7096	0.932	0.03923	0.4611	0.9668	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Dendritic_spine	Synaptic	113	Up	0.3525	0.8446	0.1035	0.3894	0.898	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Synaptic_transmission	Synaptic	194	Up	0.6043	0.7406	0.0627	0.4381	0.9695	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Synapse_organization	Synaptic	186	Up	0.4898	0.8702	0.08559	0.457	0.9964	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	LTP	Synaptic	58	Up	0.8936	0.8102	0.0425	0.4483	0.9054	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	Neuroplasticity	Synaptic	123	Up	0.519	0.7263	0.07194	0.4065	0.9525	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	AMPA_signaling	Synaptic	17	Up	0.4735	0.4754	0.1132	0.4118	0.9684	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	NMDA_signaling	Synaptic	17	Up	0.9809	0.4937	-0.01722	0.3529	0.9809	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	BDNF_signaling	Synaptic	10	Up	0.409	0.7892	0.1637	0.4	0.8013	Inh_Sst	subtype
+subtype::Inh_Sst	CORT_main	PSD95_partners	PSD-95 complex	22	Up	0.8943	0.8673	0.04668	0.5	0.9415	Inh_Sst	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Clock_output	CORT read-out	3	Up	0.1767	0.5126	1.221	0.3333	0.5806	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Glutamatergic_synapse	Synaptic	189	Down	0.8315	0.6911	-0.03245	0.5503	0.8315	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Postsynaptic_density	Synaptic	157	Up	0.4351	0.7714	0.07622	0.465	0.8984	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Dendritic_spine	Synaptic	77	Up	0.46	0.6747	0.09131	0.4545	0.9768	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Synaptic_transmission	Synaptic	180	Down	0.3455	0.7213	-0.1679	0.5944	0.7277	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Synapse_organization	Synaptic	163	Down	0.6344	0.7356	-0.08866	0.5583	0.9744	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	LTP	Synaptic	37	Down	0.1929	0.5213	-0.3542	0.7027	0.9015	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Neuroplasticity	Synaptic	82	Down	0.5107	0.8104	-0.09545	0.5366	0.9222	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	AMPA_signaling	Synaptic	14	Up	0.542	0.5512	0.05807	0.2857	0.8517	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	NMDA_signaling	Synaptic	16	Down	0.898	0.3468	-0.0521	0.5	0.9757	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	BDNF_signaling	Synaptic	4	Down	0.3391	0.7072	-0.6756	0.75	0.6905	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	PSD95_partners	PSD-95 complex	19	Down	0.9061	0.9391	-0.09413	0.5263	0.9487	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Clock_output	CORT read-out	3	Up	0.3671	0.866	0.5569	0.3333	0.7709	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	189	Up	0.6977	0.8002	0.04911	0.4444	0.9929	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	157	Up	0.8426	0.6597	0.02062	0.5032	0.9713	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Dendritic_spine	Synaptic	77	Up	0.5823	0.5917	0.06503	0.4545	0.8765	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	180	Up	0.8079	0.6755	0.04283	0.4889	0.9888	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Synapse_organization	Synaptic	163	Up	0.5429	0.7651	0.08323	0.4294	0.9928	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	LTP	Synaptic	37	Down	0.7551	0.2401	-0.01342	0.5946	0.9595	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Neuroplasticity	Synaptic	82	Down	0.8817	0.637	0.0279	0.5366	0.9758	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	AMPA_signaling	Synaptic	14	Up	0.975	0.7714	0.05989	0.5	0.975	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	NMDA_signaling	Synaptic	16	Down	0.7119	0.4984	-0.1285	0.4375	0.9768	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	BDNF_signaling	Synaptic	4	Down	0.8657	0.968	-0.08098	0.75	0.9253	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	19	Down	0.7528	0.7224	-0.1224	0.5263	0.9715	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Clock_output	CORT read-out	3	Up	0.1221	0.3326	0.7833	0.3333	0.3341	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Glutamatergic_synapse	Synaptic	189	Up	0.7868	0.5619	0.0325	0.5238	0.9948	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Postsynaptic_density	Synaptic	157	Up	0.5632	0.4705	0.03996	0.5159	0.9668	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Dendritic_spine	Synaptic	77	Up	0.3421	0.585	0.07896	0.4416	0.898	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Synaptic_transmission	Synaptic	180	Down	0.7839	0.6373	-0.01329	0.5944	0.9695	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Synapse_organization	Synaptic	163	Up	0.7876	0.7092	0.03698	0.5153	0.9964	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	LTP	Synaptic	37	Down	0.44	0.3821	-0.09677	0.6757	0.9054	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Neuroplasticity	Synaptic	82	Down	0.6071	0.6108	-0.01676	0.6098	0.9525	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	AMPA_signaling	Synaptic	14	Up	0.4905	0.4427	0.1179	0.4286	0.9684	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	NMDA_signaling	Synaptic	16	Down	0.7131	0.8025	-0.08774	0.625	0.9809	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	BDNF_signaling	Synaptic	4	Down	0.436	0.7714	-0.2731	0.75	0.8013	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_Abi3bp_Igfn1	CORT_main	PSD95_partners	PSD-95 complex	19	Down	0.786	0.7262	-0.0909	0.5263	0.9415	Exc_Abi3bp_Igfn1	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Clock_output	CORT read-out	4	Down	0.6892	0.7314	-0.207	0.5	0.8774	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Glutamatergic_synapse	Synaptic	166	Down	0.4076	0.8686	-0.1807	0.6084	0.8299	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Postsynaptic_density	Synaptic	130	Down	0.4299	0.8655	-0.07415	0.5538	0.8984	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Dendritic_spine	Synaptic	64	Down	0.2249	0.8895	-0.25	0.6562	0.8365	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Synaptic_transmission	Synaptic	153	Down	0.539	0.866	-0.1231	0.5817	0.7277	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Synapse_organization	Synaptic	138	Down	0.7567	0.7337	-0.053	0.5652	0.9744	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	LTP	Synaptic	29	Down	0.8707	0.8654	-0.05587	0.4828	0.9015	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Neuroplasticity	Synaptic	68	Up	0.8453	0.9594	0.0603	0.4706	0.9222	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	AMPA_signaling	Synaptic	12	Down	0.7807	0.8054	-0.1185	0.5833	0.8517	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	NMDA_signaling	Synaptic	13	Down	0.385	0.4107	-0.3194	0.6923	0.9241	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	BDNF_signaling	Synaptic	5	Up	0.02531	0.1899	1.076	0.2	0.1639	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	Immediate_early_genes	Synaptic (IEG)	3	Up	0.6164	0.9645	0.3755	0.3333	0.896	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_vs_Control	PSD95_partners	PSD-95 complex	16	Down	0.3972	0.7269	-0.2143	0.625	0.9487	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Clock_output	CORT read-out	4	Down	0.907	1	-0.04437	0.5	0.9217	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	166	Up	0.4723	0.8393	0.09982	0.4096	0.9929	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	130	Up	0.1286	0.6633	0.1308	0.4077	0.9713	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Dendritic_spine	Synaptic	64	Up	0.2301	0.811	0.1554	0.3438	0.8765	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	153	Up	0.5478	0.8553	0.08492	0.4183	0.9888	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Synapse_organization	Synaptic	138	Up	0.5363	0.7622	0.07797	0.4275	0.9928	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	LTP	Synaptic	29	Up	0.3793	0.863	0.2036	0.3793	0.9595	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Neuroplasticity	Synaptic	68	Up	0.4412	0.8547	0.1243	0.3824	0.9758	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	AMPA_signaling	Synaptic	12	Up	0.5763	0.7102	0.09773	0.3333	0.975	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	NMDA_signaling	Synaptic	13	Up	0.9418	0.8348	0.003123	0.3846	0.9768	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	BDNF_signaling	Synaptic	5	Up	0.1887	0.7898	0.3263	0	0.9253	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	3	Up	0.3627	0.8883	0.5386	0	0.6843	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	16	Up	0.9228	0.5965	-0.008973	0.3125	0.9715	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Clock_output	CORT read-out	4	Down	0.8498	0.9876	-0.03926	0.75	0.9142	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Glutamatergic_synapse	Synaptic	166	Up	0.8081	0.8413	0.02719	0.506	0.9948	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Postsynaptic_density	Synaptic	130	Up	0.3185	0.4742	0.08309	0.4538	0.9668	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Dendritic_spine	Synaptic	64	Up	0.7598	0.6298	0.02675	0.4688	0.9269	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Synaptic_transmission	Synaptic	153	Up	0.8321	0.7161	0.02342	0.5163	0.9695	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Synapse_organization	Synaptic	138	Up	0.6278	0.6138	0.04895	0.4855	0.9964	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	LTP	Synaptic	29	Up	0.4686	0.4955	0.1194	0.3793	0.9054	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Neuroplasticity	Synaptic	68	Up	0.4325	0.5851	0.09518	0.4118	0.9525	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	AMPA_signaling	Synaptic	12	Up	0.6591	0.3914	0.04853	0.3333	0.9684	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	NMDA_signaling	Synaptic	13	Down	0.671	0.5776	-0.07926	0.5385	0.9809	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	BDNF_signaling	Synaptic	5	Up	0.0484	0.4452	0.5145	0	0.3727	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	Immediate_early_genes	Synaptic (IEG)	3	Up	0.3134	0.7965	0.4174	0	0.5536	Exc_CLA_Car3	subtype
+subtype::Exc_CLA_Car3	CORT_main	PSD95_partners	PSD-95 complex	16	Down	0.8874	0.6677	-0.03427	0.4375	0.9415	Exc_CLA_Car3	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Clock_output	CORT read-out	3	Down	0.1846	0.5274	-0.9044	1	0.5283	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	179	Down	0.865	0.9955	-0.02363	0.5084	0.9929	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	149	Down	0.6761	0.9962	-0.05175	0.5369	0.9713	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Dendritic_spine	Synaptic	83	Up	0.6464	0.8445	0.07451	0.4337	0.8765	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	166	Down	0.914	0.9816	-0.01522	0.5301	0.9888	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Synapse_organization	Synaptic	148	Down	0.8898	0.9973	-0.009539	0.527	0.9928	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	LTP	Synaptic	38	Up	0.6677	0.9219	0.1387	0.4474	0.9595	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Neuroplasticity	Synaptic	80	Up	0.6236	0.9791	0.1153	0.45	0.9758	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	AMPA_signaling	Synaptic	11	Down	0.4851	0.6648	-0.2484	0.6364	0.975	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	NMDA_signaling	Synaptic	14	Down	0.3978	0.4877	-0.1656	0.5	0.9768	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	BDNF_signaling	Synaptic	6	Up	0.4324	0.7673	0.2809	0.3333	0.9253	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	3	Down	0.4428	0.9126	-0.4305	0.6667	0.6843	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	17	Up	0.6119	0.7352	0.06192	0.4118	0.9715	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Clock_output	CORT read-out	3	Down	0.5738	0.9621	-0.3285	1	0.9142	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Glutamatergic_synapse	Synaptic	179	Up	0.9947	0.6558	0.009461	0.4972	0.9948	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Postsynaptic_density	Synaptic	149	Down	0.9641	0.5418	0.01507	0.4832	0.995	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Dendritic_spine	Synaptic	83	Up	0.8939	0.4649	0.003482	0.4458	0.9364	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Synaptic_transmission	Synaptic	166	Up	0.9539	0.81	0.02687	0.4759	0.9695	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Synapse_organization	Synaptic	148	Up	0.9964	0.6701	0.01576	0.4865	0.9964	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	LTP	Synaptic	38	Up	0.7764	0.8471	0.1093	0.4737	0.9054	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Neuroplasticity	Synaptic	80	Up	0.8663	0.8399	0.05144	0.45	0.9525	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	AMPA_signaling	Synaptic	11	Up	0.8545	0.4534	0.01525	0.3636	0.9684	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	NMDA_signaling	Synaptic	14	Up	0.6803	0.5019	0.06345	0.4286	0.9809	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	BDNF_signaling	Synaptic	6	Up	0.9987	0.9309	0.05839	0.5	0.9987	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	Immediate_early_genes	Synaptic (IEG)	3	Down	0.579	0.9454	-0.2885	0.6667	0.7031	Inh_ITC_CeA	subtype
+subtype::Inh_ITC_CeA	CORT_main	PSD95_partners	PSD-95 complex	17	Up	0.1403	0.5542	0.2577	0.2941	0.9415	Inh_ITC_CeA	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Clock_output	CORT read-out	6	Up	0.1868	0.5154	0.3152	0.5	0.5283	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Glutamatergic_synapse	Synaptic	195	Up	0.8246	0.9428	0.04006	0.4718	0.9929	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Postsynaptic_density	Synaptic	186	Up	0.5828	0.9616	0.05672	0.4624	0.9713	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Dendritic_spine	Synaptic	104	Up	0.46	0.9376	0.09597	0.4135	0.8765	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Synaptic_transmission	Synaptic	192	Up	0.8785	0.9901	0.02403	0.4635	0.9888	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Synapse_organization	Synaptic	188	Up	0.9195	0.964	0.01283	0.5	0.9928	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	LTP	Synaptic	54	Up	0.9738	0.7175	-0.003084	0.5	0.9738	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Neuroplasticity	Synaptic	115	Up	0.9473	0.9494	0.001175	0.487	0.9758	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	AMPA_signaling	Synaptic	14	Down	0.3992	0.69	-0.1295	0.6429	0.975	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	NMDA_signaling	Synaptic	15	Up	0.8011	0.8083	0.0467	0.4	0.9768	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	BDNF_signaling	Synaptic	7	Up	0.3067	0.7281	0.2104	0.2857	0.9253	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Immediate_early_genes	Synaptic (IEG)	3	Up	0.345	0.2666	0.4754	0.6667	0.6843	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORTKet_vs_Ket	PSD95_partners	PSD-95 complex	21	Down	0.9715	0.998	-0.01557	0.4286	0.9715	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Clock_output	CORT read-out	6	Up	0.1273	0.803	0.2802	0	0.3341	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Glutamatergic_synapse	Synaptic	195	Up	0.6854	0.8345	0.05073	0.4462	0.9948	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Postsynaptic_density	Synaptic	186	Up	0.4143	0.9868	0.06324	0.4624	0.9668	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Dendritic_spine	Synaptic	104	Up	0.4247	0.9801	0.08608	0.4231	0.898	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Synaptic_transmission	Synaptic	192	Up	0.7948	0.9918	0.02968	0.4583	0.9695	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Synapse_organization	Synaptic	188	Up	0.9928	0.901	0.006251	0.5266	0.9964	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	LTP	Synaptic	54	Up	0.8923	0.6765	0.01228	0.463	0.9054	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Neuroplasticity	Synaptic	115	Up	0.847	0.9475	0.02285	0.4783	0.9525	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	AMPA_signaling	Synaptic	14	Down	0.6685	0.9174	-0.06709	0.7143	0.9684	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	NMDA_signaling	Synaptic	15	Up	0.5463	0.4943	0.1027	0.4	0.9809	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	BDNF_signaling	Synaptic	7	Up	0.1014	0.4546	0.2897	0.2857	0.5325	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	Immediate_early_genes	Synaptic (IEG)	3	Up	0.07758	0.4906	0.4945	0.6667	0.3495	Exc_L5_PT	subtype
+subtype::Exc_L5_PT	CORT_main	PSD95_partners	PSD-95 complex	21	Up	0.8135	0.999	0.03501	0.4286	0.9415	Exc_L5_PT	subtype

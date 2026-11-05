@@ -1,0 +1,61 @@
+subtype	method	term	direction	p	fdr	NES	n_genes	leading_edge
+Exc_L6_CT	camera	neurotransmitter receptor internalization	Down	0.00956	0.881		31	
+Exc_L6_CT	camera	postsynaptic neurotransmitter receptor internalization	Down	0.01	0.881		30	
+Exc_L6_CT	camera	postsynaptic endocytosis	Down	0.01	0.881		30	
+Exc_L6_CT	camera	regulation of calcium ion transmembrane transporter activity	Down	0.0109	0.881		18	
+Exc_L6_CT	camera	regulation of postsynaptic membrane neurotransmitter receptor levels	Down	0.0138	0.881		79	
+Exc_L6_CT	camera	regulation of endocytosis	Down	0.0154	0.881		111	
+Exc_L6_CT	camera	regulation of protein modification by small protein conjugation or removal	Down	0.016	0.881		58	
+Exc_L6_CT	camera	receptor internalization	Down	0.0161	0.881		63	
+Exc_L6_CT	camera	regulation of phagocytosis	Down	0.018	0.881		20	
+Exc_L6_CT	camera	positive regulation of post-translational protein modification	Down	0.0183	0.881		27	
+Exc_L2/3_IT	camera	calcium ion-regulated exocytosis of neurotransmitter	Down	0.0196	0.978		15	
+Exc_L2/3_IT	camera	cerebellar cortex morphogenesis	Down	0.0224	0.978		26	
+Exc_L2/3_IT	camera	regulation of calcium ion-dependent exocytosis	Down	0.0284	0.978		27	
+Exc_L2/3_IT	camera	organelle localization by membrane tethering	Down	0.0337	0.978		43	
+Exc_L2/3_IT	camera	tissue homeostasis	Down	0.0368	0.978		64	
+Exc_L2/3_IT	camera	anatomical structure homeostasis	Down	0.0368	0.978		64	
+Exc_L2/3_IT	camera	hindbrain morphogenesis	Down	0.039	0.978		30	
+Exc_L2/3_IT	camera	cerebellum morphogenesis	Down	0.039	0.978		30	
+Exc_L2/3_IT	camera	astrocyte differentiation	Down	0.0399	0.978		26	
+Exc_L2/3_IT	camera	regulatory ncRNA processing	Down	0.045	0.978		23	
+Exc_CLA_Car3	camera	regulation of dendrite development	Down	0.0319	0.991		29	
+Exc_CLA_Car3	camera	skeletal muscle organ development	Down	0.0416	0.991		19	
+Exc_CLA_Car3	camera	skeletal muscle tissue development	Down	0.0445	0.991		18	
+Exc_CLA_Car3	camera	regulation of mitotic cell cycle phase transition	Up	0.0472	0.991		24	
+Exc_CLA_Car3	camera	regulation of cell cycle phase transition	Up	0.0475	0.991		28	
+Exc_CLA_Car3	camera	negative regulation of cell cycle	Up	0.0523	0.991		17	
+Exc_CLA_Car3	camera	dendritic spine morphogenesis	Down	0.0568	0.991		26	
+Exc_CLA_Car3	camera	regulation of dendrite morphogenesis	Down	0.0595	0.991		24	
+Exc_CLA_Car3	camera	sister chromatid segregation	Up	0.0597	0.991		15	
+Exc_CLA_Car3	camera	muscle system process	Down	0.0605	0.991		40	
+Exc_L2/3_IT	fgsea	learning or memory	Down	5.3e-06	0.00723	-1.86	161	Sorcs3,Egr1,Cck,Tuba1a,Mecp2,Prkar1b,Tbr1,Snap25,Pde8b,Pja2,Mef2c,Cnr1,Pak6,Cpeb3,Neurod2,Rps6kb1,Gabrb3,Camk2n1,Ttbk1,A
+Exc_L2/3_IT	fgsea	memory	Down	1e-05	0.00723	-2.02	79	Sorcs3,Egr1,Cck,Tuba1a,Mecp2,Snap25,Pja2,Cnr1,Pak6,Cpeb3,Rps6kb1,Gabrb3,Camk2n1,App,Pten,Camk4,Mapt,Map1a,Brinp1,Scn2a,S
+Exc_L2/3_IT	fgsea	regulation of synaptic plasticity	Down	1.23e-05	0.00723	-1.87	156	Sorcs3,Nrgn,Rab3a,Egr1,Cfl1,Unc13b,Mecp2,Prkar1b,Snap25,Syp,Mef2c,Map1b,Atp2b2,Cpeb3,Neurod2,Syn1,Stxbp1,App,Stau2,Snap4
+Exc_L2/3_IT	fgsea	cognition	Down	1.32e-05	0.00723	-1.81	176	Sorcs3,Egr1,Cck,Tuba1a,Mecp2,Prkar1b,Tbr1,Snap25,Pde8b,Pja2,Mef2c,Cnr1,Pak6,Cpeb3,Neurod2,Rps6kb1,Gabrb3,Camk2n1,Ttbk1,A
+Exc_L2/3_IT	fgsea	translation at presynapse	Up	1.75e-05	0.00769	2.12	44	Rpl38,Rps16,Rps26,Rpl37,Rpl22,Rpl35,Rpl6,Rpl28,Rpl37a,Rpl13,Rpl17,Rpl23a,Rpl12,Rpl32,Rpl10,Rpl36a
+Exc_L2/3_IT	fgsea	translation at synapse	Up	3.2e-05	0.00883	2.13	45	Rpl38,Rps16,Rps26,Rpl37,Rpl22,Rpl35,Rpl6,Rpl28,Rpl37a,Rpl13,Rpl17,Rpl23a,Rpl12,Rpl32,Rpl10,Rpl36a
+Exc_L2/3_IT	fgsea	translation at postsynapse	Up	3.2e-05	0.00883	2.13	45	Rpl38,Rps16,Rps26,Rpl37,Rpl22,Rpl35,Rpl6,Rpl28,Rpl37a,Rpl13,Rpl17,Rpl23a,Rpl12,Rpl32,Rpl10,Rpl36a
+Exc_L2/3_IT	fgsea	synaptic vesicle cycle	Down	3.22e-05	0.00883	-1.8	152	Rab3a,Ppp3cb,Syt1,Unc13b,Atp6v0e2,Prkar1b,Snap25,Syp,Arhgdia,Actg1,Kcnh1,Rims3,Syn1,Stxbp1,Actb,Snap47,Pten,Atp6v1h,Atp6
+Exc_L2/3_IT	fgsea	neuron cellular homeostasis	Down	4.28e-05	0.0104	-2.08	45	Atp6v0e2,Kcnh1,Atp2b2,Cnr1,App,Atp6v1h,Atp6ap2,Map1a,Atp6v1e1,Slc24a2,Cacnb4,Atp6v1a,Atp6v0d1,Atp6v1g2,Cx3cl1,Nell2,Atp2
+Exc_L2/3_IT	fgsea	cerebellum development	Down	5.94e-05	0.0129	-1.97	64	Ogdh,Cdk5r2,Faim2,Tuba1a,Mecp2,Psap,Hnrnpd,Atp2b2,Slc25a46,Neurod2,Gabrb3,Cntnap2,Cend1,Fktn,Nrxn1,Mtpn,Rpgrip1l,Map2k1,
+Exc_L6_CT	fgsea	regulation of cellular ketone metabolic process	Down	5.54e-06	0.00729	-2.31	20	Sirt2,Kcnma1,Snca,Lpgat1,Pdk1,Scap,Mapk9,Egr1,Prkag2,Nfe2l1,Prkce,Ncor2
+Exc_L6_CT	fgsea	regulation of endocytosis	Down	8.9e-06	0.00729	-1.96	111	Sirt2,Ighm,Caly,Syt7,Snca,Aak1,Ophn1,Lrp1,Amph,Mkln1,Sirpa,Tspan7,Stx1b,Actg1,Tub,Dnm1,Ap2a1,Hap1,Fmr1,Picalm,Cd2ap,Scam
+Exc_L6_CT	fgsea	vesicle-mediated transport in synapse	Down	2.18e-05	0.0119	-1.75	166	Sirt2,Nlgn3,Snap25,Sv2b,Calm3,Caly,Vamp2,Arhgdia,Pls3,Syt7,Snca,Aak1,Ophn1,Ppfia2,Lrp1,Amph,Nlgn2,Syt1,Mkln1,Tspan7,Stx1
+Exc_L6_CT	fgsea	response to type II interferon	Down	5.17e-05	0.017	-2.12	24	Calm3,Snca,Gapdh,Sirpa,Actg1,Jak1,Calm1,Cd47,Cdc37,Stxbp1,Calm2,Rps6kb1,Rab12,Ptpn2,Syncrip
+Exc_L6_CT	fgsea	cellular ketone metabolic process	Down	5.21e-05	0.017	-2.11	27	Sirt2,Kcnma1,Snca,Lpgat1,Pdk1,Scap,Mapk9,Egr1,Aldoa,Prkag2,Nfe2l1,Tpi1,Prkce,Ncor2
+Exc_L6_CT	fgsea	regulation of postsynaptic membrane neurotransmitter receptor levels	Down	8.17e-05	0.0223	-1.85	79	Sirt2,Hsp90aa1,Nptx1,Hras,Caly,Epb41l1,Vamp2,Frrs1l,Nptxr,Ywhae,Ophn1,Inpp4a,Olfm2,Lrp1,Tspan7,Stx1b,Ap2a1,Hap1,Ap2a2,Ne
+Exc_L6_CT	fgsea	postsynaptic neurotransmitter receptor internalization	Down	0.00012	0.0246	-2.06	30	Sirt2,Caly,Ophn1,Lrp1,Tspan7,Ap2a1,Hap1,Ap2a2,Nedd4l,Nedd4,Ap2m1,Hpca,Rabep1,Ap2b1,Ncdn,Synj1
+Exc_L6_CT	fgsea	postsynaptic endocytosis	Down	0.00012	0.0246	-2.06	30	Sirt2,Caly,Ophn1,Lrp1,Tspan7,Ap2a1,Hap1,Ap2a2,Nedd4l,Nedd4,Ap2m1,Hpca,Rabep1,Ap2b1,Ncdn,Synj1
+Exc_L6_CT	fgsea	muscle system process	Down	0.000192	0.0319	-1.77	95	Hdac4,Hsp90aa1,Ehd3,Kcnma1,Calm3,Pak1,Apbb2,Slc25a4,Rbm10,Kcnd3,Dock4,Atp1b1,Homer1,Adora1,Tmem38a,Aldoa,Atp1a3,Atp2b1,C
+Exc_L6_CT	fgsea	neurotransmitter receptor internalization	Down	0.000195	0.0319	-2.02	31	Sirt2,Caly,Ophn1,Lrp1,Tspan7,Ap2a1,Hap1,Ap2a2,Nedd4l,Nedd4,Ap2m1,Hpca,Rabep1,Ap2b1,Ncdn,Synj1
+Exc_CLA_Car3	fgsea	cytoplasmic translation	Up	2.35e-05	0.0144	2.11	55	Rps15a,Eef2,Rpl14,Rplp1,Rpl37,Rpl12,Rpl18a,Rps29,Rpl9,Rpl19,Rps7,Rps3a1,Rps21,Rpl28,Rpl23,Rps15,Rpl41,Rpl35a,Rps16,Rpl30
+Exc_CLA_Car3	fgsea	ribonucleoprotein complex biogenesis	Up	0.000219	0.0673	1.99	41	Prpf4b,Rps15a,Ran,Esf1,Rpl14,Hsp90ab1,Rps7,Rps3a1,Rps21,Rps15,Celf4,Rpl35a,Rps16,Rps12,Srpk1,Sfswap,Luc7l3,Celf1,Sf3b1,R
+Exc_CLA_Car3	fgsea	translation at synapse	Up	0.000571	0.0877	1.99	32	Rps15a,Eef2,Rpl14,Rpl37,Rpl12,Rpl9,Rpl28,Rpl23,Rpl35a,Rps16,Rps12,Rpl17,Rpl26,Rpl10a,Rpl38,Rps10,Rpl37a,Rps14,Rpl8
+Exc_CLA_Car3	fgsea	translation at postsynapse	Up	0.000571	0.0877	1.99	32	Rps15a,Eef2,Rpl14,Rpl37,Rpl12,Rpl9,Rpl28,Rpl23,Rpl35a,Rps16,Rps12,Rpl17,Rpl26,Rpl10a,Rpl38,Rps10,Rpl37a,Rps14,Rpl8
+Exc_CLA_Car3	fgsea	translation at presynapse	Up	0.00166	0.204	1.91	31	Rps15a,Rpl14,Rpl37,Rpl12,Rpl9,Rpl28,Rpl23,Rpl35a,Rps16,Rps12,Rpl17,Rpl26,Rpl10a,Rpl38,Rps10,Rpl37a,Rps14,Rpl8
+Exc_CLA_Car3	fgsea	nuclear export	Up	0.00332	0.293	1.83	18	Prpf4b,Ran,Ahcyl1,Pabpn1,Rps15,Cpsf6,Setd2,Pkd1,Tpr
+Exc_CLA_Car3	fgsea	ribosome biogenesis	Up	0.00334	0.293	1.9	25	Rps15a,Ran,Esf1,Rpl14,Rps7,Rps3a1,Rps21,Rps15,Rpl35a,Rps16,Rps12
+Exc_CLA_Car3	fgsea	skeletal muscle organ development	Down	0.00537	0.334	-1.79	19	Foxp1,Dmd,Ppp3ca,Ddx5,Ddx17,Lncpint,Rbfox1,Hlf,Mef2c
+Exc_CLA_Car3	fgsea	skeletal muscle tissue development	Down	0.00538	0.334	-1.81	18	Foxp1,Dmd,Ppp3ca,Ddx5,Ddx17,Lncpint,Rbfox1,Hlf,Mef2c
+Exc_CLA_Car3	fgsea	dendrite morphogenesis	Down	0.00734	0.334	-1.63	50	Ptprd,Rock2,Pafah1b1,Ppp3ca,Hecw1,Cacna1a,Camk2b,Arhgap33,Kidins220,Marcks,Kalrn,Ppp1r9a,Gsk3b,Shank1,Cdc42,Cux1,Phactr1

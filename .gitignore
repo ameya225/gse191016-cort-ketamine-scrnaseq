@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+env/Rlib/
+env/*.tar.gz
+logs/
+# large regenerable intermediates
+*.rds
+env/*.tar.gz
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory

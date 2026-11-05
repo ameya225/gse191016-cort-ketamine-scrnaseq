@@ -1,0 +1,8 @@
+subtype	n_core_tested	PDS	mean_logFC_cort	n_core_down	n_core_down_p05	n_core_up_p05	PCP_rescue_frac	mean_logFC_ket	genes_down_p05	genes_rescued	PCP_module_delta_std	PCP_module_P	PCP_module_ket_delta_std	PCP_module_ket_P	group_mean_Control	group_mean_CORT	group_mean_CORT_Ket	group_mean_Ket	cell_rho_PCP_vs_synaptic	SDS	rho_PCPdelta_vs_SDS_across_subtypes	rho_P
+Exc_L2/3_IT	7	1.025	-0.09316	3	1	0	0.5714	0.118	Celsr2	Celsr2,Prickle2,Fzd3,Dvl3	-0.1984	0.4853	0.07825	0.7589	-0.04941	-0.09099	-0.07459	-0.06317	0.171	0.7281	0.1071	0.8192
+Exc_Frzb_Hs3st1	9	0.8966	0.488	1	0	1	0.5556	-0.1695	""	Celsr2,Prickle2,Fzd3,Dvl1,Dvl3	0.7465	0.03591	-0.4398	0.1255	-0.1111	0.05728	-0.04193	-0.05172	-0.2681	0.5587	0.1071	0.8192
+Exc_L6_CT	4	0.7875	0.548	0	0	0	0.75	-0.4662	""	Celsr2,Fzd3,Dvl1	0.5085	0.09922	-0.6607	0.03226	-0.03596	0.07636	-0.06957	-0.03766	-0.1596	0.4022	0.1071	0.8192
+Exc_Rspo2_Hs3st2	8	0.7786	0.3523	4	0	0	0.625	-0.3025	""	Celsr2,Prickle1,Dvl1,Dvl2,Dvl3	0.2515	0.234	-0.372	0.07573	-0.07527	-0.01539	-0.104	-0.06919	0.2085	0.4007	0.1071	0.8192
+Inh_MSN_D2	6	0.5272	-0.3399	4	0	0	0.6667	0.3133	""	Celsr2,Celsr3,Prickle2,Fzd3	-0.2693	0.1537	0.1863	0.2623	-0.07401	-0.1317	-0.09178	-0.1226	-0.173	0.4674	0.1071	0.8192
+Exc_Cpne7_Miat	8	0.5035	-0.05675	4	0	0	0.5	0.2107	""	Celsr2,Dvl1,Dvl2,Dvl3	0.06001	0.549	0.08479	0.3638	-0.08498	-0.07151	-0.05249	-0.0828	0.0793	0.124	0.1071	0.8192
+Exc_Abi3bp_Igfn1	4	0.3703	0.1059	2	0	0	0.5	-0.04943	""	Celsr2,Prickle2	-0.2528	0.1425	0.01906	0.8938	-0.02682	-0.09883	-0.0934	-0.001404	-0.05251	0.3119	0.1071	0.8192

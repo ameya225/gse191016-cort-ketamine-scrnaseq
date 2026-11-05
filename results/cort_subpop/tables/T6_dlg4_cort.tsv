@@ -1,0 +1,67 @@
+key	contrast	gene	logFC	AveExpr	t	P.Value	adj.P.Val	label	level	se	lo	hi	reason	synaptic_mean_logFC	n_modules_down	psd95_partners_logFC	psd95_partners_p
+class::Excitatory_neurons	CORT_vs_Control	Dlg4	0.2355	8.385	0.6271	0.5362	0.9997	[class] Excitatory_neurons	class	0.3755	-0.5005	0.9715	tested	-0.07478	10	-0.01633	0.8278
+class::Excitatory_neurons	CORTKet_vs_Ket	Dlg4	-0.002279	8.385	-0.0104	0.9918	1	[class] Excitatory_neurons	class	0.2192	-0.4319	0.4273	tested	0.02744	3	-0.1218	0.363
+class::Excitatory_neurons	CORT_main	Dlg4	-0.02419	8.385	-0.138	0.8913	0.9947	[class] Excitatory_neurons	class	0.1753	-0.3678	0.3194	tested	0.002918	6	-0.07925	0.3442
+class::Endothelial	CORT_vs_Control	Dlg4	-0.5465	5.277	-0.8516	0.4013	0.9997	[class] Endothelial	class	0.6417	-1.804	0.7113	tested	-0.1636	9	-0.3171	0.5332
+class::Endothelial	CORTKet_vs_Ket	Dlg4	0.1525	5.277	0.4451	0.6595	0.9991	[class] Endothelial	class	0.3427	-0.5191	0.8241	tested	0.0386	2	0.008299	0.7999
+class::Endothelial	CORT_main	Dlg4	-0.1029	5.277	-0.363	0.72	0.9659	[class] Endothelial	class	0.2835	-0.6585	0.4527	tested	-0.03457	9	-0.0876	0.8022
+class::Astrocytes	CORTKet_vs_Ket	Dlg4	0.0577	7.026	0.2097	0.8347	0.9894	[class] Astrocytes	class	0.2751	-0.4815	0.5969	tested	0.09633	0	0.1685	0.4963
+class::Astrocytes	CORT_main	Dlg4	-0.08324	7.026	-0.37	0.7132	0.9716	[class] Astrocytes	class	0.2249	-0.5241	0.3576	tested	-0.01343	8	0.01621	0.9415
+class::Microglia	CORTKet_vs_Ket	Dlg4	-0.09855	6.362	-0.3274	0.7448	0.9999	[class] Microglia	class	0.301	-0.6885	0.4914	tested	-0.05006	9	-0.07357	0.8425
+class::Microglia	CORT_main	Dlg4	-0.05155	6.362	-0.2182	0.8283	0.9925	[class] Microglia	class	0.2363	-0.5146	0.4115	tested	-0.1112	9	-0.1114	0.5853
+class::Inhibitory_neurons	CORT_vs_Control	Dlg4	0.4117	8.476	0.8589	0.3962	0.9889	[class] Inhibitory_neurons	class	0.4793	-0.5278	1.351	tested	-0.06123	10	-0.1366	0.3824
+class::Inhibitory_neurons	CORTKet_vs_Ket	Dlg4	0.3879	8.476	1.085	0.2854	0.9998	[class] Inhibitory_neurons	class	0.3575	-0.3128	1.089	tested	0.046	0	-0.01954	0.8698
+class::Inhibitory_neurons	CORT_main	Dlg4	0.2359	8.476	0.8694	0.3908	0.9986	[class] Inhibitory_neurons	class	0.2713	-0.2959	0.7676	tested	0.0008436	6	-0.0885	0.4009
+class::Oligodendrocytes	CORT_vs_Control	Dlg4	1.065	5.003	1.006	0.3186	0.9106	[class] Oligodendrocytes	class	1.058	-1.009	3.139	tested	-0.01463	7	-0.1283	0.8574
+class::Oligodendrocytes	CORTKet_vs_Ket	Dlg4	0.3883	5.003	0.7846	0.436	0.9169	[class] Oligodendrocytes	class	0.4949	-0.5817	1.358	tested	0.05417	2	-0.09104	0.9091
+class::Oligodendrocytes	CORT_main	Dlg4	0.5966	5.003	1.315	0.1947	0.73	[class] Oligodendrocytes	class	0.4536	-0.2924	1.486	tested	0.01392	4	-0.1081	0.7672
+class::Pericytes	CORTKet_vs_Ket	Dlg4	-0.09327	6.144	-0.1522	0.879	0.9986	[class] Pericytes	class	0.6129	-1.294	1.108	tested	-0.06142	8	-0.07904	0.7514
+class::Pericytes	CORT_main	Dlg4	-0.1472	6.144	-0.2717	0.7863	0.9825	[class] Pericytes	class	0.5417	-1.209	0.9145	tested	-0.09156	10	-0.01896	0.8424
+class::OPCs	CORTKet_vs_Ket	Dlg4	-0.3835	7.622	-0.6728	0.5011	0.9556	[class] OPCs	class	0.5699	-1.5	0.7336	tested	0.0674	0	0.1376	0.3841
+class::OPCs	CORT_main	Dlg4	0.03783	7.622	0.08332	0.9336	0.9943	[class] OPCs	class	0.454	-0.8521	0.9277	tested	0.05327	1	0.1977	0.1986
+subtype::Exc_Cpne7_Miat	CORT_vs_Control	Dlg4	0.1327	8.8	0.2146	0.8305	0.9929	Exc_Cpne7_Miat	subtype	0.6182	-1.079	1.344	tested	0.1321	1	0.2239	0.3189
+subtype::Exc_Cpne7_Miat	CORTKet_vs_Ket	Dlg4	0.1597	8.8	0.3995	0.6904	0.997	Exc_Cpne7_Miat	subtype	0.3997	-0.6237	0.9431	tested	-0.05249	10	-0.1639	0.3836
+subtype::Exc_Cpne7_Miat	CORT_main	Dlg4	0.1373	8.8	0.4252	0.6727	0.9981	Exc_Cpne7_Miat	subtype	0.3229	-0.4956	0.7702	tested	0.01763	1	-0.03961	0.922
+subtype::Inh_MSN_D2	CORT_vs_Control	Dlg4	0.3	8.96	0.5633	0.5743	0.9874	Inh_MSN_D2	subtype	0.5325	-0.7438	1.344	tested	-0.09887	9	-0.2386	0.3188
+subtype::Inh_MSN_D2	CORTKet_vs_Ket	Dlg4	-0.1037	8.96	-0.2564	0.7981	0.9979	Inh_MSN_D2	subtype	0.4045	-0.8966	0.6892	tested	0.06321	2	0.08086	0.6127
+subtype::Inh_MSN_D2	CORT_main	Dlg4	-0.1015	8.96	-0.3342	0.7392	0.9934	Inh_MSN_D2	subtype	0.3036	-0.6966	0.4937	tested	0.008233	5	-0.03877	0.8256
+subtype::Exc_Frzb_Hs3st1	CORT_vs_Control	Dlg4	-0.3086	8.302	-0.6545	0.5146	0.9934	Exc_Frzb_Hs3st1	subtype	0.4715	-1.233	0.6155	tested	-0.05056	9	-0.1211	0.6055
+subtype::Exc_Frzb_Hs3st1	CORTKet_vs_Ket	Dlg4	-0.03469	8.302	-0.09923	0.9212	0.9957	Exc_Frzb_Hs3st1	subtype	0.3496	-0.72	0.6506	tested	-0.09027	10	-0.1596	0.2888
+subtype::Exc_Frzb_Hs3st1	CORT_main	Dlg4	-0.164	8.302	-0.6131	0.5423	0.9475	Exc_Frzb_Hs3st1	subtype	0.2676	-0.6885	0.3604	tested	-0.0666	9	-0.1504	0.182
+subtype::Exc_L6_CT	CORT_vs_Control	Dlg4	0.1474	8.796	0.2315	0.8177	0.9962	Exc_L6_CT	subtype	0.6366	-1.1	1.395	tested	-0.06731	9	0.0132	0.9487
+subtype::Exc_L6_CT	CORTKet_vs_Ket	Dlg4	-0.3071	8.796	-0.8589	0.394	0.9993	Exc_L6_CT	subtype	0.3576	-1.008	0.3937	tested	-0.03567	8	0.01735	0.935
+subtype::Exc_L6_CT	CORT_main	Dlg4	-0.2039	8.796	-0.6736	0.5039	0.9963	Exc_L6_CT	subtype	0.3028	-0.7974	0.3895	tested	-0.04938	8	0.02659	0.9035
+subtype::Exc_Rspo2_Hs3st2	CORT_vs_Control	Dlg4	0.6497	8.455	1.217	0.2244	0.9997	Exc_Rspo2_Hs3st2	subtype	0.5338	-0.3964	1.696	tested	0.0067	8	0.05344	0.9108
+subtype::Exc_Rspo2_Hs3st2	CORTKet_vs_Ket	Dlg4	0.1457	8.455	0.4331	0.6653	0.9989	Exc_Rspo2_Hs3st2	subtype	0.3365	-0.5139	0.8053	tested	0.06702	1	-0.04962	0.7237
+subtype::Exc_Rspo2_Hs3st2	CORT_main	Dlg4	0.2328	8.455	0.8921	0.3752	0.9989	Exc_Rspo2_Hs3st2	subtype	0.261	-0.2787	0.7444	tested	0.05006	0	-0.03672	0.6012
+subtype::Exc_L4/5_IT	CORTKet_vs_Ket	Dlg4	0.03445	8.244	0.07431	0.9408	0.9947	Exc_L4/5_IT	subtype	0.4636	-0.8742	0.9431	tested	-0.03041	7	0.04093	0.9614
+subtype::Exc_L4/5_IT	CORT_main	Dlg4	0.1288	8.244	0.3383	0.7355	0.9999	Exc_L4/5_IT	subtype	0.3807	-0.6174	0.875	tested	0.01951	4	0.07178	0.747
+subtype::Exc_L2/3_IT	CORT_vs_Control	Dlg4	0.6844	8.868	1.202	0.2308	0.9906	Exc_L2/3_IT	subtype	0.5694	-0.4317	1.801	tested	-0.2199	10	-0.1827	0.3178
+subtype::Exc_L2/3_IT	CORTKet_vs_Ket	Dlg4	-0.06209	8.868	-0.1774	0.8594	0.9945	Exc_L2/3_IT	subtype	0.35	-0.748	0.6239	tested	0.02337	2	-0.0413	0.6869
+subtype::Exc_L2/3_IT	CORT_main	Dlg4	0.1272	8.868	0.4482	0.6551	0.9808	Exc_L2/3_IT	subtype	0.2838	-0.429	0.6834	tested	-0.05016	9	-0.1025	0.3074
+subtype::Inh_MSN_D1	CORTKet_vs_Ket	Dlg4	-0.1581	8.982	-0.3416	0.7326	0.9994	Inh_MSN_D1	subtype	0.4629	-1.065	0.7491	tested	-0.03641	9	-0.0137	0.8833
+subtype::Inh_MSN_D1	CORT_main	Dlg4	0.2675	8.982	0.7164	0.4737	0.9089	Inh_MSN_D1	subtype	0.3735	-0.4644	0.9995	tested	-0.05836	9	0.003355	0.8965
+subtype::Inh_Sst	CORTKet_vs_Ket	Dlg4	-0.1128	8.107	-0.2325	0.8161	0.9951	Inh_Sst	subtype	0.4851	-1.064	0.838	tested	0.04142	3	-0.04077	0.7589
+subtype::Inh_Sst	CORT_main	Dlg4	-0.1103	8.107	-0.2724	0.7855	0.9988	Inh_Sst	subtype	0.4049	-0.904	0.6833	tested	0.07032	0	0.04668	0.8943
+subtype::Exc_Abi3bp_Igfn1	CORT_vs_Control	Dlg4	-0.6623	8.908	-0.7703	0.4411	0.9902	Exc_Abi3bp_Igfn1	subtype	0.8598	-2.348	1.023	tested	-0.1241	7	-0.09413	0.9061
+subtype::Exc_Abi3bp_Igfn1	CORTKet_vs_Ket	Dlg4	-1.12	8.908	-1.883	0.05968	0.9837	Exc_Abi3bp_Igfn1	subtype	0.5949	-2.286	0.04554	tested	0.01257	4	-0.1224	0.7528
+subtype::Exc_Abi3bp_Igfn1	CORT_main	Dlg4	-1.072	8.908	-2.182	0.0292	0.953	Exc_Abi3bp_Igfn1	subtype	0.4912	-2.034	-0.109	tested	-0.01814	5	-0.0909	0.786
+subtype::Exc_CLA_Car3	CORT_vs_Control	Dlg4	-0.375	9.563	-0.5512	0.5834	0.9992	Exc_CLA_Car3	subtype	0.6803	-1.708	0.9584	tested	-0.003876	8	-0.2143	0.3972
+subtype::Exc_CLA_Car3	CORTKet_vs_Ket	Dlg4	-0.6136	9.563	-1.12	0.267	0.9923	Exc_CLA_Car3	subtype	0.548	-1.688	0.4605	tested	0.1304	0	-0.008973	0.9228
+subtype::Exc_CLA_Car3	CORT_main	Dlg4	-0.4563	9.563	-1.149	0.2525	0.9758	Exc_CLA_Car3	subtype	0.3972	-1.235	0.3223	tested	0.09078	1	-0.03427	0.8874
+subtype::Inh_ITC_CeA	CORTKet_vs_Ket	Dlg4	0.5069	9.159	0.7637	0.4451	0.996	Inh_ITC_CeA	subtype	0.6637	-0.794	1.808	tested	0.009526	6	0.06192	0.6119
+subtype::Inh_ITC_CeA	CORT_main	Dlg4	0.5284	9.159	0.9225	0.3563	0.9204	Inh_ITC_CeA	subtype	0.5728	-0.5943	1.651	tested	0.03685	1	0.2577	0.1403
+subtype::Exc_L5_PT	CORTKet_vs_Ket	Dlg4	-0.1072	9.344	-0.2424	0.8085	0.9975	Exc_L5_PT	subtype	0.4422	-0.9739	0.7595	tested	0.03553	1	-0.01557	0.9715
+subtype::Exc_L5_PT	CORT_main	Dlg4	-0.1322	9.344	-0.396	0.6921	0.9884	Exc_L5_PT	subtype	0.3339	-0.7866	0.5222	tested	0.05965	1	0.03501	0.8135
+class::Astrocytes	CORT_vs_Control							[class] Astrocytes	class				contrast not estimable				
+class::Microglia	CORT_vs_Control							[class] Microglia	class				contrast not estimable				
+class::OPCs	CORT_vs_Control							[class] OPCs	class				contrast not estimable				
+class::Pericytes	CORT_vs_Control							[class] Pericytes	class				contrast not estimable				
+class::SMC	CORT_main							[class] SMC	class				Dlg4 below expression filter	-0.09593	5		
+class::SMC	CORT_vs_Control							[class] SMC	class				contrast not estimable				
+class::SMC	CORTKet_vs_Ket							[class] SMC	class				Dlg4 below expression filter	-0.09593	5		
+subtype::Exc_L4/5_IT	CORT_vs_Control							Exc_L4/5_IT	subtype				contrast not estimable				
+subtype::Exc_L5_PT	CORT_vs_Control							Exc_L5_PT	subtype				contrast not estimable				
+subtype::Inh_ITC_CeA	CORT_vs_Control							Inh_ITC_CeA	subtype				contrast not estimable				
+subtype::Inh_MSN_D1	CORT_vs_Control							Inh_MSN_D1	subtype				contrast not estimable				
+subtype::Inh_Sst	CORT_vs_Control							Inh_Sst	subtype				contrast not estimable				

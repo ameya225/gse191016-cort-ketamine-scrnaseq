@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='540.00pt' height='432.00pt' viewBox='0 0 540.00 432.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA='>
+    <rect x='0.00' y='0.00' width='540.00' height='432.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<rect x='0.00' y='0.00' width='540.00' height='432.00' style='stroke-width: 0.87; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMzQuNjd8NDQzLjI0fDMxLjA1fDQwNS40OQ=='>
+    <rect x='34.67' y='31.05' width='408.57' height='374.45' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMzQuNjd8NDQzLjI0fDMxLjA1fDQwNS40OQ==)'>
+<rect x='34.67' y='31.05' width='408.57' height='374.45' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<line x1='34.67' y1='388.47' x2='443.24' y2='388.47' style='stroke-width: 0.64; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<line x1='53.24' y1='405.49' x2='53.24' y2='31.05' style='stroke-width: 0.64; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<circle cx='246.95' cy='48.07' r='7.46' style='stroke-width: 0.43; fill: #000004;' />
+<circle cx='403.91' cy='297.42' r='8.75' style='stroke-width: 0.43; fill: #0C0413;' />
+<circle cx='322.32' cy='265.47' r='8.09' style='stroke-width: 0.43; fill: #501474;' />
+<circle cx='278.35' cy='327.02' r='5.48' style='stroke-width: 0.43; fill: #77217C;' />
+<circle cx='203.46' cy='154.96' r='2.35' style='stroke-width: 0.43; fill: #912B80;' />
+<circle cx='246.23' cy='243.57' r='7.40' style='stroke-width: 0.43; fill: #CC416E;' />
+<circle cx='112.96' cy='366.04' r='5.23' style='stroke-width: 0.43; fill: #FCFDBF;' />
+<polygon points='424.67,111.64 428.65,118.54 420.69,118.54 ' style='stroke-width: 0.58; fill: #240F3D;' />
+<line x1='253.45' y1='42.23' x2='247.74' y2='47.35' style='stroke-width: 1.07;' />
+<line x1='409.81' y1='290.96' x2='404.63' y2='296.63' style='stroke-width: 1.07;' />
+<line x1='316.20' y1='272.00' x2='321.59' y2='266.25' style='stroke-width: 1.07;' />
+<line x1='272.23' y1='333.54' x2='277.62' y2='327.79' style='stroke-width: 1.07;' />
+<line x1='209.53' y1='148.49' x2='204.19' y2='154.18' style='stroke-width: 1.07;' />
+<line x1='252.31' y1='237.08' x2='246.96' y2='242.79' style='stroke-width: 1.07;' />
+<line x1='106.88' y1='372.52' x2='112.23' y2='366.82' style='stroke-width: 1.07;' />
+<text x='275.17' y='43.55' text-anchor='middle' style='font-size: 7.40px; font-weight: bold; font-family: "Arial";' textLength='39.84px' lengthAdjust='spacingAndGlyphs'>Exc_L6_CT</text>
+<text x='414.65' y='289.16' text-anchor='middle' style='font-size: 7.40px; font-weight: bold; font-family: "Arial";' textLength='42.70px' lengthAdjust='spacingAndGlyphs'>Exc_L2/3_IT</text>
+<text x='389.86' y='118.91' text-anchor='middle' style='font-size: 7.40px; font-weight: bold; font-family: "Arial";' textLength='53.00px' lengthAdjust='spacingAndGlyphs'>Exc_CLA_Car3</text>
+<text x='310.38' y='279.09' text-anchor='middle' style='font-size: 7.40px; font-family: "Arial";' textLength='58.36px' lengthAdjust='spacingAndGlyphs'>Exc_Frzb_Hs3st1</text>
+<text x='266.36' y='340.63' text-anchor='middle' style='font-size: 7.40px; font-family: "Arial";' textLength='44.36px' lengthAdjust='spacingAndGlyphs'>Inh_MSN_D2</text>
+<text x='215.37' y='146.69' text-anchor='middle' style='font-size: 7.40px; font-family: "Arial";' textLength='59.97px' lengthAdjust='spacingAndGlyphs'>Exc_Abi3bp_Igfn1</text>
+<text x='258.12' y='235.28' text-anchor='middle' style='font-size: 7.40px; font-family: "Arial";' textLength='64.94px' lengthAdjust='spacingAndGlyphs'>Exc_Rspo2_Hs3st2</text>
+<text x='101.06' y='379.62' text-anchor='middle' style='font-size: 7.40px; font-family: "Arial";' textLength='56.28px' lengthAdjust='spacingAndGlyphs'>Exc_Cpne7_Miat</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHw0MzIuMDA=)'>
+<polyline points='34.67,405.49 34.67,31.05 ' style='stroke-width: 0.87; stroke-linecap: square;' />
+<text x='30.63' y='391.34' text-anchor='end' style='font-size: 8.00px; font-family: "Arial";' textLength='15.58px' lengthAdjust='spacingAndGlyphs'>0.00</text>
+<text x='30.63' y='301.84' text-anchor='end' style='font-size: 8.00px; font-family: "Arial";' textLength='15.58px' lengthAdjust='spacingAndGlyphs'>0.03</text>
+<text x='30.63' y='212.33' text-anchor='end' style='font-size: 8.00px; font-family: "Arial";' textLength='15.58px' lengthAdjust='spacingAndGlyphs'>0.06</text>
+<text x='30.63' y='122.83' text-anchor='end' style='font-size: 8.00px; font-family: "Arial";' textLength='15.58px' lengthAdjust='spacingAndGlyphs'>0.09</text>
+<polyline points='32.43,388.47 34.67,388.47 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='32.43,298.97 34.67,298.97 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='32.43,209.47 34.67,209.47 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='32.43,119.97 34.67,119.97 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='34.67,405.49 443.24,405.49 ' style='stroke-width: 0.87; stroke-linecap: square;' />
+<polyline points='53.24,407.74 53.24,405.49 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='149.56,407.74 149.56,405.49 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='245.89,407.74 245.89,405.49 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='342.21,407.74 342.21,405.49 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<polyline points='438.54,407.74 438.54,405.49 ' style='stroke-width: 0.87; stroke-linecap: butt;' />
+<text x='53.24' y='415.26' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='149.56' y='415.26' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>0.2</text>
+<text x='245.89' y='415.26' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>0.4</text>
+<text x='342.21' y='415.26' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>0.6</text>
+<text x='438.54' y='415.26' text-anchor='middle' style='font-size: 8.00px; font-family: "Arial";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>0.8</text>
+<text x='238.95' y='425.63' text-anchor='middle' style='font-size: 9.00px; font-family: "Arial";' textLength='271.44px' lengthAdjust='spacingAndGlyphs'>Synaptic Dysfunction Score (CORT lowers synaptic programmes -&gt;)</text>
+<text transform='translate(10.93,218.27) rotate(-90)' text-anchor='middle' style='font-size: 9.00px; font-family: "Arial";' textLength='214.50px' lengthAdjust='spacingAndGlyphs'>Ketamine Rescue Score (observed - permutation null)</text>
+<rect x='452.21' y='123.75' width='71.47' height='81.11' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<text x='456.69' y='135.62' style='font-size: 9.00px; font-family: "Arial";' textLength='43.00px' lengthAdjust='spacingAndGlyphs'>Composite</text>
+<text x='456.69' y='145.34' style='font-size: 9.00px; font-family: "Arial";' textLength='62.50px' lengthAdjust='spacingAndGlyphs'>MDD-relevance</text>
+<image width='9.92' height='49.61' x='456.69' y='150.77' preserveAspectRatio='none' xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAEsCAYAAAACUNnVAAAA00lEQVQ4jZ2UyRLDIAxDn9T+/y/TAzGLgbTpJSNZiyEzCfAutl7YvAhkbMVDjUq6VEmXUFH1BWJQjWFjoVE8VdHV1TLE5CmL5tha8EwtnveGz9BeBAuVwKqCLpotgF19syUnYtZpL921pL3nRU+WpyuMpbtZSpT59GU+WmlnLkssW3QrDAVfq9KpRvq1NGcpq3m76HCPigSWoxSDZWGaQFMrzUib2dyXkdbZMXbcdu/7RdXjbP8o45dRqTx9wZ0qzJn+kf2z5Ri7FSRccvNJaKgE+gB2iiMOxgvN+AAAAABJRU5ErkJggg=='/>
+<polyline points='464.63,192.56 466.61,192.56 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='464.63,183.53 466.61,183.53 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='464.63,174.50 466.61,174.50 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='464.63,165.47 466.61,165.47 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='464.63,156.44 466.61,156.44 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='458.67,192.56 456.69,192.56 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='458.67,183.53 456.69,183.53 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='458.67,174.50 456.69,174.50 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='458.67,165.47 456.69,165.47 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<polyline points='458.67,156.44 456.69,156.44 ' style='stroke-width: 0.38; stroke: #FFFFFF; stroke-linecap: butt;' />
+<text x='471.09' y='195.13' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.2</text>
+<text x='471.09' y='186.10' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.3</text>
+<text x='471.09' y='177.07' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.4</text>
+<text x='471.09' y='168.04' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='471.09' y='159.01' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.6</text>
+<rect x='452.21' y='213.83' width='83.31' height='98.96' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<text x='456.69' y='225.70' style='font-size: 9.00px; font-family: "Arial";' textLength='74.34px' lengthAdjust='spacingAndGlyphs'>PCP dysregulation</text>
+<text x='456.69' y='235.42' style='font-size: 9.00px; font-family: "Arial";' textLength='38.19px' lengthAdjust='spacingAndGlyphs'>(mean |t|)</text>
+<rect x='456.69' y='240.84' width='22.35' height='9.92' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<circle cx='467.86' cy='245.80' r='3.71' style='stroke-width: 0.43;' />
+<rect x='456.69' y='250.76' width='22.35' height='15.74' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<circle cx='467.86' cy='258.64' r='6.14' style='stroke-width: 0.43;' />
+<rect x='456.69' y='266.51' width='22.35' height='19.45' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<circle cx='467.86' cy='276.23' r='7.53' style='stroke-width: 0.43;' />
+<rect x='456.69' y='285.96' width='22.35' height='22.35' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<circle cx='467.86' cy='297.13' r='8.63' style='stroke-width: 0.43;' />
+<text x='483.52' y='248.38' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.4</text>
+<text x='483.52' y='261.21' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.6</text>
+<text x='483.52' y='278.80' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>0.8</text>
+<text x='483.52' y='299.70' style='font-size: 7.20px; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='34.67' y='24.68' style='font-size: 9.00px; font-family: "Arial";' textLength='400.69px' lengthAdjust='spacingAndGlyphs'>Bold = top 3 composite; triangle = PCP score not assessable (no PCP gene passed expression filter)</text>
+<text x='34.67' y='11.65' style='font-size: 10.00px; font-weight: bold; font-family: "Arial";' textLength='157.27px' lengthAdjust='spacingAndGlyphs'>Integrated neuronal prioritisation</text>
+</g>
+</g>
+</svg>

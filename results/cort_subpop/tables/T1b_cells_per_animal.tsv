@@ -1,0 +1,219 @@
+group	mouse_id	n	key	label
+CORT	9969	132	class::Excitatory_neurons	[class] Excitatory_neurons
+CORT	9970	319	class::Excitatory_neurons	[class] Excitatory_neurons
+CORT_Ket	9967	96	class::Excitatory_neurons	[class] Excitatory_neurons
+CORT_Ket	9968	241	class::Excitatory_neurons	[class] Excitatory_neurons
+CORT_Ket	9971	606	class::Excitatory_neurons	[class] Excitatory_neurons
+Control	9901	229	class::Excitatory_neurons	[class] Excitatory_neurons
+Control	9947	123	class::Excitatory_neurons	[class] Excitatory_neurons
+Ket	9946	385	class::Excitatory_neurons	[class] Excitatory_neurons
+Ket	9949	182	class::Excitatory_neurons	[class] Excitatory_neurons
+Ket	9986	266	class::Excitatory_neurons	[class] Excitatory_neurons
+CORT	9969	381	class::Endothelial	[class] Endothelial
+CORT	9970	247	class::Endothelial	[class] Endothelial
+CORT_Ket	9967	275	class::Endothelial	[class] Endothelial
+CORT_Ket	9968	351	class::Endothelial	[class] Endothelial
+CORT_Ket	9971	226	class::Endothelial	[class] Endothelial
+Control	9901	159	class::Endothelial	[class] Endothelial
+Control	9947	14	class::Endothelial	[class] Endothelial
+Ket	9946	276	class::Endothelial	[class] Endothelial
+Ket	9949	212	class::Endothelial	[class] Endothelial
+Ket	9986	238	class::Endothelial	[class] Endothelial
+CORT	9969	270	class::Astrocytes	[class] Astrocytes
+CORT	9970	137	class::Astrocytes	[class] Astrocytes
+CORT_Ket	9967	187	class::Astrocytes	[class] Astrocytes
+CORT_Ket	9968	267	class::Astrocytes	[class] Astrocytes
+CORT_Ket	9971	165	class::Astrocytes	[class] Astrocytes
+Control	9901	130	class::Astrocytes	[class] Astrocytes
+Control	9947	2	class::Astrocytes	[class] Astrocytes
+Ket	9946	161	class::Astrocytes	[class] Astrocytes
+Ket	9949	226	class::Astrocytes	[class] Astrocytes
+Ket	9986	192	class::Astrocytes	[class] Astrocytes
+CORT	9969	249	class::Microglia	[class] Microglia
+CORT	9970	185	class::Microglia	[class] Microglia
+CORT_Ket	9967	149	class::Microglia	[class] Microglia
+CORT_Ket	9968	275	class::Microglia	[class] Microglia
+CORT_Ket	9971	183	class::Microglia	[class] Microglia
+Control	9901	167	class::Microglia	[class] Microglia
+Ket	9946	141	class::Microglia	[class] Microglia
+Ket	9949	183	class::Microglia	[class] Microglia
+Ket	9986	144	class::Microglia	[class] Microglia
+CORT	9969	47	class::Inhibitory_neurons	[class] Inhibitory_neurons
+CORT	9970	81	class::Inhibitory_neurons	[class] Inhibitory_neurons
+CORT_Ket	9967	66	class::Inhibitory_neurons	[class] Inhibitory_neurons
+CORT_Ket	9968	82	class::Inhibitory_neurons	[class] Inhibitory_neurons
+CORT_Ket	9971	170	class::Inhibitory_neurons	[class] Inhibitory_neurons
+Control	9901	45	class::Inhibitory_neurons	[class] Inhibitory_neurons
+Control	9947	93	class::Inhibitory_neurons	[class] Inhibitory_neurons
+Ket	9946	156	class::Inhibitory_neurons	[class] Inhibitory_neurons
+Ket	9949	88	class::Inhibitory_neurons	[class] Inhibitory_neurons
+Ket	9986	24	class::Inhibitory_neurons	[class] Inhibitory_neurons
+CORT	9969	162	class::Oligodendrocytes	[class] Oligodendrocytes
+CORT	9970	81	class::Oligodendrocytes	[class] Oligodendrocytes
+CORT_Ket	9967	45	class::Oligodendrocytes	[class] Oligodendrocytes
+CORT_Ket	9968	138	class::Oligodendrocytes	[class] Oligodendrocytes
+CORT_Ket	9971	85	class::Oligodendrocytes	[class] Oligodendrocytes
+Control	9901	35	class::Oligodendrocytes	[class] Oligodendrocytes
+Control	9947	36	class::Oligodendrocytes	[class] Oligodendrocytes
+Ket	9946	71	class::Oligodendrocytes	[class] Oligodendrocytes
+Ket	9949	71	class::Oligodendrocytes	[class] Oligodendrocytes
+Ket	9986	59	class::Oligodendrocytes	[class] Oligodendrocytes
+CORT	9969	51	class::Pericytes	[class] Pericytes
+CORT	9970	43	class::Pericytes	[class] Pericytes
+CORT_Ket	9967	23	class::Pericytes	[class] Pericytes
+CORT_Ket	9968	69	class::Pericytes	[class] Pericytes
+CORT_Ket	9971	34	class::Pericytes	[class] Pericytes
+Control	9901	22	class::Pericytes	[class] Pericytes
+Control	9947	1	class::Pericytes	[class] Pericytes
+Ket	9946	46	class::Pericytes	[class] Pericytes
+Ket	9949	43	class::Pericytes	[class] Pericytes
+Ket	9986	43	class::Pericytes	[class] Pericytes
+CORT	9969	60	class::OPCs	[class] OPCs
+CORT	9970	26	class::OPCs	[class] OPCs
+CORT_Ket	9967	29	class::OPCs	[class] OPCs
+CORT_Ket	9968	62	class::OPCs	[class] OPCs
+CORT_Ket	9971	33	class::OPCs	[class] OPCs
+Control	9901	26	class::OPCs	[class] OPCs
+Control	9947	1	class::OPCs	[class] OPCs
+Ket	9946	36	class::OPCs	[class] OPCs
+Ket	9949	24	class::OPCs	[class] OPCs
+Ket	9986	46	class::OPCs	[class] OPCs
+CORT	9969	23	class::SMC	[class] SMC
+CORT	9970	8	class::SMC	[class] SMC
+CORT_Ket	9967	11	class::SMC	[class] SMC
+CORT_Ket	9968	17	class::SMC	[class] SMC
+CORT_Ket	9971	8	class::SMC	[class] SMC
+Control	9901	1	class::SMC	[class] SMC
+Control	9947	1	class::SMC	[class] SMC
+Ket	9946	9	class::SMC	[class] SMC
+Ket	9949	7	class::SMC	[class] SMC
+Ket	9986	2	class::SMC	[class] SMC
+CORT	9969	70	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+CORT	9970	79	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+CORT_Ket	9967	17	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+CORT_Ket	9968	72	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+CORT_Ket	9971	129	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+Control	9901	52	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+Control	9947	8	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+Ket	9946	50	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+Ket	9949	76	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+Ket	9986	68	subtype::Exc_Cpne7_Miat	Exc_Cpne7_Miat
+CORT	9969	15	subtype::Inh_MSN_D2	Inh_MSN_D2
+CORT	9970	42	subtype::Inh_MSN_D2	Inh_MSN_D2
+CORT_Ket	9967	26	subtype::Inh_MSN_D2	Inh_MSN_D2
+CORT_Ket	9968	38	subtype::Inh_MSN_D2	Inh_MSN_D2
+CORT_Ket	9971	70	subtype::Inh_MSN_D2	Inh_MSN_D2
+Control	9901	18	subtype::Inh_MSN_D2	Inh_MSN_D2
+Control	9947	39	subtype::Inh_MSN_D2	Inh_MSN_D2
+Ket	9946	62	subtype::Inh_MSN_D2	Inh_MSN_D2
+Ket	9949	45	subtype::Inh_MSN_D2	Inh_MSN_D2
+Ket	9986	6	subtype::Inh_MSN_D2	Inh_MSN_D2
+CORT	9969	17	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+CORT	9970	34	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+CORT_Ket	9967	16	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+CORT_Ket	9968	38	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+CORT_Ket	9971	72	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+Control	9901	35	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+Control	9947	23	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+Ket	9946	70	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+Ket	9949	4	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+Ket	9986	31	subtype::Exc_Frzb_Hs3st1	Exc_Frzb_Hs3st1
+CORT	9969	9	subtype::Exc_L6_CT	Exc_L6_CT
+CORT	9970	37	subtype::Exc_L6_CT	Exc_L6_CT
+CORT_Ket	9967	12	subtype::Exc_L6_CT	Exc_L6_CT
+CORT_Ket	9968	21	subtype::Exc_L6_CT	Exc_L6_CT
+CORT_Ket	9971	88	subtype::Exc_L6_CT	Exc_L6_CT
+Control	9901	22	subtype::Exc_L6_CT	Exc_L6_CT
+Control	9947	15	subtype::Exc_L6_CT	Exc_L6_CT
+Ket	9946	68	subtype::Exc_L6_CT	Exc_L6_CT
+Ket	9949	18	subtype::Exc_L6_CT	Exc_L6_CT
+Ket	9986	34	subtype::Exc_L6_CT	Exc_L6_CT
+CORT	9969	9	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+CORT	9970	34	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+CORT_Ket	9967	14	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+CORT_Ket	9968	17	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+CORT_Ket	9971	79	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+Control	9901	26	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+Control	9947	27	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+Ket	9946	69	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+Ket	9949	10	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+Ket	9986	25	subtype::Exc_Rspo2_Hs3st2	Exc_Rspo2_Hs3st2
+CORT	9969	4	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+CORT	9970	38	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+CORT_Ket	9967	8	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+CORT_Ket	9968	22	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+CORT_Ket	9971	80	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+Control	9901	27	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+Control	9947	16	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+Ket	9946	38	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+Ket	9949	19	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+Ket	9986	34	subtype::Exc_L4/5_IT	Exc_L4/5_IT
+CORT	9969	5	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+CORT	9970	31	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+CORT_Ket	9967	13	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+CORT_Ket	9968	26	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+CORT_Ket	9971	61	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+Control	9901	26	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+Control	9947	18	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+Ket	9946	41	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+Ket	9949	20	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+Ket	9986	38	subtype::Exc_L2/3_IT	Exc_L2/3_IT
+CORT	9969	9	subtype::Inh_MSN_D1	Inh_MSN_D1
+CORT	9970	25	subtype::Inh_MSN_D1	Inh_MSN_D1
+CORT_Ket	9967	17	subtype::Inh_MSN_D1	Inh_MSN_D1
+CORT_Ket	9968	14	subtype::Inh_MSN_D1	Inh_MSN_D1
+CORT_Ket	9971	36	subtype::Inh_MSN_D1	Inh_MSN_D1
+Control	9901	4	subtype::Inh_MSN_D1	Inh_MSN_D1
+Control	9947	23	subtype::Inh_MSN_D1	Inh_MSN_D1
+Ket	9946	41	subtype::Inh_MSN_D1	Inh_MSN_D1
+Ket	9949	21	subtype::Inh_MSN_D1	Inh_MSN_D1
+Ket	9986	3	subtype::Inh_MSN_D1	Inh_MSN_D1
+CORT	9969	3	subtype::Inh_Sst	Inh_Sst
+CORT	9970	18	subtype::Inh_Sst	Inh_Sst
+CORT_Ket	9967	8	subtype::Inh_Sst	Inh_Sst
+CORT_Ket	9968	15	subtype::Inh_Sst	Inh_Sst
+CORT_Ket	9971	48	subtype::Inh_Sst	Inh_Sst
+Control	9901	21	subtype::Inh_Sst	Inh_Sst
+Control	9947	7	subtype::Inh_Sst	Inh_Sst
+Ket	9946	32	subtype::Inh_Sst	Inh_Sst
+Ket	9949	16	subtype::Inh_Sst	Inh_Sst
+Ket	9986	17	subtype::Inh_Sst	Inh_Sst
+CORT	9969	8	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+CORT	9970	9	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+CORT_Ket	9967	7	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+CORT_Ket	9968	15	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+CORT_Ket	9971	23	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+Control	9901	16	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+Control	9947	6	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+Ket	9946	12	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+Ket	9949	5	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+Ket	9986	14	subtype::Exc_Abi3bp_Igfn1	Exc_Abi3bp_Igfn1
+CORT	9969	5	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+CORT	9970	14	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+CORT_Ket	9967	1	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+CORT_Ket	9968	7	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+CORT_Ket	9971	32	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+Control	9901	10	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+Control	9947	5	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+Ket	9946	23	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+Ket	9949	5	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+Ket	9986	7	subtype::Exc_CLA_Car3	Exc_CLA_Car3
+CORT	9969	13	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+CORT	9970	12	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+CORT_Ket	9967	12	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+CORT_Ket	9968	13	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+CORT_Ket	9971	9	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+Control	9901	4	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+Control	9947	13	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+Ket	9946	13	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+Ket	9949	16	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+Ket	9986	2	subtype::Inh_ITC_CeA	Inh_ITC_CeA
+CORT	9969	3	subtype::Exc_L5_PT	Exc_L5_PT
+CORT	9970	19	subtype::Exc_L5_PT	Exc_L5_PT
+CORT_Ket	9967	3	subtype::Exc_L5_PT	Exc_L5_PT
+CORT_Ket	9968	13	subtype::Exc_L5_PT	Exc_L5_PT
+CORT_Ket	9971	29	subtype::Exc_L5_PT	Exc_L5_PT
+Control	9901	8	subtype::Exc_L5_PT	Exc_L5_PT
+Ket	9946	14	subtype::Exc_L5_PT	Exc_L5_PT
+Ket	9949	9	subtype::Exc_L5_PT	Exc_L5_PT
+Ket	9986	7	subtype::Exc_L5_PT	Exc_L5_PT

@@ -1,0 +1,18 @@
+# Canonical mouse markers for major classes (order = plotting order).
+# The 8 classes requested first; additional classes present in dissociated
+# adult cortex/amygdala preparations follow so they are not forced into one of
+# the 8 (which would contaminate downstream neuron subsetting).
+Excitatory_neurons: [Slc17a7, Slc17a6, Neurod6, Satb2, Tbr1, Nrn1]
+Inhibitory_neurons: [Gad1, Gad2, Slc32a1, Dlx6os1, Sst, Pvalb]
+Astrocytes: [Aqp4, Gja1, Aldh1l1, Slc1a3, Slc1a2, Gfap]
+Oligodendrocytes: [Mog, Mobp, Plp1, Mbp, Mag, Opalin]
+OPCs: [Pdgfra, Cspg4, Vcan, Olig1, Gpr17]
+Microglia: [Cx3cr1, P2ry12, Tmem119, Csf1r, Hexb, Sall1]
+Endothelial: [Cldn5, Flt1, Pecam1, Ly6c1, Slco1a4, Itm2a]
+Pericytes: [Pdgfrb, Vtn, Kcnj8, Abcc9, Higd1b, Rgs5]
+SMC: [Acta2, Myh11, Tagln, Myl9, Cnn1]
+VLMC_fibroblast: [Dcn, Col1a2, Col1a1, Lum, Slc6a13, Ptgds]
+BAM_macrophage: [Mrc1, Lyve1, Pf4, Cd163, F13a1]
+Immune_other: [Ptprc, S100a8, S100a9, Ly6c2, Cd3e, Cd79a, Ccr2]
+Ependymal_choroid: [Foxj1, Ccdc153, Tmem212, Ttr, Kl]
+Neuroblast_NPC: [Dcx, Sox11, Mki67, Top2a, Sox4, Calb2]

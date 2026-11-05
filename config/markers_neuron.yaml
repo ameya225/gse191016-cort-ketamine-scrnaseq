@@ -1,0 +1,26 @@
+# Neuronal subtype markers (mouse cortex: Tasic et al. 2018 Nature, Yao et al. 2021 Cell;
+# amygdala / striatum: Hochgerner et al. 2023 Nat Neurosci 26:2237, doi:10.1038/s41593-023-01469-3;
+# Saunders et al. 2018 Cell).
+# Each neuron subcluster is assigned the set with the highest mean z-scored expression,
+# restricted to the class (Exc / Inh) called from Slc17a7/Slc17a6 vs Gad1/Gad2.
+excitatory:
+  Exc_L2/3_IT: [Cux2, Otof, Stard8, Calb1, Rasgrf2, Lamp5]
+  Exc_L4/5_IT: [Rorb, Whrn, Rspo1, Il1rapl2]
+  Exc_L5_IT: [Deptor, Fezf2, Tshz2, Kcnn2, Rorb]
+  Exc_L5_PT: [Bcl11b, Pou3f1, Chst8, Fam84b, Erg, Npsr1]
+  Exc_L5/6_NP: [Tshz2, Nxph1, Sla2, Lypd1, Trhr]
+  Exc_L6_CT: [Foxp2, Syt6, Rprm, Tle4, Sema3e, Crym]
+  Exc_L6_IT: [Osr1, Sulf1, Zfp804b, Cdh9]
+  Exc_L6b: [Cplx3, Ccn2, Nxph4, Moxd1, Inpp4b]
+  Exc_CLA_Car3: [Car3, Oprk1, Nr4a2, Synpr, Cbln1]
+  Exc_BLA: [Rspo2, Lypd1, Etv1, Cck, Lmo3, Sema5a]
+  Exc_Piriform_CoA: [Sim1, Tbr1, Dcn, Slc17a6, Lhx9]
+inhibitory:
+  Inh_Pvalb: [Pvalb, Lhx6, Kcnc1, Tac1, Cox6a2]
+  Inh_Sst: [Sst, Lhx6, Chodl, Nos1, Crhbp]
+  Inh_Vip: [Vip, Cck, Crh, Chat, Calb2]
+  Inh_Lamp5: [Lamp5, Ndnf, Id2, Lsp1]
+  Inh_Sncg: [Sncg, Cnr1, Cck, Npy2r]
+  Inh_MSN_D1: [Drd1, Tac1, Pdyn, Isl1, Ppp1r1b]
+  Inh_MSN_D2: [Drd2, Penk, Adora2a, Gpr6, Ppp1r1b]
+  Inh_ITC_CeA: [Foxp2, Tshz1, Meis2, Prkcd, Tac2, Penk]
